@@ -1,0 +1,72 @@
+EQUAL	gf10-O2 vs reference	inputs/gf10-reference-all-wires.qc	outputs/gf10-O2.qc
+EQUAL	gf10-O2 vs candidate	inputs/gf10-candidate-all-wires.qc	outputs/gf10-O2.qc
+EQUAL	gf10-O3 vs reference	inputs/gf10-reference-all-wires.qc	outputs/gf10-O3.qc
+EQUAL	gf10-O3 vs candidate	inputs/gf10-candidate-all-wires.qc	outputs/gf10-O3.qc
+EQUAL	gf10-O4 vs reference	inputs/gf10-reference-all-wires.qc	outputs/gf10-O4.qc
+EQUAL	gf10-O4 vs candidate	inputs/gf10-candidate-all-wires.qc	outputs/gf10-O4.qc
+EQUAL	gf10-apf vs reference	inputs/gf10-reference-all-wires.qc	outputs/gf10-apf.qc
+EQUAL	gf10-apf vs candidate	inputs/gf10-candidate-all-wires.qc	outputs/gf10-apf.qc
+EQUAL	gf10-ppf vs reference	inputs/gf10-reference-all-wires.qc	outputs/gf10-ppf.qc
+EQUAL	gf10-ppf vs candidate	inputs/gf10-candidate-all-wires.qc	outputs/gf10-ppf.qc
+EQUAL	gf10-qpf vs reference	inputs/gf10-reference-all-wires.qc	outputs/gf10-qpf.qc
+EQUAL	gf10-qpf vs candidate	inputs/gf10-candidate-all-wires.qc	outputs/gf10-qpf.qc
+EQUAL	gf7-O2 vs reference	inputs/gf7-reference-all-wires.qc	outputs/gf7-O2.qc
+EQUAL	gf7-O2 vs candidate	inputs/gf7-candidate-all-wires.qc	outputs/gf7-O2.qc
+EQUAL	gf7-O3 vs reference	inputs/gf7-reference-all-wires.qc	outputs/gf7-O3.qc
+EQUAL	gf7-O3 vs candidate	inputs/gf7-candidate-all-wires.qc	outputs/gf7-O3.qc
+EQUAL	gf7-O4 vs reference	inputs/gf7-reference-all-wires.qc	outputs/gf7-O4.qc
+EQUAL	gf7-O4 vs candidate	inputs/gf7-candidate-all-wires.qc	outputs/gf7-O4.qc
+EQUAL	gf7-apf vs reference	inputs/gf7-reference-all-wires.qc	outputs/gf7-apf.qc
+EQUAL	gf7-apf vs candidate	inputs/gf7-candidate-all-wires.qc	outputs/gf7-apf.qc
+EQUAL	gf7-ppf vs reference	inputs/gf7-reference-all-wires.qc	outputs/gf7-ppf.qc
+EQUAL	gf7-ppf vs candidate	inputs/gf7-candidate-all-wires.qc	outputs/gf7-ppf.qc
+EQUAL	gf7-qpf vs reference	inputs/gf7-reference-all-wires.qc	outputs/gf7-qpf.qc
+EQUAL	gf7-qpf vs candidate	inputs/gf7-candidate-all-wires.qc	outputs/gf7-qpf.qc
+EQUAL	gf8-O2 vs reference	inputs/gf8-reference-all-wires.qc	outputs/gf8-O2.qc
+EQUAL	gf8-O2 vs candidate	inputs/gf8-candidate-all-wires.qc	outputs/gf8-O2.qc
+EQUAL	gf8-O3 vs reference	inputs/gf8-reference-all-wires.qc	outputs/gf8-O3.qc
+EQUAL	gf8-O3 vs candidate	inputs/gf8-candidate-all-wires.qc	outputs/gf8-O3.qc
+EQUAL	gf8-O4 vs reference	inputs/gf8-reference-all-wires.qc	outputs/gf8-O4.qc
+EQUAL	gf8-O4 vs candidate	inputs/gf8-candidate-all-wires.qc	outputs/gf8-O4.qc
+EQUAL	gf8-apf vs reference	inputs/gf8-reference-all-wires.qc	outputs/gf8-apf.qc
+EQUAL	gf8-apf vs candidate	inputs/gf8-candidate-all-wires.qc	outputs/gf8-apf.qc
+EQUAL	gf8-ppf vs reference	inputs/gf8-reference-all-wires.qc	outputs/gf8-ppf.qc
+EQUAL	gf8-ppf vs candidate	inputs/gf8-candidate-all-wires.qc	outputs/gf8-ppf.qc
+EQUAL	gf8-qpf vs reference	inputs/gf8-reference-all-wires.qc	outputs/gf8-qpf.qc
+EQUAL	gf8-qpf vs candidate	inputs/gf8-candidate-all-wires.qc	outputs/gf8-qpf.qc
+EQUAL	gf9-O2 vs reference	inputs/gf9-reference-all-wires.qc	outputs/gf9-O2.qc
+EQUAL	gf9-O2 vs candidate	inputs/gf9-candidate-all-wires.qc	outputs/gf9-O2.qc
+EQUAL	gf9-O3 vs reference	inputs/gf9-reference-all-wires.qc	outputs/gf9-O3.qc
+EQUAL	gf9-O3 vs candidate	inputs/gf9-candidate-all-wires.qc	outputs/gf9-O3.qc
+EQUAL	gf9-O4 vs reference	inputs/gf9-reference-all-wires.qc	outputs/gf9-O4.qc
+EQUAL	gf9-O4 vs candidate	inputs/gf9-candidate-all-wires.qc	outputs/gf9-O4.qc
+EQUAL	gf9-apf vs reference	inputs/gf9-reference-all-wires.qc	outputs/gf9-apf.qc
+EQUAL	gf9-apf vs candidate	inputs/gf9-candidate-all-wires.qc	outputs/gf9-apf.qc
+EQUAL	gf9-ppf vs reference	inputs/gf9-reference-all-wires.qc	outputs/gf9-ppf.qc
+EQUAL	gf9-ppf vs candidate	inputs/gf9-candidate-all-wires.qc	outputs/gf9-ppf.qc
+EQUAL	gf9-qpf vs reference	inputs/gf9-reference-all-wires.qc	outputs/gf9-qpf.qc
+EQUAL	gf9-qpf vs candidate	inputs/gf9-candidate-all-wires.qc	outputs/gf9-qpf.qc
+NOT_EQUAL	gf10-O2 first T deleted	outputs/gf10-O2.qc	controls/gf10-O2-first-T-deleted.qc
+NOT_EQUAL	gf10-O3 first T deleted	outputs/gf10-O3.qc	controls/gf10-O3-first-T-deleted.qc
+NOT_EQUAL	gf10-O4 first T deleted	outputs/gf10-O4.qc	controls/gf10-O4-first-T-deleted.qc
+NOT_EQUAL	gf10-apf first T deleted	outputs/gf10-apf.qc	controls/gf10-apf-first-T-deleted.qc
+NOT_EQUAL	gf10-ppf first T deleted	outputs/gf10-ppf.qc	controls/gf10-ppf-first-T-deleted.qc
+NOT_EQUAL	gf10-qpf first T deleted	outputs/gf10-qpf.qc	controls/gf10-qpf-first-T-deleted.qc
+NOT_EQUAL	gf7-O2 first T deleted	outputs/gf7-O2.qc	controls/gf7-O2-first-T-deleted.qc
+NOT_EQUAL	gf7-O3 first T deleted	outputs/gf7-O3.qc	controls/gf7-O3-first-T-deleted.qc
+NOT_EQUAL	gf7-O4 first T deleted	outputs/gf7-O4.qc	controls/gf7-O4-first-T-deleted.qc
+NOT_EQUAL	gf7-apf first T deleted	outputs/gf7-apf.qc	controls/gf7-apf-first-T-deleted.qc
+NOT_EQUAL	gf7-ppf first T deleted	outputs/gf7-ppf.qc	controls/gf7-ppf-first-T-deleted.qc
+NOT_EQUAL	gf7-qpf first T deleted	outputs/gf7-qpf.qc	controls/gf7-qpf-first-T-deleted.qc
+NOT_EQUAL	gf8-O2 first T deleted	outputs/gf8-O2.qc	controls/gf8-O2-first-T-deleted.qc
+NOT_EQUAL	gf8-O3 first T deleted	outputs/gf8-O3.qc	controls/gf8-O3-first-T-deleted.qc
+NOT_EQUAL	gf8-O4 first T deleted	outputs/gf8-O4.qc	controls/gf8-O4-first-T-deleted.qc
+NOT_EQUAL	gf8-apf first T deleted	outputs/gf8-apf.qc	controls/gf8-apf-first-T-deleted.qc
+NOT_EQUAL	gf8-ppf first T deleted	outputs/gf8-ppf.qc	controls/gf8-ppf-first-T-deleted.qc
+NOT_EQUAL	gf8-qpf first T deleted	outputs/gf8-qpf.qc	controls/gf8-qpf-first-T-deleted.qc
+NOT_EQUAL	gf9-O2 first T deleted	outputs/gf9-O2.qc	controls/gf9-O2-first-T-deleted.qc
+NOT_EQUAL	gf9-O3 first T deleted	outputs/gf9-O3.qc	controls/gf9-O3-first-T-deleted.qc
+NOT_EQUAL	gf9-O4 first T deleted	outputs/gf9-O4.qc	controls/gf9-O4-first-T-deleted.qc
+NOT_EQUAL	gf9-apf first T deleted	outputs/gf9-apf.qc	controls/gf9-apf-first-T-deleted.qc
+NOT_EQUAL	gf9-ppf first T deleted	outputs/gf9-ppf.qc	controls/gf9-ppf-first-T-deleted.qc
+NOT_EQUAL	gf9-qpf first T deleted	outputs/gf9-qpf.qc	controls/gf9-qpf-first-T-deleted.qc

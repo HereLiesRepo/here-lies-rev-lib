@@ -1,0 +1,51 @@
+Two more ways to prove a classical compilation (job REVLIB-CLASSICAL-CT-PROOF-ROUTES-20261022; Claude-session-01QMeiBM)
+
+1. pathverify: operand narrowing. A multi-controlled phase writes 4 times the product of its operands' parities, which
+   has as many monomials as their sizes multiplied. One 14-control gate of RevLib's co14_215, on wires each holding a few
+   variables, wrote over 50 million monomials and never finished (no verdict in 1,200 s). H H is the identity, so
+   before such a gate the widest operand wire now gets H H, leaving it one fresh variable, until the product is at most
+   256. Exact; only the bookkeeping changes. co14_215: no verdict -> EQUAL in 3 s (Toffolis) and 2 s (relative-phase
+   Toffolis); the Toffoli one checked again by plain simulation on all 32,768 inputs. Mutation campaign against the
+   exhaustive phaseverify (1,029 mutants of proven outputs, full and zero-ancilla): 0 judged EQUAL where phaseverify
+   says NOT_EQUAL, 0 EQUALs missed.
+   Controls: pathverify selftest 50, every one holds; 3 new (a 9-control phase on 2-variable parities against H MCX H,
+   that the narrowing was reached, and a dropped control refused). Mutations: a single H instead of H H fails 2 controls;
+   never narrowing fails 2. Before/after on the 44 pairs of the earlier jobs: every verdict and every global phase
+   unchanged.
+2. revverify qc2real: a .qc holding only X and tof gates becomes a .real with every line an input and an output and no
+   constants or garbage. Such a circuit has no phases, so equal permutations on every line is equality of unitaries, and
+   revverify's existing exact check (up to 26 lines) or its SAT miter (any width; solve with kissat, check the proof with
+   drat-trim, the route records/PROOFS.tsv already uses) decides it. Any other gate is refused, so a phase gate never
+   passes as classical. This covers the Toffoli compilations (T_toffoli), not the relative-phase ones, which carry phases.
+   The court converts the nonlinear-output control and its cheater, requires equivalent=yes and equivalent=NO, and
+   requires a phase circuit to be refused.
+   The record's own file is proven equal to the compiler's transliteration of it the same way (constants and garbage
+   dropped so every line counts), so a compilation proof is a proof against the record and not only against the
+   transliteration; where the compiler added a borrowed line, the record is given that line idle.
+
+Measured so far (miter UNSAT by kissat, proof VERIFIED by drat-trim, both directions record = transliteration =
+compilation): co14_215, nestedif2_16_372, in0_235, nestedif2_32_397, nestedif2_32_469, nestedif_16_394,
+nestedif2_32_373, nestedif2_32_445, plus63mod8192_164, mult_stmts_16_344, nestedif_32_395, simple_alu_16_338,
+simple_alu_16_410, simple_alu_16_362. A planted cheater (one Toffoli dropped from co14_215's compilation) is
+SAT_DIFFERENT. The rest of the unproven rows are running; the table is updated when they finish.
+
+Update, 2026-10-22 ~19:00 UTC (table CLASSICAL_CT_20261022.tsv updated):
+  Toffoli compilations proven by the SAT route (22): co14_215 nestedif2_16_372 in0_235 nestedif2_32_397 nestedif2_32_469 nestedif_16_394 nestedif2_32_373 nestedif2_32_445 mult_stmts_16_344 nestedif_32_395 simple_alu_16_338 simple_alu_16_410 simple_alu_16_362 varops_32_471 mult_stmts_16_464 urf5_280 bubblesort_16_340 bubblesort_16_388 simple_alu_16_386 cpu_alu_16bit_328 alu_flat_16_408 urf1_278 
+  Still undecided by kissat in 900 s (kept as they were in the table): table3_264 misex3c_244 misex3_242 alu_16_334 alu_flat_16_336 alu_16_358 
+  plus63mod8192_164: the record lacks the borrowed line its compilation adds; with that line added idle, record =
+  transliteration is UNSAT and VERIFIED (its Toffoli compilation was already proven).
+  simple_alu_320 (Toffolis), varops_32_471 and mult_stmts_16_464 (relative-phase) and co14_215 (relative-phase): EQUAL by
+  pathverify with operand narrowing.
+  Cuts rerun with the stronger judge, proven EQUAL against the record: cycle17_3_112 4,642 T (its proof had been UNKNOWN),
+  squar5_261 441 -> 227 (also exhaustively by phaseverify, all 8,192 columns), misex1_241 721 -> 347, dc2_222 2,485 ->
+  1,051, inc_237 2,275 -> 975.
+  Second scoreboard: 172 compilations proven (was 149), 126 cut and proven (was 121): 306,978 T as Toffolis -> 136,568.
+  The rest of the rerun and the SAT runs are still going; rows not listed here are as they were.
+
+Update, 2026-10-22 ~21:20 UTC: alu_flat_16_432 and cpu_alu_16bit_400 Toffoli compilations proven by the SAT route (both
+miters UNSAT, both proofs VERIFIED); mult_stmts_32_345's was already proven. alu_flat_16_360 is undecided in 900 s.
+174 compilations proven. The container restarted twice this evening and stopped the runs; they were resumed from the
+rows already decided, nothing lost.
+
+Update, 2026-10-22 ~22:15 UTC: frg2_297 (1,219 lines, 14,707 T as 2,101 Toffolis, counted from the file because it is too
+wide for phaseverify stat) proven by the SAT route; simple_alu_32_411 undecided in 900 s. 175 compilations proven.

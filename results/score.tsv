@@ -1,0 +1,416 @@
+circuit	library	function	gates	qc	gates_ours	qc_ours	variant	verified	record_holder
+nestedif_32_419.real	MCT+MCF	Nestedcontrolstructure	878	6358	876	6340	qc	exact	0
+alu_flat_32_361.real	MCT+MCF	FlattenedALU	14723	1294620	14662	1294551	qc	exact	0
+sf_274.real	MCT	SampleFunction	19	155	-	-		-	0
+rd53_132.real	MCT+P	rd53	27	117	16	106	qc	exact	0
+hwb8_117.real	MCT+P	HiddenWeightedBit(over8variables)	748	7013	746	7011	qc	exact	0
+ham7_104.real	MCT	HammingCode(over7variables)	23	83	-	-		-	0
+decod24-v1_41.real	MCT	Decod24	6	22	6	14	qc	exact	0
+callif_16_414.real	MCT+MCF	Hierarchicalcircuit	210	1522	-	-		-	1
+add64_184.real	NCT	A64-bitadder	256	768	-	-		-	1
+nestedif2_32_469.real	MCT+MCF	Nestedcontrolstructure(larger)	490	18307	483	18284	qc	exact	0
+bubblesort_16_340.real	MCT+MCF	Bubblesortcircuit	2903	31439	2469	29061	qc	exact	1
+spla_315.real	MCT	spla	1709	5925	1696	5864	qc	exact	1
+sao2_257.real	MCT	sao2	88	7670	-	-		-	1
+plus127mod8192_162.real	MCT	plus127mod8192	910	73357	-	-		-	0
+hwb6_57.real	MCF	HiddenWeightedBit(over6variables)	65	1171	-	-		-	0
+decod24-v3_46.real	EQ	Decod24	9	9	-	-		-	1
+decod24-bdd_294.real	MCT	Decod24	11	27	8	24	qc	exact	0
+cpu_pc_331.real	MCT+MCF	CPUprogramcounter	37	934	-	-		-	1
+co14_215.real	MCT	co14	30	3488	-	-		-	1
+nestedif2_16_396.real	MCT+MCF	Nestedcontrolstructure(larger)	256	8966	232	8918	qc	exact	0
+bubblesort_32_389.real	MCT+MCF	Bubblesortcircuit	6606	72990	5783	67343	qc	exact	0
+t481_263.real	MCT	t481	21	237	-	-		-	1
+mod5adder_128.real	MCT	mod5adder	15	83	-	-		-	1
+mini-alu_167.real	MCT	mini-alu	6	62	-	-		-	1
+alu-v4_36.real	MCT	ALUbyGuptaetal.	7	31	-	-		-	0
+aj-e11_168.real	MCT	aj-e11	10	30	-	-		-	1
+simple_alu_32_387.real	MCT+MCF	SimpleALU	7832	287346	7813	287307	qc	sampled	0
+bubblesort_16_364.real	MCT+MCF	Bubblesortcircuit	3885	24249	3052	15616	qc	exact	0
+decod24-v0_38.real	MCT	Decod24	6	18	-	-		-	0
+cm163a_213.real	MCT	cm163a	39	756	-	-		-	1
+callif_16_462.real	MCT+MCF	Hierarchicalcircuit	212	1524	-	-		-	0
+alu1_198.real	MCT	alu1	32	228	-	-		-	1
+4gt11_83.real	MCT	4greaterthan11	8	12	-	-		-	0
+urf3_156.real	MCT	UnstructuredReversibleFunction3	2732	128172	2732	128156	qc	exact	0
+frg2_297.real	MCT	frg2	3724	12468	3635	12039	qc	exact	1
+sym6_145.real	MCT	sym6	36	777	-	-		-	0
+alu-v1_29.real	MCT	ALUbyGuptaetal.	7	15	-	-		-	0
+alu-v0_26.real	MCT	ALUbyGuptaetal.	6	22	-	-		-	1
+nestedif2_16_468.real	MCT+MCF	Nestedcontrolstructure(larger)	266	5379	242	5331	qc	exact	0
+bubblesort_32_341.real	MCT+MCF	Bubblesortcircuit	5795	62963	5084	58964	qc	exact	0
+4gt13_90.real	MCT	4greaterthan13	14	34	10	30	qc	exact	0
+radd_250.real	MCT	radd	48	676	-	-		-	1
+peres_10.real	P	Peresgate	1	4	-	-		-	1
+ham15_109.real	MCT	HammingCode(over15variables)	109	206	-	-		-	1
+4mod5-v1_23.real	MCT	Check4modulo5	8	24	5	9	qc	exact	0
+varops_16_350.real	MCT+MCF	Variousoperations	633	1361	563	1187	qc	exact	1
+cpu_pc_427.real	MCT+MCF	CPUprogramcounter	147	763	136	752	gates	exact	0
+bubblesort_32_461.real	MCT+MCF	Bubblesortcircuit	6798	30174	5871	26743	gates	exact	0
+alu_flat_16_360.real	MCT+MCF	FlattenedALU	3795	153092	3750	153039	qc	exact	0
+alu_32_335.real	MCT+MCF	ALU	14459	1785784	14442	1785695	qc	sampled	0
+4gt13-v1_93.real	MCT	4greaterthan13	4	16	-	-		-	0
+sym6_316.real	MCT	sym6	29	93	-	-		-	0
+rd53_311.real	MCT	rd53	34	98	28	80	qc	exact	0
+mult_stmts_32_417.real	MCT+MCF	Multiplestatements	3938	25282	3935	25267	gates	sampled	0
+callif_16_366.real	MCT+MCF	Hierarchicalcircuit	273	705	271	695	qc	sampled	1
+4gt11-v1_85.real	MCT	4greaterthan11	4	8	-	-		-	0
+mlp4_245.real	MCT	mlp4	131	3753	-	-		-	1
+5xp1_194.real	MCT	5xp1	85	1406	-	-		-	1
+alu_flat_32_409.real	MCT+MCF	FlattenedALU	14657	159308	14617	159212	qc	sampled	0
+urf4_187.real	MCT	UnstructuredReversibleFunction4	32004	160020	31245	155817	qc	exact	1
+rd84_142.real	MCT	rd84	28	112	-	-		-	1
+hwb7_61.real	MCT	HiddenWeightedBit(over7variables)	236	3876	236	3872	qc	exact	0
+bw_291.real	MCT	bw	307	943	305	933	qc	exact	1
+add8_172.real	NCT	An8-bitadder	32	96	-	-		-	1
+simple_alu_16_362.real	MCT+MCF	SimpleALU	1199	6371	1130	6294	qc	sampled	1
+nestedif2_16_420.real	MCT+MCF	Nestedcontrolstructure(larger)	250	5298	231	5271	qc	sampled	0
+3_17_13.real	MCT	3_17	6	14	-	-		-	1
+toffoli_double_3.real	EQ	Toffoli(double)	7	7	-	-		-	1
+parity_247.real	MCT	parity	32	32	-	-		-	1
+hwb6_58.real	MCT	HiddenWeightedBit(over6variables)	42	142	-	-		-	1
+hwb5_55.real	MCT	HiddenWeightedBit(over5variables)	24	104	-	-		-	1
+con1_216.real	MCT	con1	21	206	-	-		-	1
+cpu_alu_32bit_353.real	MCT+MCF	CPUALUover32bit	31128	125366	20556	114770	qc	sampled	0
+table3_264.real	MCT	table3	1012	80039	-	-		-	1
+rd73_252.real	MCT	rd73	80	1143	-	-		-	0
+mod5mils_65.real	MCT	mod5mils	5	13	-	-		-	1
+mod5adder_129.real	MCT	mod5adder	17	77	-	-		-	1
+hwb8_118.real	MCT+P	HiddenWeightedBit(over8variables)	633	16522	-	-		-	0
+hwb5_300.real	MCT	HiddenWeightedBit(over5variables)	88	276	87	275	qc	exact	0
+alu-v4_37.real	MCT	ALUbyGuptaetal.	7	15	-	-		-	0
+alu_32_383.real	MCT+MCF	ALU	28794	3569332	21767	2459417	qc	sampled	0
+urf5_158.real	MCT	UnstructuredReversibleFunction5	10276	51380	9525	47289	qc	exact	0
+ham15_107.real	MCT	HammingCode(over15variables)	132	1831	131	1830	gates	exact	0
+fredkin_5.real	EQ	Fredkingate	7	7	-	-		-	1
+e64-bdd_295.real	MCT	e64	387	907	-	-		-	1
+alu-v2_32.real	MCT	ALUbyGuptaetal.	7	39	-	-		-	0
+varops_16_374.real	MCT+MCF	Variousoperations	633	1361	563	1187	qc	sampled	1
+bubblesort_16_436.real	MCT+MCF	Bubblesortcircuit	4029	15753	3109	11137	qc	sampled	0
+4gt4-v0_78.real	MCT	4greaterthan10	13	53	9	49	qc	exact	0
+rd73_140.real	MCT	rd73	20	76	-	-		-	0
+nestedif_16_346.real	MCT+MCF	Nestedcontrolstructure	422	6982	-	-		-	1
+misex3_242.real	MCT	misex3	1752	119177	-	-		-	1
+cordic_218.real	MCT	cordic	2533	349522	-	-		-	1
+4mod5-v1_24.real	MCT	Check4modulo5	5	13	5	9	qc	exact	0
+nestedif_16_370.real	MCT+MCF	Nestedcontrolstructure	611	1667	607	1647	qc	sampled	1
+alu_flat_16_408.real	MCT+MCF	FlattenedALU	3761	39020	3721	38924	qc	sampled	0
+urf6_160.real	MCT	UnstructuredReversibleFunction6	10740	53700	10350	51486	qc	exact	0
+ham3_102.real	MCT	HammingCode(over3variables)	5	9	-	-		-	1
+decod24-v3_45.real	MCT	Decod24	7	35	7	19	qc	exact	0
+decod24-v0_40.real	EQ	Decod24	9	9	-	-		-	1
+decod24-enable_124.real	MCF	Decod24withenable	3	21	-	-		-	1
+cm150a_210.real	MCT	cm150a	53	1096	-	-		-	1
+lu_327.real	MCT+MCF	LU	385	6562	368	6473	qc	sampled	1
+urf2_154.real	MCT	UnstructuredReversibleFunction2	620	16152	620	16144	qc	exact	1
+sym9_193.real	MCT	sym9	129	14193	-	-		-	0
+one-two-three-v0_97.real	MCT	One-Two-ThreeCounter	11	71	-	-		-	0
+mod5d2_64.real	MCT	mod5d2	8	20	-	-		-	1
+dk17_224.real	MCT	dk17	49	1559	-	-		-	1
+dist_223.real	MCT	dist	185	7601	-	-		-	1
+callif_32_415.real	MCT+MCF	Hierarchicalcircuit	434	3154	-	-		-	0
+c2_181.real	NCT	Aformofintegeradder.	116	368	-	-		-	1
+add16_175.real	EQ	A16-bitadder	96	96	-	-		-	1
+varops_32_351.real	MCT+MCF	Variousoperations	1305	2801	1171	2499	qc	sampled	0
+nestedif2_32_349.real	MCT+MCF	Nestedcontrolstructure(larger)	464	33045	461	33034	qc	sampled	0
+bubblesort_16_460.real	MCT+MCF	Bubblesortcircuit	3534	15942	2926	13246	qc	sampled	0
+squar5_261.real	MCT	squar5	43	442	-	-		-	1
+root_255.real	MCT	root	99	3443	-	-		-	1
+plus63mod4096_163.real	MCT	plus63mod4096	429	32539	-	-		-	0
+hwb9_123.real	MCT	HiddenWeightedBit(over9variables)	1959	22510	1952	22503	qc	exact	0
+alu-v3_35.real	MCT	ALUbyGuptaetal.	7	15	-	-		-	0
+0410184_169.real	NCT	0410184	46	90	45	89	gates	exact	1
+cps_292.real	MCT	cps	2763	8487	2737	8449	qc	sampled	1
+apex5_290.real	MCT	apex5	2909	10349	2590	9302	qc	sampled	1
+alu_flat_32_433.real	MCT+MCF	FlattenedALU	14843	152414	14768	152275	qc	sampled	0
+hwb4_52.real	MCT	HiddenWeightedBit(over4variables)	11	23	-	-		-	1
+cpu_control_unit_450.real	MCT+MCF	CPUcontrolunit	2786	20756	-	-		-	0
+clip_206.real	MCT	clip	174	6731	-	-		-	1
+simple_alu_16_338.real	MCT+MCF	SimpleALU	1106	35463	1089	35374	qc	sampled	1
+nestedif2_32_373.real	MCT+MCF	Nestedcontrolstructure(larger)	844	28268	841	28265	qc	sampled	0
+cpu_alu_16_376.real	MCT+MCF	CPUALUover16bit	12591	1396411	5337	617520	gates	sampled	0
+apex2_289.real	MCT	apex2	1746	5922	1679	5835	qc	sampled	1
+toffoli_2.real	MCT	Toffoligate	1	5	-	-		-	1
+plus127mod8192_308.real	MCT	plus127mod8192	54	98	37	81	gates	exact	1
+hwb5_54.real	MCF	HiddenWeightedBit(over5variables)	24	248	-	-		-	1
+C17_204.real	MCT	C17	9	99	-	-		-	1
+cpu_alu_32bit_329.real	MCT+MCF	CPUALUover32bit	20381	2441307	6861	881934	qc	sampled	1
+urf2_153.real	MCT	UnstructuredReversibleFunction2	638	17027	-	-		-	0
+max46_240.real	MCT	max46	107	5444	-	-		-	1
+ex-1_166.real	MCT	ex-1	4	8	-	-		-	1
+4mod7-v0_95.real	MCT	4modulo7	6	38	-	-		-	1
+mult_stmts_16_344.real	MCT+MCF	Multiplestatements	1066	6122	1063	6107	qc	sampled	1
+cpu_control_unit_426.real	MCT+MCF	CPUcontrolunit	1842	7973	1475	6766	qc	sampled	1
+sym9_146.real	MCT	sym9	28	108	27	107	qc	exact	0
+rd84_313.real	MCT	rd84	104	304	90	258	qc	exact	0
+hwb4_51.real	MCF	HiddenWeightedBit(over4variables)	11	81	-	-		-	1
+alu-bdd_288.real	MCT	ALUbyGuptaetal.	9	29	-	-		-	0
+varops_16_470.real	MCT+MCF	Variousoperations	936	2032	815	1715	qc	sampled	0
+sf_276.real	MCT	SampleFunction	16	152	-	-		-	0
+rd53_251.real	MCT	rd53	27	265	-	-		-	0
+rd53_130.real	MCT	rd53	30	232	24	193	qc	exact	0
+peres_9.real	MCT	Peresgate	2	6	-	-		-	0
+hwb8_115.real	MCT+P	HiddenWeightedBit(over8variables)	610	14691	-	-		-	0
+ham7_106.real	NCT	HammingCode(over7variables)	25	49	-	-		-	1
+add64_186.real	EQ	A64-bitadder	384	384	-	-		-	1
+4gt4-v1_74.real	MCT	4greaterthan4	5	57	5	53	qc	exact	1
+4gt12-v0_86.real	MCT	4greaterthan12	14	58	10	54	qc	exact	0
+hwb7_302.real	MCT	HiddenWeightedBit(over7variables)	281	909	279	907	qc	exact	1
+cm85a_209.real	MCT	cm85a	69	2252	-	-		-	1
+4mod5-v0_21.real	MCT+P	Check4modulo5	6	19	-	-		-	0
+4mod5-v0_18.real	MCT	Check4modulo5	9	25	6	22	qc	exact	0
+mux_246.real	MCT	mux	35	1078	-	-		-	1
+hwb6_56.real	MCT	HiddenWeightedBit(over6variables)	126	1530	125	1521	qc	exact	0
+ex1_226.real	MCT	ex1	7	7	-	-		-	1
+decod24-enable_126.real	MCT	Decod24withenable	14	86	7	35	qc	exact	0
+3_17_14.real	MCT	3_17	6	14	-	-		-	1
+x2_267.real	MCT	x2	38	625	38	609	qc	exact	1
+toffoli_double_4.real	MCT	Toffoli(double)	2	10	-	-		-	1
+sym9_317.real	MCT	sym9	62	206	-	-		-	0
+rd32_273.real	MCT	1-bitAdder/rd32	20	116	13	73	qc	exact	0
+life_238.real	MCT	life	107	6766	-	-		-	1
+ham7_299.real	MCT	HammingCode(over7variables)	61	141	54	130	qc	exact	0
+graycode6_47.real	NCT	Graycode(over6variables)	5	5	-	-		-	1
+cpu_pc_403.real	MCT+MCF	CPUprogramcounter	41	549	-	-		-	1
+nestedif_16_442.real	MCT+MCF	Nestedcontrolstructure	611	1667	607	1647	qc	sampled	1
+4_49_17.real	MCT	4_49	12	32	-	-		-	1
+rd53_134.real	MCT+P	rd53	8	120	-	-		-	1
+plus63mod8192_164.real	MCT	plus63mod8192	492	45025	-	-		-	0
+seq_314.real	MCT	seq	5990	19362	5900	19140	qc	sampled	1
+4gt12-v1_89.real	MCT	4greaterthan12	5	45	-	-		-	1
+mod10_176.real	MCT	Modulo10Counter	7	43	7	35	qc	exact	1
+in0_235.real	MCT	in0	338	20031	334	20027	qc	exact	1
+ham15_298.real	MCT	HammingCode(over15variables)	153	309	128	280	qc	exact	0
+alu4_201.real	MCT	alu4	1063	55388	1061	55386	qc	exact	1
+4mod5-bdd_287.real	MCT	Check4modulo5	8	24	-	-		-	0
+bubblesort_32_365.real	MCT+MCF	Bubblesortcircuit	7737	48453	6258	31974	qc	sampled	0
+alu_flat_32_457.real	MCT+MCF	FlattenedALU	29194	317984	21971	241043	qc	sampled	0
+alu_32_431.real	MCT+MCF	ALU	14768	152143	14637	151948	qc	sampled	0
+sqr6_259.real	MCT	sqr6	81	1033	80	1012	qc	exact	1
+ex1010_230.real	MCT	ex1010	2611	155534	-	-		-	1
+decod24-v2_44.real	EQ	Decod24	9	9	-	-		-	1
+alu-v1_28.real	MCT	ALUbyGuptaetal.	7	15	-	-		-	0
+alu-v0_27.real	MCT	ALUbyGuptaetal.	6	14	-	-		-	1
+adr4_197.real	MCT	adr4	55	727	-	-		-	1
+bubblesort_16_388.real	MCT+MCF	Bubblesortcircuit	3342	36486	2838	33270	qc	sampled	0
+alu_32_359.real	MCT+MCF	ALU	14648	1294349	14531	1294224	qc	sampled	0
+xor5_254.real	MCT	xor5	7	7	-	-		-	1
+rd53_137.real	MCT	rd53	16	65	-	-		-	0
+f2_232.real	MCT	f2	19	255	-	-		-	1
+varops_32_447.real	MCT+MCF	Variousoperations	1305	2801	1171	2499	gates	sampled	0
+simple_alu_16_410.real	MCT+MCF	SimpleALU	1140	8975	1122	8917	qc	sampled	0
+alu_flat_32_385.real	MCT+MCF	FlattenedALU	28822	2898646	21737	1955681	qc	sampled	0
+urf3_279.real	MCT	UnstructuredReversibleFunction3	14075	37631	13346	36882	qc	exact	1
+rd53_138.real	MCT	rd53	12	44	-	-		-	0
+cycle17_3_112.real	MCT	cycle17_3	48	6063	-	-		-	1
+cycle10_2_110.real	MCT	cycle10_2	19	1202	-	-		-	1
+callif_16_342.real	MCT+MCF	Hierarchicalcircuit	210	1522	-	-		-	1
+0410184_170.real	EQ	0410184	74	74	-	-		-	1
+cpu_control_unit_402.real	MCT+MCF	CPUcontrolunit	1351	10513	1176	9954	qc	sampled	0
+cpu_alu_16bit_328.real	MCT+MCF	CPUALUover16bit	6237	721323	2513	303422	qc	sampled	1
+4gt13_91.real	MCT	4greaterthan13	10	30	-	-		-	0
+rd32_271.real	MCT	1-bitAdder/rd32	9	29	-	-		-	0
+miller_11.real	MCT	Millergate	5	17	5	9	qc	exact	1
+ham15_108.real	MCT	HammingCode(over15variables)	70	453	-	-		-	1
+4mod5-v1_22.real	MCT	Check4modulo5	5	9	-	-		-	0
+mult_stmts_32_369.real	MCT+MCF	Multiplestatements	3938	25282	3935	25267	qc	sampled	0
+avg8_325.real	MCT	Averageof8	1757	3741	1734	3662	qc	sampled	1
+rd84_143.real	MCT+P	rd84	21	98	-	-		-	1
+hwb7_60.real	MCF	HiddenWeightedBit(over7variables)	166	4170	-	-		-	1
+callif_32_463.real	MCT+MCF	Hierarchicalcircuit	436	3156	-	-		-	0
+callif_32_391.real	MCT+MCF	Hierarchicalcircuit	436	3156	-	-		-	0
+c2_182.real	EQ	Aformofintegeradder.	305	305	-	-		-	1
+add8_173.real	EQ	An8-bitadder	48	48	-	-		-	1
+varops_32_471.real	MCT+MCF	Variousoperations	1928	4176	1721	3645	gates	sampled	0
+simple_alu_32_411.real	MCT+MCF	SimpleALU	4044	30775	4026	30717	qc	sampled	0
+nestedif2_32_397.real	MCT+MCF	Nestedcontrolstructure(larger)	480	33126	473	33103	gates	sampled	0
+cpu_alu_32bit_401.real	MCT+MCF	CPUALUover32bit	20875	185741	9767	120919	qc	sampled	0
+urf1_151.real	MCT	UnstructuredReversibleFunction1	1487	45855	-	-		-	1
+plus63mod8192_310.real	MCT	plus63mod8192	53	97	35	79	qc	exact	1
+hwb8_303.real	MCT	HiddenWeightedBit(over8variables)	449	1461	448	1460	qc	exact	1
+in2_236.real	MCT	in2	405	23802	-	-		-	1
+4gt5_75.real	MCT	4greaterthan5	5	21	-	-		-	1
+nestedif_16_418.real	MCT+MCF	Nestedcontrolstructure	430	3094	428	3076	qc	sampled	0
+4_49_16.real	MCT	4_49	16	60	-	-		-	0
+rd53_135.real	MCT	rd53	16	77	14	71	qc	exact	0
+ex5p_296.real	MCT	ex5p	647	1843	640	1824	qc	exact	1
+mult_stmts_16_464.real	MCT+MCF	Multiplestatements	1820	11572	1817	11557	qc	sampled	0
+toffoli_1.real	EQ	Toffoligate	5	5	-	-		-	1
+rd73_141.real	MCT+P	rd73	14	64	-	-		-	1
+mod5adder_306.real	MCT	mod5adder	96	292	94	290	qc	exact	0
+4mod5-v1_25.real	MCT+P	Check4modulo5	4	7	-	-		-	1
+4gt4-v0_79.real	MCT	4greaterthan10	9	49	-	-		-	0
+f51m_233.real	MCT	f51m	663	37400	-	-		-	1
+arb8_323.real	MCT+MCF	Arbiter(with8clients)	24	746	22	537	qc	exact	1
+alu3_200.real	MCT	alu3	94	2632	-	-		-	1
+4gt5_76.real	MCT	4greaterthan5	13	29	11	27	gates	exact	0
+callif_16_438.real	MCT+MCF	Hierarchicalcircuit	273	705	271	695	qc	sampled	1
+urf6_281.real	MCT	UnstructuredReversibleFunction6	5088	17161	4720	16793	qc	exact	1
+rd32-v1_69.real	MCT+P	1-bitAdder/rd32	3	9	-	-		-	0
+rd32-v0_66.real	MCT	1-bitAdder/rd32	4	12	-	-		-	0
+hwb9_121.real	MCT	HiddenWeightedBit(over9variables)	1541	44665	-	-		-	0
+simple_alu_32_435.real	MCT+MCF	SimpleALU	4167	25723	4050	25598	qc	sampled	0
+nestedif_32_395.real	MCT+MCF	Nestedcontrolstructure	876	14484	875	14475	qc	sampled	0
+ham3_103.real	MCT+MCF	HammingCode(over3variables)	4	10	-	-		-	1
+frg1_234.real	MCT	frg1	212	15265	-	-		-	1
+dk27_225.real	MCT	dk27	24	248	-	-		-	1
+decod24-enable_125.real	MCT	Decod24withenable	9	21	8	20	qc	exact	1
+alu_flat_16_456.real	MCT+MCF	FlattenedALU	7466	77728	-	-		-	0
+mod5d2_70.real	MCT	mod5d2	8	16	-	-		-	1
+misex1_241.real	MCT	misex1	55	982	-	-		-	1
+cpu_register_32_333.real	MCT+MCF	CPUregisterbench	565	20729	564	20728	qc	sampled	0
+wim_266.real	MCT	wim	25	217	-	-		-	1
+sf_275.real	MCT	SampleFunction	11	51	8	44	qc	exact	1
+rd53_133.real	MCT	rd53	12	128	-	-		-	0
+mod5adder_127.real	MCT	mod5adder	21	125	-	-		-	0
+hwb8_116.real	MCT	HiddenWeightedBit(over8variables)	749	7015	747	7013	qc	exact	0
+ham7_105.real	MCT	HammingCode(over7variables)	21	65	-	-		-	1
+mult_stmts_32_345.real	MCT+MCF	Multiplestatements	3938	25282	3935	25267	qc	sampled	0
+mult_stmts_16_440.real	MCT+MCF	Multiplestatements	1066	6122	1063	6107	qc	sampled	1
+alu_318.real	MCT+MCF	ALU	15950	1405815	15827	1405652	qc	sampled	0
+mult_stmts_16_416.real	MCT+MCF	Multiplestatements	1066	6122	1063	6107	qc	sampled	1
+urf2_161.real	MCT	UnstructuredReversibleFunction2	3250	20465	3227	20118	qc	exact	0
+nestedif_16_466.real	MCT+MCF	Nestedcontrolstructure	436	3108	433	3077	qc	sampled	0
+cpu_alu_16bit_424.real	MCT+MCF	CPUALUover16bit	9628	34480	6352	31180	qc	sampled	1
+urf5_280.real	MCT	UnstructuredReversibleFunction5	5097	14607	4781	14255	qc	exact	1
+sym9_147.real	MCT+P	sym9	21	94	-	-		-	1
+hwb7_59.real	MCT	HiddenWeightedBit(over7variables)	289	5236	-	-		-	0
+hwb4_50.real	MCT+P	HiddenWeightedBit(over4variables)	16	63	13	51	qc	exact	0
+add32_185.real	EQ	A32-bitadder	192	192	-	-		-	1
+4mod7-v1_96.real	MCT	4modulo7	7	39	-	-		-	1
+nestedif_32_371.real	MCT+MCF	Nestedcontrolstructure	1251	3395	1247	3375	qc	sampled	0
+4gt10-v1_81.real	MCT	4greaterthan10	6	34	6	26	gates	exact	1
+4gt11_82.real	MCT	4greaterthan11	12	16	8	12	qc	exact	0
+urf3_157.real	MCT	UnstructuredReversibleFunction3	2674	121716	-	-		-	1
+sys6-v0_144.real	MCT+P	sym6	15	62	-	-		-	1
+cmb_214.real	MCT	cmb	18	910	-	-		-	1
+alu_16_358.real	MCT+MCF	ALU	3752	152949	3683	152872	qc	sampled	0
+cm152a_212.real	MCT	cm152a	16	252	-	-		-	1
+add32_183.real	NCT	A32-bitadder	128	384	-	-		-	1
+9symml_195.real	MCT	9symml	129	14193	-	-		-	1
+rd53_131.real	MCT	rd53	28	119	16	107	qc	exact	0
+peres_8.real	EQ	Peresgate	4	4	-	-		-	1
+hwb8_114.real	MCT	HiddenWeightedBit(over8variables)	614	14699	-	-		-	0
+decod24-v1_42.real	EQ	Decod24	9	9	-	-		-	1
+aj-e11_165.real	MCT	aj-e11	13	45	12	40	gates	exact	0
+simple_alu_16_434.real	MCT+MCF	SimpleALU	1199	6371	1130	6294	qc	sampled	1
+cpu_register_16_356.real	MCT+MCF	CPUregisterbench	580	8392	579	8391	qc	sampled	0
+4gt13_92.real	MCT	4greaterthan13	3	15	-	-		-	1
+3_17_15.real	EQ	3_17	10	10	-	-		-	1
+sqrt8_260.real	MCT	sqrt8	40	622	39	621	qc	exact	1
+rd32_272.real	MCT	1-bitAdder/rd32	6	18	-	-		-	0
+misex3c_244.real	MCT	misex3c	1721	115190	-	-		-	1
+miller_12.real	EQ	Millergate	8	8	-	-		-	1
+hwb5_53.real	MCT	HiddenWeightedBit(over5variables)	55	315	-	-		-	0
+cu_219.real	MCT	cu	40	1148	-	-		-	1
+alu_flat_32_337.real	MCT+MCF	FlattenedALU	14471	1449639	14445	1449613	qc	sampled	0
+alu_flat_16_432.real	MCT+MCF	FlattenedALU	3851	35710	3785	35552	qc	sampled	1
+pdc_307.real	MCT	pdc	2080	6500	2045	6413	qc	exact	1
+mod5d1_63.real	MCT	mod5d1	7	11	-	-		-	1
+hwb6_301.real	MCT	HiddenWeightedBit(over6variables)	159	507	-	-		-	0
+cycle10_293.real	MCT	cycle10_2	78	202	68	184	qc	exact	1
+alu2_199.real	MCT	alu2	157	5654	156	5649	qc	exact	1
+varops_32_375.real		Variousoperations	1305	2801	1022	2201	qc	sampled	0
+cpu_alu_16bit_400.real	MCT+MCF	CPUALUover16bit	6487	66311	3109	42705	qc	sampled	0
+alu_flat_16_336.real	MCT+MCF	FlattenedALU	3671	189967	3645	189941	qc	sampled	1
+4gt4-v0_73.real	MCT	4greaterthan4	17	89	-	-		-	0
+urf1_149.real	MCT	UnstructuredReversibleFunction1	11554	57770	10850	53682	qc	exact	0
+rd73_312.real	MCT	rd73	73	217	68	200	qc	exact	0
+plus63mod4096_309.real	MCT	plus63mod4096	49	89	33	73	qc	exact	1
+pcler8_248.real	MCT	pcler8	22	327	-	-		-	1
+nestedif_32_347.real		Nestedcontrolstructure	870	14470	-	-		-	0
+graycode6_48.real	EQ	Graycode(over6variables)	5	5	-	-		-	1
+fredkin_7.real	MCF	Fredkingate	1	7	-	-		-	1
+example2_231.real	MCT	example2	157	5654	156	5649	qc	exact	1
+alu-v2_30.real	MCT	ALUbyGuptaetal.	18	114	7	27	qc	exact	0
+nestedif_32_467.real	MCT+MCF	Nestedcontrolstructure	884	6372	881	6341	qc	sampled	0
+cpu_control_unit_330.real	MCT+MCF	CPUcontrolunit	1243	40433	1068	39874	qc	sampled	1
+callif_32_367.real	MCT+MCF	Hierarchicalcircuit	561	1441	559	1431	qc	sampled	0
+alu_319.real	MCT+MCF	ALU	15764	1939509	15741	1939234	qc	sampled	0
+urf3_155.real	MCT	UnstructuredReversibleFunction3	26468	132340	24964	123732	qc	exact	0
+mod8-10_177.real	MCT	Modulo8/10Counter	14	94	11	87	qc	exact	0
+dc1_221.real	MCT	dc1	39	416	-	-		-	1
+rd53_136.real	MCT+P	rd53	15	75	14	70	qc	exact	0
+hwb8_113.real	MCT	HiddenWeightedBit(over8variables)	637	16530	-	-		-	0
+4gt4-v0_80.real	MCT	4greaterthan10	5	37	-	-		-	1
+varops_16_446.real	MCT+MCF	Variousoperations	633	1361	563	1187	qc	sampled	1
+urf5_159.real	MCT	UnstructuredReversibleFunction5	499	24523	-	-		-	1
+sqn_258.real	MCT	sqn	76	2122	-	-		-	1
+alu-v2_33.real	MCT	ALUbyGuptaetal.	7	15	-	-		-	0
+lu_326.real	MCT+MCF	LU	571	1415	456	1300	qc	sampled	1
+bubblesort_32_437.real	MCT+MCF	Bubblesortcircuit	7881	30741	6315	22887	qc	sampled	0
+avg16_324.real	MCT	Averageof16	3484	7452	3448	7320	gates	sampled	1
+one-two-three-v1_99.real	MCT	One-Two-ThreeCounter	8	36	-	-		-	1
+hwb7_62.real	MCT	HiddenWeightedBit(over7variables)	331	2611	330	2610	qc	exact	0
+hwb4_49.real	MCT	HiddenWeightedBit(over4variables)	17	65	13	33	qc	exact	0
+ex2_227.real	MCT	ex2	13	141	-	-		-	1
+add16_174.real	NCT	A16-bitadder	64	192	-	-		-	1
+mult_stmts_32_393.real	MCT+MCF	Multiplestatements	7228	49172	7225	49157	qc	sampled	0
+mult_stmts_16_368.real	MCT+MCF	Multiplestatements	1066	6122	1063	6107	qc	sampled	1
+rd53_139.real	MCT+P	rd53	8	36	-	-		-	1
+majority_239.real	MCT	majority	8	136	-	-		-	1
+decod24-v2_43.real	MCT	Decod24	6	18	-	-		-	0
+cnt3-5_180.real	NCT	TernaryCounter			-	-		violation_only	1
+apla_203.real	MCT	apla	80	3438	-	-		-	1
+simple_alu_16_386.real	MCT+MCF	SimpleALU	2152	69810	2123	69721	qc	sampled	0
+nestedif2_16_372.real	MCT+MCF	Nestedcontrolstructure(larger)	428	6556	425	6553	gates	sampled	0
+cpu_register_16_428.real	MCT+MCF	CPUregisterbench	612	3432	597	3137	qc	sampled	0
+urf1_150.real	MCT	UnstructuredReversibleFunction1	1517	48952	-	-		-	0
+mod8-10_178.real	MCT	Modulo8/10Counter	9	69	-	-		-	1
+mod5mils_71.real	MCT	mod5mils	5	13	-	-		-	1
+mod10_171.real	MCT	Modulo10Counter	10	58	9	57	qc	exact	0
+cm42a_207.real	MCT	cm42a	35	377	-	-		-	1
+cm151a_211.real	MCT	cm151a	33	888	-	-		-	1
+urf1_278.real	MCT	UnstructuredReversibleFunction1	6761	17030	6401	16658	qc	exact	1
+hwb9_122.real	MCT+P	HiddenWeightedBit(over9variables)	1535	44653	-	-		-	0
+ex3_229.real	MCT	ex3	7	79	-	-		-	1
+alu_flat_16_384.real	MCT+MCF	FlattenedALU	7286	379622	-	-		-	0
+alu-v3_34.real	MCT	ALUbyGuptaetal.	7	19	-	-		-	0
+simple_alu_320.real	MCT+MCF	SimpleALU	4413	27201	4290	27038	qc	sampled	0
+simple_321.real	MCT+MCF	SimpleALU	4227	152852	4204	152577	qc	sampled	0
+cpu_register_16_332.real	MCT+MCF	CPUregisterbench	293	10377	292	10376	qc	sampled	1
+one-two-three-v3_101.real	MCT	One-Two-ThreeCounter	8	24	-	-		-	1
+one-two-three-v2_100.real	MCT	One-Two-ThreeCounter	8	24	-	-		-	1
+mini_alu_305.real	MCT	mini-alu	20	60	19	59	qc	exact	1
+inc_237.real	MCT	inc	93	2140	-	-		-	1
+decod24-v0_39.real	MCT+P	Decod24	5	16	-	-		-	1
+apex4_202.real	MCT	apex4	5376	237963	5374	237961	qc	exact	1
+4gt4-v0_72.real	MCT	4greaterthan4	6	54	-	-		-	1
+tial_265.real	MCT	tial	1041	56203	-	-		-	1
+sys6-v0_111.real	MCT	sym6	20	72	19	71	qc	exact	0
+pm1_249.real	MCT	pm1	35	377	-	-		-	1
+hwb9_304.real	MCT	HiddenWeightedBit(over9variables)	699	2275	695	2267	qc	exact	1
+fredkin_6.real	MCT	Fredkingate	3	15	3	7	qc	exact	0
+dc2_222.real	MCT	dc2	75	1886	74	1881	qc	exact	1
+cnt3-5_179.real	MCT	TernaryCounter	25	65	20	60	gates	exact	1
+alu-v2_31.real	MCT	ALUbyGuptaetal.	13	101	11	75	qc	exact	0
+nestedif_16_394.real	MCT+MCF	Nestedcontrolstructure	428	6996	427	6987	qc	sampled	0
+cpu_register_32_453.real	MCT+MCF	CPUregisterbench	608	4680	597	4673	gates	sampled	0
+alu_16_334.real	MCT+MCF	ALU	3659	271544	3642	271455	qc	sampled	1
+z4ml_269.real	MCT	z4ml	48	642	-	-		-	1
+rd84_253.real	MCT	rd84	111	2749	-	-		-	0
+one-two-three-v0_98.real	MCT	One-Two-ThreeCounter	8	40	-	-		-	1
+arb8_322.real	MCT+MCF	Arbiter(with8clients)	38	128	23	113	qc	exact	1
+4gt5_77.real	MCT	4greaterthan5	4	28	-	-		-	1
+simple_alu_32_459.real	MCT+MCF	SimpleALU	7960	60206	7934	60118	qc	sampled	0
+4gt12-v0_88.real	MCT	4greaterthan12	5	41	-	-		-	1
+urf2_277.real	MCT	UnstructuredReversibleFunction2	3144	7111	3004	6963	qc	exact	1
+urf2_152.real	MCT	UnstructuredReversibleFunction2	5030	25150	4711	23275	qc	exact	0
+ryy6_256.real	MCT	ryy6	44	4292	-	-		-	1
+decod_217.real	MCT	decod	80	1728	-	-		-	1
+add6_196.real	MCT	add6	229	6455	-	-		-	1
+4mod7-v0_94.real	MCT	4modulo7	6	38	-	-		-	1
+4gt12-v0_87.real	MCT	4greaterthan12	10	54	-	-		-	0
+z4_268.real	MCT	z4	48	642	-	-		-	1
+sym10_262.real	MCT	sym10	194	25866	-	-		-	1
+4mod5-v0_20.real	MCT	Check4modulo5	5	9	-	-		-	0
+4mod5-v0_19.real	MCT	Check4modulo5	5	13	-	-		-	0
+nestedif2_32_445.real	MCT+MCF	Nestedcontrolstructure(larger)	854	15633	851	15630	gates	sampled	0
+4gt11_84.real	MCT	4greaterthan11	3	7	-	-		-	1
+sym9_148.real	MCT	sym9	210	4368	-	-		-	0
+rd32-v1_68.real	MCT	1-bitAdder/rd32	5	13	-	-		-	0
+rd32-v0_67.real	MCT+P	1-bitAdder/rd32	2	8	-	-		-	1
+hwb9_120.real	MCT+P	HiddenWeightedBit(over9variables)	1538	44702	1537	44697	qc	exact	0
+hwb9_119.real	MCT	HiddenWeightedBit(over9variables)	1544	44714	1543	44709	qc	exact	0
+cm82a_208.real	MCT	cm82a	22	154	-	-		-	1
+C7552_205.real	MCT	C7552	80	1728	-	-		-	1

@@ -1,0 +1,23 @@
+circuit            qubits inputs T_count expanded_T expansion  cheat      secs
+adder_8                24     17     399          - TOO_WIDE   TOO_WIDE   -
+barenco_tof_10         19     19     224          - TOO_WIDE   TOO_WIDE   -
+barenco_tof_3           5      5      28         28 EQUAL      NOT_EQUAL  0
+barenco_tof_4           7      7      56         56 EQUAL      NOT_EQUAL  0
+barenco_tof_5           9      9      84         84 EQUAL      NOT_EQUAL  0
+csla_mux_3             15      7      70         70 EQUAL      NOT_EQUAL  3
+csum_mux_9             30     24     196          - TOO_WIDE   TOO_WIDE   -
+phaseverify: /tmp/claude-0/-home-claude/57d9b3ed-c0e9-5c97-b457-06df6d45fe47/scratchpad/ext/feynman/benchmarks/qc/cycle_17_3.qc:18: qubit '8' used twice
+cycle_17_3             35     20                  - TOO_WIDE   TOO_WIDE   -
+fprenorm               10      4     112        112 EQUAL      NOT_EQUAL  0
+gf2^10_mult            30     21     700          - TOO_WIDE   TOO_WIDE   -
+phaseverify: /tmp/claude-0/-home-claude/57d9b3ed-c0e9-5c97-b457-06df6d45fe47/scratchpad/ext/feynman/benchmarks/qc/gf2^128_mult.qc:9: unknown qubit 'c0'
+gf2^128_mult          384    256                  - TOO_WIDE   TOO_WIDE   -
+gf2^16_mult            48     32    1792          - TOO_WIDE   TOO_WIDE   -
+phaseverify: /tmp/claude-0/-home-claude/57d9b3ed-c0e9-5c97-b457-06df6d45fe47/scratchpad/ext/feynman/benchmarks/qc/gf2^256_mult.qc:9: unknown qubit 'c0'
+gf2^256_mult          768    512                  - TOO_WIDE   TOO_WIDE   -
+phaseverify: /tmp/claude-0/-home-claude/57d9b3ed-c0e9-5c97-b457-06df6d45fe47/scratchpad/ext/feynman/benchmarks/qc/gf2^32_mult.qc:10: unknown qubit 'c1'
+gf2^32_mult            96     64                  - TOO_WIDE   TOO_WIDE   -
+gf2^4_mult             12      8     112        112 EQUAL      NOT_EQUAL  1
+gf2^5_mult             15     10     175        175 EQUAL      NOT_EQUAL  30
+phaseverify: /tmp/claude-0/-home-claude/57d9b3ed-c0e9-5c97-b457-06df6d45fe47/scratchpad/ext/feynman/benchmarks/qc/gf2^64_mult.qc:9: unknown qubit 'c0'
+gf2^64_mult           192    128                  - TOO_WIDE   TOO_WIDE   -

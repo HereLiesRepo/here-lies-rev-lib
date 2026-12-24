@@ -1,0 +1,37 @@
+pathverify: nonlinear output wires (job OPT-PATHVERIFY-NONLINEAR-OUTPUTS-20261022; Claude-session-01QMeiBM)
+
+The blocker. After the [omega] repair, 11 compilations in CLASSICAL_CT_20261022.tsv were still UNKNOWN. Dumping the
+variables left showed one shape in all of them: every term holding a stuck y was 4 y m, so [HH] applied, and the
+constraint Q = 0 had a path variable z that solves it, but z sat in an output wire and Q was nonlinear. pathverify
+kept output wires as parities and refused that substitution, so nothing moved.
+
+The change (verifier/pathverify.c). [HH] solves z := R wherever z occurs; that holds for any boolean R, outputs
+included. An output wire a nonlinear R reaches is now held as a boolean polynomial (exact XOR of monomials, products
+idempotent, pairs cancel) and goes back to a parity the moment it is affine again. A wire still nonlinear at the end
+is never read as the identity (with no path variables left the polynomial is unique, so that is NOT_EQUAL; with some
+left, UNKNOWN), and the diagonal-entry refuter declines to judge while any output is nonlinear. A monomial past MAXDEG
+ends the run REFUSED. Guess mode keeps its own handling (it pins instead).
+
+Controls. pathverify selftest: 3 new, 47 in all, every one holds: a wire made nonlinear (z := ab + d + 1, checked on
+all 32 assignments and that a is counted once), the same wire made affine again (back to a parity, z and d no longer
+counted), and a refusal past MAXDEG. Mutations (temporary copies): dropping R's constant on either path, never going
+back to a parity, or counting a variable twice each fail 2 or 3 controls. The public court (make -f phase/Makefile.phase
+proof) now proves phase/controls/nonlinear_output_control.qc (RevLib misex1_241, its own gates) EQUAL to its Toffoli
+compilation (.out.qc) and refuses that compilation with one Toffoli dropped; main's pathverify answered UNKNOWN there.
+
+Before and after (old = main f5465a1, new = this change, 300 s each, same 44 pairs as PATHVERIFY_NONLINEAR_OMEGA):
+  every previously undecided pair is now EQUAL: misex1_241 ct and rt, dc2_222 ct and rt, inc_237 ct, sao2_257 ct,
+  C7552_205 ct, decod_217 ct, varops_16_470 ct (UNKNOWN -> EQUAL, each under 1 s; varops was 18 s), tial_265 rt (no
+  verdict in 300 s -> EQUAL in 47 s). Outside that list: sao2_257, inc_237, varops_16_470, C7552_205 and decod_217 with
+  relative-phase Toffolis are EQUAL too. The 31 benchmark EQUALs: the same verdicts and the same global phases. The 2
+  REFUSED files (no .v line) unchanged. apex4_202 rt still EQUAL (129 s -> 89 s).
+Independent checks:
+  The 6 Toffoli compilations of width 14 to 21 (misex1, dc2, inc, sao2, C7552, decod) are phase-free; a separate
+  scratch simulator (not committed) finds the same permutation as the record on every input (16,384 to 2,097,152 each)
+  and finds a dropped Toffoli at input 0.
+  Planted cheaters against the new prover: 24 on those six (a Toffoli dropped, a target swapped with a control, an X
+  dropped, a T added), all NOT_EQUAL; 3 on varops_16_470 (a Toffoli dropped at three places): 2 NOT_EQUAL, 1 no verdict
+  in 300 s; 30 on the benchmark outputs (one T flipped to T*): 20 NOT_EQUAL, 10 UNKNOWN, 1 no verdict, 0 EQUAL.
+  varops_16_470 is 96 lines wide: its EQUALs rest on pathverify alone.
+Table: CLASSICAL_CT_20261022.tsv updated (149 compilations proven, was 144). The cuts for the newly proven rows are
+NOT RUN yet; they are in the background rerun.

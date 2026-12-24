@@ -1,0 +1,133 @@
+{
+  "schema": "pla-fd-author-verification.v1",
+  "status": "VERIFIED_ARTIFACTS_READY_FOR_INDEPENDENT_ACCEPTANCE",
+  "at_utc": "2026-10-23T19:29:15.005866+00:00",
+  "author": "/root/paper_consistency_gate",
+  "review_independence": "The verifier and court author performed this verification. This is not an independent reviewer PASS; parent/root or another author-separate reviewer must make the acceptance decision.",
+  "product_writes": false,
+  "native_inclusion": {
+    "source_path": "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/tools/check_pla.c",
+    "source_sha256": "4ed1d9a4c7a54e948cb49118f8c715e5cc370e5b3a913ec06fd918e898b2df29",
+    "court_path": "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/tools/test_check_pla.sh",
+    "court_sha256": "176ae0d63edd6a80fe78297099556cb10705642a7b09d8002742e901ebe9a68e",
+    "proposed_product_paths": [
+      "tools/check_pla.c",
+      "tools/test_check_pla.sh"
+    ],
+    "compile": "cc -std=c11 -O2 -Wall -Wextra -Wpedantic -o BUILD/check_pla tools/check_pla.c",
+    "court": "sh tools/test_check_pla.sh /absolute/BUILD/check_pla",
+    "single_obligation": "BUILD/check_pla SOURCE.pla CIRCUIT.real",
+    "dependencies": "C11 with uint64_t; libc only in checker. Shell court uses sh, awk, sed, grep, tr, mktemp and standard filesystem utilities. No Python runtime or repository source dependencies.",
+    "binary_sha256": "5cb519e27e003f22b28fd84f34531d1b53ff81189ffe07933c21432d304fae99",
+    "commit_binaries": false,
+    "admission": "Existing paper claim retained; no scope or native state changed by this author verification. Product installation requires integrator admission."
+  },
+  "primary_semantics": {
+    "url": "https://www.cs.nthu.edu.tw/~cad/cad90/Problems/P5/espresso.5.pdf",
+    "pdf_sha256": "f87a51ef40dbbd7795cbd347ac12524609203381dce8460b2db9da80d3b96ed3",
+    "text_sha256": "e9b8373b157f01c7cb58623e7289eeb96d97f9b0f0bafa1e6fbed0635a91a590",
+    "manual_evidence": [
+      "Printed p2/text89-90: OFF complement of ON union DC; overlapping ON/DC counts DC.",
+      "Text118-120: default fd, 1 ON, 0 no contribution, - DC.",
+      "Text115-117: explicit type f, - and0 have no contribution.",
+      "Text127-129: ~ has no contribution regardless of type; numeric aliases exist but this checker explicitly refuses them.",
+      "Text53-57: Espresso also accepts EOF or .end; this checker intentionally supports mandatory .e only for PLA."
+    ]
+  },
+  "source_checks": [
+    {
+      "lines": "check_pla.c:29-74",
+      "result": "Byte-aware dynamically grown input checks NUL/nontext and read errors before comments/tokenization; no fixed line/token truncation. Allocation and decimal conversion reject representational overflow."
+    },
+    {
+      "lines": "check_pla.c:77-137",
+      "result": "Header/body/end state, header uniqueness, exact widths and label lookup fail closed. Unsupported directives and misplaced/trailing text refuse."
+    },
+    {
+      "lines": "check_pla.c:138-169",
+      "result": "Gate shape and distinct operands checked before use; MCT XOR product, controlled Fredkin swap, Peres and inverse operations match independent truth-table fixtures."
+    },
+    {
+      "lines": "check_pla.c:170-215",
+      "result": "PLA input/output names unique. Every PLA input maps to one free REAL wire; no additional free inputs; remaining constants fixed. All named outputs checked independently of garbage."
+    },
+    {
+      "lines": "check_pla.c:216-266",
+      "result": "Low at most6 input bits represented by64 lanes; higher bits enumerate with a byte counter, avoiding fixed integer shifts/input cap. Every assignment visited, including k0. Exact ON/DC unions computed per output; XOR comparison masked by complementDC. Witness care mask explicit, all-DC outputs counted."
+    }
+  ],
+  "existing_court": {
+    "log": "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/court.log",
+    "sha256": "1776ca6ee4692e8063c071fbd40766fd8dbfcd560b8cda160164f637c5a0f80f",
+    "optimized": "26 positives,15 counterexamples,45 malformed refusals PASS",
+    "ubsan": "26 positives,15 counterexamples,45 malformed refusals PASS",
+    "native": "light/owner1thread512MiB request,3.7s33MBexit0",
+    "reuse": "No repeated checker runs during this verification; unchanged frozen hashes and existing logs revalidated.",
+    "semantic_controls": [
+      "Defaultfd/explicitfd versus explicitf",
+      "DC-over-ON",
+      "~ no contribution versus DC",
+      "0 no contribution rather than OFF constraint",
+      "per-output care masks",
+      "all-DC outputs explicitly unconstrained",
+      "hand-written MCT/Fredkin/Peres/inverse truth tables",
+      "k0,k7 batch boundary,k65 immediate witness",
+      "input/output permutation and fixed constants",
+      "output garbage cannot omit required PLA output"
+    ]
+  },
+  "primary_receipts": {
+    "path": "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/primary-results.json",
+    "sha256": "d92a7a7ca63e76e5b9ab24b49890d7b01c2297b1d3953dc69885b781afd5ca82",
+    "unique_obligations": 90,
+    "counts": {
+      "EQUAL_EVERY_INPUT": 84,
+      "EQUAL_EVERY_CARE_INPUT": 4,
+      "DIFFERENT": 2
+    },
+    "appended_NOT_controls": 88,
+    "native": "light/owner1thread512MiB request,25.0s7MBexit0",
+    "validation": "Rehashed source, binary, shell court, every declared artifact, all90 exact PLA/circuit inputs, all verdict stdout/stderr. All88 negative files equal original text plus exactly one NOT on first PLA-named output. Each negative witness has care1 on that output and differs there; other cared outputs agree. No changed PLA/care domain."
+  },
+  "rd84": {
+    "receipt": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/receipt.json",
+    "sha256": "40d1be6eed46df5a3c82755afd26803e28b5ef79e3e6e453986f300aabadb066",
+    "status": "NEW_EXPLICIT_BINDING_RECEIPTS_VERIFIED",
+    "original_status": "Both original circuits DIFFERENT: pla_inputs10000000 expected1000 actual0100. Original counterexample is retained.",
+    "new_mapping": {
+      "s0": 2,
+      "s1": 3,
+      "s2": 0,
+      "s3": 1
+    },
+    "verification": "Rehashed original/corrected circuits, sourcePLA and positive/negative logs. Byte comparison confirms only .outputs and .garbage changed, first4 outputs required; no gates/wires/constants changed. Existing C logs prove all256 inputs after this disclosed new binding.",
+    "limitation": "This verifies a newly disclosed specification binding; not evidence that historical output labels meant the corrected mapping."
+  },
+  "in2": {
+    "status": "NEW_POSITIONAL_MAPPING_AND_TERMINATOR_NORMALIZATION_RECEIPTS_VERIFIED",
+    "receipt": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/receipt.json",
+    "sha256": "3d7426beac5b5d29e6e772ef8ea106501986e9aadc10f0103aa05f7128dfbe9d",
+    "source_sha256": "41c57210cb5f8ac3e3d7591f40fe1a5de0ac7a068594adbf5efc5befce5363f4",
+    "mapped_sha256": "d954b16995d2186609f23d89b3f3038fd3e1a9a014167d0f2739f1e6a4b71e45",
+    "verification": "Verified mapped bytes equal exact new .ilb/.ob prefix plus every original source byte plus newline+.e. Rehashed fixed checker/source, both original circuit files and all4 verdict logs. Existing original reference and candidate each EQUAL_EVERY_INPUT on2^19 assignments; both appendedNOT controls DIFFERENT with all10 outputs cared. Initial unsupportedEOF refusals remain under initial-missing-end-refusal/. No checker replay.",
+    "limitation": "This validates a recovered institutional MCNC specification under explicit new positional labels. It does not recover the missing original RevLib file or establish historical mapping intent."
+  },
+  "scope_limits": [
+    "Only defaultfd and explicitf/fd; input01-, output01-~; mandatory .e. Numeric aliases, other.types, .phase and multivalued syntax refuse.",
+    "REALversion1.0, positive-control MCT/Fredkin/Peres/inverse; unsupported syntax refuses.",
+    "EQUAL_EVERY_CARE_INPUT proves only original care domain. DC values may differ; no full-domain equality claimed there.",
+    "Arbitrary input count has exponential runtime; outside timeout or resource interruption no equality verdict. Allocation failure refuses.",
+    "Trusted native C computation with independent gate fixtures, not a proof trace accepted by a separately verified kernel.",
+    "Source-to-benchmark association, disclosed header repairs, final ledger admission and publication are separate integrator obligations."
+  ],
+  "separate_independent_review": {
+    "path": "/workspace/scratch/revlib-paper-repair-20261023/control/pla-fd-independent-source-review.json",
+    "sha256": "6457e7dc4a1e22756fc9e954a2c3eb64bd379d0fa005056f0dff22c9e201a503",
+    "authority": "Independent parent/root report; author does not substitute this verification for that review."
+  },
+  "supported_scope_documentation": {
+    "path": "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/README.md",
+    "sha256": "56aa005d92cd18cadcc5b0ed29044a287494c060ec5886140d6ef829463a30bb",
+    "strict_pla_terminator": "Explicit .e required; Espresso EOF/.end forms outside supported subset; byte-preserving disclosed normalization separate."
+  }
+}

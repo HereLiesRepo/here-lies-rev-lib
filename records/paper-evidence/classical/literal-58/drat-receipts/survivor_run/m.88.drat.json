@@ -1,0 +1,24 @@
+{
+  "mode": "drat",
+  "started_utc": "2026-10-23T19:54:59.599606+00:00",
+  "seconds": 289.8638707229984,
+  "command": [
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/solver-sources/drat-trim-2e3b2dc0ecf938addbd779d42877b6ed69d9a985/drat-trim",
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/tmp/verify_all.217499/m.88.cnf",
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/tmp/verify_all.217499/m.88.drat"
+  ],
+  "returncode": 0,
+  "timed_out": false,
+  "child_maxrss_kib": 377088,
+  "address_space_limit_bytes": 1073741824,
+  "binary_sha256": "b6974d090765ed6191d94fede7a082e58b5020c655865a27a2ad98214f6a3f74",
+  "cnf_sha256": "a629c942cc66058b8c2610996cc8aed69f2e9149aef7419d1b562daf819e5b24",
+  "proof_sha256": "cac48b564c09ddf70c899fd74152ebafb223fa5806770b09753ca849b826694e",
+  "proof_bytes": 199778128,
+  "log_sha256": "56fcc711e13d451fe509102087604a2813733fe4e31f71e63ddb92641a304556",
+  "verification_log": "m.88.drat.log",
+  "proof_retention": "This instrumented survivor replay retains CNF/DRAT files, hashes and logs.",
+  "helper_sha256": "d28a4fa1aeb6f7e0090e81bd7eec4e35f12bd4bb3c9a7c26710fb94d58cbcc70",
+  "wall_timeout_seconds": null,
+  "verifier_binary_sha256": "4a45a6f60ce4149e73c3240cfaaf196660aaaab5d74487a777ce4845a1d2d3ea"
+}

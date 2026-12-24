@@ -1,0 +1,3 @@
+mitm 0 MCT+P raw/real/rd32-v1_69.real mitm: OPTIMAL qc 9 in library MCT+P -- no cheaper circuit exists (every circuit of cost <= 8 covered) raw/real/rd32-v1_69.real lines=4 free=3 gates 3 -> 6 qc 9 -> 9 equivalent=yes resynth=mitm OPTIMAL 
+mitm 0 MCT raw/real/toffoli_double_4.real mitm: OPTIMAL qc 7 in library MCT -- no cheaper circuit exists (every circuit of cost <= 10 covered) raw/real/toffoli_double_4.real lines=4 free=4 gates 2 -> 3 qc 10 -> 7 equivalent=yes resynth=mitm OPTIMAL 
+mitm 0 MCT raw/real/rd32-v1_68.real mitm: OPTIMAL qc 10 in library MCT -- no cheaper circuit exists (every circuit of cost <= 12 covered) raw/real/rd32-v1_68.real lines=4 free=3 gates 5 -> 6 qc 13 -> 10 equivalent=yes resynth=mitm OPTIMAL 

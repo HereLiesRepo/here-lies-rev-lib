@@ -1,0 +1,58 @@
+{
+  "name": "mutant3",
+  "identity": {
+    "encoder_source_sha256": "a03ad97559a2a9ee1f7829dd1c64a4ba2e238e4a0ca0426503ebbedcd3b0b79f",
+    "encoder_binary_sha256": "8d20ec049db2bcb8e80e4b5fb3efa28615d8be04ed5678ff550258cef359e136",
+    "public_verifier_source_sha256": "3acad2ed2d766091995bdf755174bda6a96152df0ccbaef5314ef4c1dd4aee5b",
+    "solver_sha256": "f428eddedf0c1bb2ccc327532e66cd076d2f6f40521d0d715f334d29aaf142a3",
+    "drat_trim_sha256": "b6974d090765ed6191d94fede7a082e58b5020c655865a27a2ad98214f6a3f74",
+    "primary_source_sha256": "1b72157c1db13e132fc8b3f4653a9298b86c3320b88677b9a3ae4327d0f1bc16",
+    "original_reference_sha256": "2c7a308d75d3168652a48c86f11a8570d9993c268e761852966f0fe1f98002cb",
+    "original_candidate_sha256": "17c53434d460be88afe467de76c1c16cdb88bdda5278bfa7d53bdbaa82ff8efe"
+  },
+  "expected_solver_returncode": 10,
+  "stages": [
+    {
+      "stage": "miter",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/source_miter",
+        "3",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/mutant3.cnf",
+        "mutant"
+      ],
+      "returncode": 0,
+      "seconds": 0.006455758004449308,
+      "address_space_cap_bytes": 1073741824,
+      "wall_timeout_seconds": null,
+      "log_sha256": "d90188cdfd2b4055261363d8ca38d503e714eaf8af1134d2a8689c4d3ab153a5",
+      "log": "mutant3.miter.log"
+    },
+    {
+      "stage": "kissat",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/solver-sources/kissat-8af8e56f174b778aef3aa45af9f739b2a5f492c2/build/kissat",
+        "-q",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/mutant3.cnf",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/mutant3.drat"
+      ],
+      "returncode": 10,
+      "seconds": 0.00525314400147181,
+      "address_space_cap_bytes": 1073741824,
+      "wall_timeout_seconds": null,
+      "log_sha256": "95dcb85a0e3864670700b0641358b5b070be3661525dbdd1365f68c743d61d51",
+      "log": "mutant3.kissat.log"
+    }
+  ],
+  "expectation_met": true,
+  "verdict": "SAT",
+  "cnf": {
+    "path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/mutant3.cnf",
+    "sha256": "5635cea5076b879b6633eec597e8b04149b1666a2ad1e9284833351fa98edac8",
+    "bytes": 46305
+  },
+  "drat_proof": {
+    "path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/mutant3.drat",
+    "sha256": "0624bb638cc53dcae08be3e3c4ca933fa7f2b3ea84e0e376230f8915741a2f3c",
+    "bytes": 460
+  }
+}

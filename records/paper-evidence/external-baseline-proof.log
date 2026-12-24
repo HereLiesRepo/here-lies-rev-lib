@@ -1,0 +1,83 @@
+INITIAL CHECKS IN UPSTREAM DECLARATION ORDER
+maslov:hwb5-33-71.real -> hwb5_53.real
+equivalent=yes
+maslov:hwb07-n7-gc612-qc1737.real -> hwb7_59.real
+equivalent=yes
+maslov:hwb08-n8-gc1604-qc4862.real -> hwb8_113.real
+equivalent=yes
+maslov:hwb09-n9-gc4014-qc12293.real -> hwb9_119.real
+equivalent=yes
+lee2021:urf1_278 -> urf1_278.real
+equivalent=NO
+lee2021:urf2_277 -> urf2_277.real
+equivalent=NO
+lee2021:urf3_279 -> urf3_279.real
+equivalent=NO
+lee2021:urf5_280 -> urf5_280.real
+equivalent=NO
+maslov:symmetric_6-n7-gc41-qc206.real -> sym6_145.real
+equivalent=yes
+maslov:symmetric_9-n10-gc347-qc1975.real -> sym9_148.real
+equivalent=yes
+
+FINAL CHECKS WITH DOCUMENTED WIRE ALIGNMENT AND NEGATIVE CONTROLS
+revverify equiv hwb5_53.real maslov-hwb5-33-71.positive.real
+equivalent=yes
+revverify equiv hwb5_53.from_hwb5-33-71.real maslov-hwb5-33-71.positive.real
+equivalent=yes
+revverify equiv hwb5_53.real negative-final-X-maslov-hwb5-33-71.positive.real
+equivalent=NO
+revverify equiv hwb7_59.real maslov-hwb07-n7-gc612-qc1737.positive.real
+equivalent=yes
+revverify equiv hwb7_59.real maslov-hwb07-n7-gc612-qc1737.positive.real
+equivalent=yes
+revverify equiv hwb7_59.real negative-final-X-maslov-hwb07-n7-gc612-qc1737.positive.real
+equivalent=NO
+revverify equiv hwb8_113.real maslov-hwb08-n8-gc1604-qc4862.positive.real
+equivalent=yes
+revverify equiv hwb8_113.real maslov-hwb08-n8-gc1604-qc4862.positive.real
+equivalent=yes
+revverify equiv hwb8_113.real negative-final-X-maslov-hwb08-n8-gc1604-qc4862.positive.real
+equivalent=NO
+revverify equiv hwb9_119.real maslov-hwb09-n9-gc4014-qc12293.positive.real
+equivalent=yes
+revverify equiv hwb9_119.from_hwb09-n9-gc4014-qc12293.real maslov-hwb09-n9-gc4014-qc12293.positive.real
+equivalent=yes
+revverify equiv hwb9_119.real negative-final-X-maslov-hwb09-n9-gc4014-qc12293.positive.real
+equivalent=NO
+revverify equiv urf1_278.real mapped-lee-URF1_out(d4,1752).real
+equivalent=yes
+revverify equiv urf1_278.real mapped-lee-URF1_out(d4,1752).real
+equivalent=yes
+revverify equiv urf1_278.real negative-final-X-mapped-lee-URF1_out(d4,1752).real
+equivalent=NO
+revverify equiv urf2_277.real mapped-lee-URF2_out(d6,654).real
+equivalent=yes
+revverify equiv urf2_277.real mapped-lee-URF2_out(d6,654).real
+equivalent=yes
+revverify equiv urf2_277.real negative-final-X-mapped-lee-URF2_out(d6,654).real
+equivalent=NO
+revverify equiv urf3_279.real mapped-lee-URF3_out(d4,4382).real
+equivalent=yes
+revverify equiv urf3_279.real mapped-lee-URF3_out(d4,4382).real
+equivalent=yes
+revverify equiv urf3_279.real negative-final-X-mapped-lee-URF3_out(d4,4382).real
+equivalent=NO
+revverify equiv urf5_280.real mapped-lee-URF5_out.real
+equivalent=yes
+revverify equiv urf5_280.real mapped-lee-URF5_out.real
+equivalent=yes
+revverify equiv urf5_280.real negative-final-X-mapped-lee-URF5_out.real
+equivalent=NO
+revverify --intended equiv sym6_145.real maslov-symmetric_6-n7-gc41-qc206.positive.real
+equivalent=yes
+revverify --intended equiv sym6_145.real maslov-symmetric_6-n7-gc41-qc206.positive.real
+equivalent=yes
+revverify --intended equiv sym6_145.real negative-final-X-maslov-symmetric_6-n7-gc41-qc206.positive.real
+equivalent=NO
+revverify --intended equiv sym9_148.real maslov-symmetric_9-n10-gc347-qc1975.positive.real
+equivalent=yes
+revverify --intended equiv sym9_148.real maslov-symmetric_9-n10-gc347-qc1975.positive.real
+equivalent=yes
+revverify --intended equiv sym9_148.real negative-final-X-maslov-symmetric_9-n10-gc347-qc1975.positive.real
+equivalent=NO

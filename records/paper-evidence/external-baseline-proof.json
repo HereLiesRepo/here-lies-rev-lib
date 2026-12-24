@@ -1,0 +1,876 @@
+{
+  "schema": "revlib-external-baseline-equivalence.v1",
+  "date_utc": "2026-10-23",
+  "result": "PASS_ALL_TEN_BASELINES_AND_CONTROLS",
+  "summary": {
+    "baselines": 10,
+    "maslov": 6,
+    "lee2021": 4,
+    "strict_full_permutation_baselines": 8,
+    "intended_output_baselines": 2,
+    "positive_comparisons": 20,
+    "negative_controls_rejected": 10
+  },
+  "verifier": {
+    "source_commit": "c5d4552223a4db92a7359354a29c4eb4607c3ccd",
+    "source_path": "verifier/revverify.c",
+    "source_sha256": "3acad2ed2d766091995bdf755174bda6a96152df0ccbaef5314ef4c1dd4aee5b",
+    "binary_sha256": "4a45a6f60ce4149e73c3240cfaaf196660aaaab5d74487a777ce4845a1d2d3ea",
+    "build_command": "cc -std=c11 -O2 -o revverify verifier/revverify.c",
+    "compiler": "cc (Debian 14.2.0-19) 14.2.0"
+  },
+  "records_sha256": "b4a27d78bd326aa9262e8c02be927d8bfcfbc8c32a3ec8146988cfdba00c9a19",
+  "cost_receipt_sha256": "3b27b3593db844c869544eca9d3c77ea368d71563a4e8372763ec9f2c21fcfcb",
+  "semantics": "Each external baseline was exhaustively compared against its named RevLib reference and separately against the claimed candidate. Four hwb and four URF baselines have no constants or garbage and are checked on every input and every output. sym6 and sym9 use the same fixed-zero input and retained function output as their RevLib references, under --intended. The first file supplies output interpretation. No sampling or SAT fallback occurred; every positive command returned exit 0 with equivalent=yes.",
+  "conversion": "Maslov TFC gates are mapped to positive-control .real gates by X conjugation around each negative control. Literal conversions preserve all such gates without optimization. The generic conversion script is hashed below; original TFC URLs and original/converted hashes are recorded per case.",
+  "lee_alignment": "The four upstream Lee artifacts use ascending wire declarations while the RevLib-aligned derived circuits use descending order. Reverse .variables, .inputs and .outputs declaration lists while leaving every gate and operand label unchanged. This is a wire-label convention alignment, not insertion of SWAP gates, and leaves gate count, QC, constants, garbage and function dimensionality unchanged. Existing records/cc-by-nc-sa/NOTICE.md states that line order was mapped to RevLib. The initial unaligned checks correctly returned NO and are retained in the log.",
+  "negative_controls": "Append one NOT after each aligned baseline on its last declared wire. That wire is retained in all ten checks; for sym6/sym9 it is the single function output. Every mutated comparison returned exit 1 with equivalent=NO.",
+  "resource_gate": {
+    "native_class": "light",
+    "priority": "owner",
+    "threads": 1,
+    "memory_request_mib": 512,
+    "queue_seconds": 0,
+    "wall_seconds": 2.1,
+    "peak_rss_mib": 11,
+    "exit_code": 0
+  },
+  "initial_unaligned_results": [
+    {
+      "source": "maslov:hwb5-33-71.real",
+      "source_url": "https://reversiblebenchmarks.github.io/hwb5-33-71.tfc",
+      "original_source_sha256": "d584cab6f452ed2a6880d2bb1f6dbd237f7010bd8b3f91ccfe70ad5c2782f08c",
+      "checked_source_file": "maslov-hwb5-33-71.positive.real",
+      "checked_source_sha256": "2d0304a0f5cd254d8dd77de82a355a38cf1ff93d9493b0cd2d881ee6c9b45485",
+      "reference": "hwb5_53.real",
+      "reference_sha256": "540d3dc12eb3ac7b09865622d13dbca84bdc2e32b318f8e6ff3a184bc9dcd05e",
+      "candidate": "records/circuits/hwb5_53.from_hwb5-33-71.real",
+      "embedding": "5_0_0",
+      "mode": "strict",
+      "command": [
+        "revverify",
+        "equiv",
+        "references/hwb5_53.real",
+        "baselines/maslov-hwb5-33-71.positive.real"
+      ],
+      "exit_code": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "wall_seconds": 0.05405133500607917,
+      "result": "EXHAUSTIVE_EQUAL",
+      "free_inputs": 5
+    },
+    {
+      "source": "maslov:hwb07-n7-gc612-qc1737.real",
+      "source_url": "https://reversiblebenchmarks.github.io/hwb07-n7-gc612-qc1737.tfc",
+      "original_source_sha256": "e27ea21d04c3005fd2ea8f1b81977cc5da5543f648836303d6e7866892a9068e",
+      "checked_source_file": "maslov-hwb07-n7-gc612-qc1737.positive.real",
+      "checked_source_sha256": "5beb64ba41f190533dfe30346254dbf8d9489545f0abf4fbfbc870084b741cf0",
+      "reference": "hwb7_59.real",
+      "reference_sha256": "57e30e4e8a5007d89e6820d0b0b813b7aba37f960f76830051cf4b708702d911",
+      "candidate": "records/circuits/hwb7_59.real",
+      "embedding": "7_0_0",
+      "mode": "strict",
+      "command": [
+        "revverify",
+        "equiv",
+        "references/hwb7_59.real",
+        "baselines/maslov-hwb07-n7-gc612-qc1737.positive.real"
+      ],
+      "exit_code": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "wall_seconds": 0.009112081002967898,
+      "result": "EXHAUSTIVE_EQUAL",
+      "free_inputs": 7
+    },
+    {
+      "source": "maslov:hwb08-n8-gc1604-qc4862.real",
+      "source_url": "https://reversiblebenchmarks.github.io/hwb08-n8-gc1604-qc4862.tfc",
+      "original_source_sha256": "261da1ed247eadc7e5c0155149e411125d3e759b938e915248ae248e14177355",
+      "checked_source_file": "maslov-hwb08-n8-gc1604-qc4862.positive.real",
+      "checked_source_sha256": "0ff1d5caa10e0b80f2d1bf20f7e7db280fc56facc0e339ab701849fd74082f08",
+      "reference": "hwb8_113.real",
+      "reference_sha256": "71cbaa9f99e85cc6da2e4b959e507441e353a52891edb0422185f95d49860ef0",
+      "candidate": "records/circuits/hwb8_113.real",
+      "embedding": "8_0_0",
+      "mode": "strict",
+      "command": [
+        "revverify",
+        "equiv",
+        "references/hwb8_113.real",
+        "baselines/maslov-hwb08-n8-gc1604-qc4862.positive.real"
+      ],
+      "exit_code": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "wall_seconds": 0.037470966002729256,
+      "result": "EXHAUSTIVE_EQUAL",
+      "free_inputs": 8
+    },
+    {
+      "source": "maslov:hwb09-n9-gc4014-qc12293.real",
+      "source_url": "https://reversiblebenchmarks.github.io/hwb09-n9-gc4014-qc12293.tfc",
+      "original_source_sha256": "5cea1291633459e4dd0bc0511dd72c3a83ef4a6b49af01d66ea4e860688ee536",
+      "checked_source_file": "maslov-hwb09-n9-gc4014-qc12293.positive.real",
+      "checked_source_sha256": "99c4771a693e04119e661eda7ff4c4d4d0826cea1be3d958f82b06f6229f45f0",
+      "reference": "hwb9_119.real",
+      "reference_sha256": "1349b0771c66750588031148cbdc021a5fd5563fc153337be5922fb3967f4c66",
+      "candidate": "records/circuits/hwb9_119.from_hwb09-n9-gc4014-qc12293.real",
+      "embedding": "9_0_0",
+      "mode": "strict",
+      "command": [
+        "revverify",
+        "equiv",
+        "references/hwb9_119.real",
+        "baselines/maslov-hwb09-n9-gc4014-qc12293.positive.real"
+      ],
+      "exit_code": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "wall_seconds": 0.014357508000102825,
+      "result": "EXHAUSTIVE_EQUAL",
+      "free_inputs": 9
+    },
+    {
+      "source": "lee2021:urf1_278",
+      "source_url": "https://raw.githubusercontent.com/ReversibleLogicCircuit/SizeReduction/9eb5ee91902e1a0d410b821cb2cd53fac746bc78/benchmark/URF1_out%28d4%2C1752%29.real",
+      "original_source_sha256": "cade6786fcf4625c8adafe162ae1ad6608fdbe6a60d06db6c59b0e1181d4ab16",
+      "checked_source_file": "lee-URF1_out(d4,1752).real",
+      "checked_source_sha256": "cade6786fcf4625c8adafe162ae1ad6608fdbe6a60d06db6c59b0e1181d4ab16",
+      "reference": "urf1_278.real",
+      "reference_sha256": "3ffcdf39ca2e3c158e8f4cb0d7ab39042c7d4b8a8c78f43f3af9231711d6bd0b",
+      "candidate": "records/cc-by-nc-sa/urf1_278.real",
+      "embedding": "9_0_0",
+      "mode": "strict",
+      "command": [
+        "revverify",
+        "equiv",
+        "references/urf1_278.real",
+        "baselines/lee-URF1_out(d4,1752).real"
+      ],
+      "exit_code": 1,
+      "stdout": "equivalent=NO\n",
+      "stderr": "",
+      "wall_seconds": 0.013192881997383665,
+      "result": "FAILED",
+      "free_inputs": 9
+    },
+    {
+      "source": "lee2021:urf2_277",
+      "source_url": "https://raw.githubusercontent.com/ReversibleLogicCircuit/SizeReduction/9eb5ee91902e1a0d410b821cb2cd53fac746bc78/benchmark/URF2_out%28d6%2C654%29.real",
+      "original_source_sha256": "f68b5f0a67872b9b54f1834649e0200b3a491cf4ccec140ce1dc655059c1dd3a",
+      "checked_source_file": "lee-URF2_out(d6,654).real",
+      "checked_source_sha256": "f68b5f0a67872b9b54f1834649e0200b3a491cf4ccec140ce1dc655059c1dd3a",
+      "reference": "urf2_277.real",
+      "reference_sha256": "d9bda63079ea1bb552d400bc479cc4b74e02a7abf983ab021df8b6e3af59e577",
+      "candidate": "records/cc-by-nc-sa/urf2_277.real",
+      "embedding": "8_0_0",
+      "mode": "strict",
+      "command": [
+        "revverify",
+        "equiv",
+        "references/urf2_277.real",
+        "baselines/lee-URF2_out(d6,654).real"
+      ],
+      "exit_code": 1,
+      "stdout": "equivalent=NO\n",
+      "stderr": "",
+      "wall_seconds": 0.006287320997216739,
+      "result": "FAILED",
+      "free_inputs": 8
+    },
+    {
+      "source": "lee2021:urf3_279",
+      "source_url": "https://raw.githubusercontent.com/ReversibleLogicCircuit/SizeReduction/9eb5ee91902e1a0d410b821cb2cd53fac746bc78/benchmark/URF3_out%28d4%2C4382%29.real",
+      "original_source_sha256": "b8687842952a6dcf9518d4a65347f044e07e7f5b4b127759a0169ae827acf773",
+      "checked_source_file": "lee-URF3_out(d4,4382).real",
+      "checked_source_sha256": "b8687842952a6dcf9518d4a65347f044e07e7f5b4b127759a0169ae827acf773",
+      "reference": "urf3_279.real",
+      "reference_sha256": "b3fe82da68e1c8d96aa1de998aed5c7f3d5cf0784ede99144fb8af2886a8b16c",
+      "candidate": "records/cc-by-nc-sa/urf3_279.real",
+      "embedding": "10_0_0",
+      "mode": "strict",
+      "command": [
+        "revverify",
+        "equiv",
+        "references/urf3_279.real",
+        "baselines/lee-URF3_out(d4,4382).real"
+      ],
+      "exit_code": 1,
+      "stdout": "equivalent=NO\n",
+      "stderr": "",
+      "wall_seconds": 0.07656147600209806,
+      "result": "FAILED",
+      "free_inputs": 10
+    },
+    {
+      "source": "lee2021:urf5_280",
+      "source_url": "https://raw.githubusercontent.com/ReversibleLogicCircuit/SizeReduction/9eb5ee91902e1a0d410b821cb2cd53fac746bc78/benchmark/URF5_out.real",
+      "original_source_sha256": "33f4a3b8b815102ab4fa8a334ed09115e759f6a269f9c469cc5459cb25767bf5",
+      "checked_source_file": "lee-URF5_out.real",
+      "checked_source_sha256": "33f4a3b8b815102ab4fa8a334ed09115e759f6a269f9c469cc5459cb25767bf5",
+      "reference": "urf5_280.real",
+      "reference_sha256": "777fd2774b43777a653ab5e97b1eef3fb90d32a6906127e886eb0cd01e56be46",
+      "candidate": "records/cc-by-nc-sa/urf5_280.real",
+      "embedding": "9_0_0",
+      "mode": "strict",
+      "command": [
+        "revverify",
+        "equiv",
+        "references/urf5_280.real",
+        "baselines/lee-URF5_out.real"
+      ],
+      "exit_code": 1,
+      "stdout": "equivalent=NO\n",
+      "stderr": "",
+      "wall_seconds": 0.014102787004958373,
+      "result": "FAILED",
+      "free_inputs": 9
+    },
+    {
+      "source": "maslov:symmetric_6-n7-gc41-qc206.real",
+      "source_url": "https://reversiblebenchmarks.github.io/symmetric_6-n7-gc41-qc206.tfc",
+      "original_source_sha256": "e6187aae8b92c681d56915f46ce56827e802c48c65ccabc0ade8adec571a8d80",
+      "checked_source_file": "maslov-symmetric_6-n7-gc41-qc206.positive.real",
+      "checked_source_sha256": "3ee3504282ac41e70ca7b924d4ac3e01c4cfaa9cb4a804718a4b0cb90c03ddf0",
+      "reference": "sym6_145.real",
+      "reference_sha256": "004dfc48f3a667ecffc8579718c706904c05c541e6a23dfa6b7ca4b94d95614d",
+      "candidate": "records/circuits/sym6_145.real",
+      "embedding": "7_1_6",
+      "mode": "intended",
+      "command": [
+        "revverify",
+        "--intended",
+        "equiv",
+        "references/sym6_145.real",
+        "baselines/maslov-symmetric_6-n7-gc41-qc206.positive.real"
+      ],
+      "exit_code": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "wall_seconds": 0.012000215996522456,
+      "result": "EXHAUSTIVE_EQUAL",
+      "free_inputs": 6
+    },
+    {
+      "source": "maslov:symmetric_9-n10-gc347-qc1975.real",
+      "source_url": "https://reversiblebenchmarks.github.io/symmetric_9-n10-gc347-qc1975.tfc",
+      "original_source_sha256": "c53d08ea361f5c64aa7ea9507a6a06c04f0933b044cb5de04426c728573eee98",
+      "checked_source_file": "maslov-symmetric_9-n10-gc347-qc1975.positive.real",
+      "checked_source_sha256": "87383d9df8880b104b05c35605e705cefe65be22be0a3215d955c80e5eee6013",
+      "reference": "sym9_148.real",
+      "reference_sha256": "ac71c74a300e4b71b141000c1d51b6872cd40144077711ed3d6efb6df29edc05",
+      "candidate": "records/circuits/sym9_148.real",
+      "embedding": "10_1_9",
+      "mode": "intended",
+      "command": [
+        "revverify",
+        "--intended",
+        "equiv",
+        "references/sym9_148.real",
+        "baselines/maslov-symmetric_9-n10-gc347-qc1975.positive.real"
+      ],
+      "exit_code": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "wall_seconds": 0.015516384002694394,
+      "result": "EXHAUSTIVE_EQUAL",
+      "free_inputs": 9
+    }
+  ],
+  "rows": [
+    {
+      "source": "maslov:hwb5-33-71.real",
+      "source_url": "https://reversiblebenchmarks.github.io/hwb5-33-71.tfc",
+      "original_source_sha256": "d584cab6f452ed2a6880d2bb1f6dbd237f7010bd8b3f91ccfe70ad5c2782f08c",
+      "converted_source_sha256": "2d0304a0f5cd254d8dd77de82a355a38cf1ff93d9493b0cd2d881ee6c9b45485",
+      "alignment": "identity",
+      "aligned_source_file": "maslov-hwb5-33-71.positive.real",
+      "aligned_source_sha256": "2d0304a0f5cd254d8dd77de82a355a38cf1ff93d9493b0cd2d881ee6c9b45485",
+      "reference": "hwb5_53.real",
+      "reference_sha256": "540d3dc12eb3ac7b09865622d13dbca84bdc2e32b318f8e6ff3a184bc9dcd05e",
+      "candidate": "records/circuits/hwb5_53.from_hwb5-33-71.real",
+      "candidate_sha256": "62487f2a996f355e6ff2c7d0a76548519f401a855544b2930ea01f8266809f1b",
+      "embedding": "5_0_0",
+      "mode": "strict",
+      "free_inputs": 5,
+      "input_assignments": 32,
+      "reference_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "hwb5_53.real",
+          "maslov-hwb5-33-71.positive.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.010855385997274425
+      },
+      "candidate_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "hwb5_53.from_hwb5-33-71.real",
+          "maslov-hwb5-33-71.positive.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.0034198069988633506
+      },
+      "negative_control": {
+        "mutation": "Append a NOT on final retained output wire e",
+        "sha256": "9119b2a4755b190f07eb173d2d9945b3561812b406145db75af51eb09e66f86a",
+        "check": {
+          "command": [
+            "revverify",
+            "equiv",
+            "hwb5_53.real",
+            "negative-final-X-maslov-hwb5-33-71.positive.real"
+          ],
+          "exit_code": 1,
+          "stdout": "equivalent=NO\n",
+          "stderr": "",
+          "wall_seconds": 0.007922600998426788
+        }
+      },
+      "passed": true
+    },
+    {
+      "source": "maslov:hwb07-n7-gc612-qc1737.real",
+      "source_url": "https://reversiblebenchmarks.github.io/hwb07-n7-gc612-qc1737.tfc",
+      "original_source_sha256": "e27ea21d04c3005fd2ea8f1b81977cc5da5543f648836303d6e7866892a9068e",
+      "converted_source_sha256": "5beb64ba41f190533dfe30346254dbf8d9489545f0abf4fbfbc870084b741cf0",
+      "alignment": "identity",
+      "aligned_source_file": "maslov-hwb07-n7-gc612-qc1737.positive.real",
+      "aligned_source_sha256": "5beb64ba41f190533dfe30346254dbf8d9489545f0abf4fbfbc870084b741cf0",
+      "reference": "hwb7_59.real",
+      "reference_sha256": "57e30e4e8a5007d89e6820d0b0b813b7aba37f960f76830051cf4b708702d911",
+      "candidate": "records/circuits/hwb7_59.real",
+      "candidate_sha256": "22c60fde40d8607127bde45b3b8b79e45ae64ab822e1f3d2e1e5cf01a67e6a40",
+      "embedding": "7_0_0",
+      "mode": "strict",
+      "free_inputs": 7,
+      "input_assignments": 128,
+      "reference_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "hwb7_59.real",
+          "maslov-hwb07-n7-gc612-qc1737.positive.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.03884862300037639
+      },
+      "candidate_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "hwb7_59.real",
+          "maslov-hwb07-n7-gc612-qc1737.positive.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.012789787993824575
+      },
+      "negative_control": {
+        "mutation": "Append a NOT on final retained output wire a7",
+        "sha256": "68162dbaf869cc89f3ffcbdee4d5abcafa9fb5f513b065ccfb367c634819b14a",
+        "check": {
+          "command": [
+            "revverify",
+            "equiv",
+            "hwb7_59.real",
+            "negative-final-X-maslov-hwb07-n7-gc612-qc1737.positive.real"
+          ],
+          "exit_code": 1,
+          "stdout": "equivalent=NO\n",
+          "stderr": "",
+          "wall_seconds": 0.0053361449972726405
+        }
+      },
+      "passed": true
+    },
+    {
+      "source": "maslov:hwb08-n8-gc1604-qc4862.real",
+      "source_url": "https://reversiblebenchmarks.github.io/hwb08-n8-gc1604-qc4862.tfc",
+      "original_source_sha256": "261da1ed247eadc7e5c0155149e411125d3e759b938e915248ae248e14177355",
+      "converted_source_sha256": "0ff1d5caa10e0b80f2d1bf20f7e7db280fc56facc0e339ab701849fd74082f08",
+      "alignment": "identity",
+      "aligned_source_file": "maslov-hwb08-n8-gc1604-qc4862.positive.real",
+      "aligned_source_sha256": "0ff1d5caa10e0b80f2d1bf20f7e7db280fc56facc0e339ab701849fd74082f08",
+      "reference": "hwb8_113.real",
+      "reference_sha256": "71cbaa9f99e85cc6da2e4b959e507441e353a52891edb0422185f95d49860ef0",
+      "candidate": "records/circuits/hwb8_113.real",
+      "candidate_sha256": "8182470428a19da171e6225ef7ede8e1c8830f17da9df4bf9532c2bb6230dd44",
+      "embedding": "8_0_0",
+      "mode": "strict",
+      "free_inputs": 8,
+      "input_assignments": 256,
+      "reference_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "hwb8_113.real",
+          "maslov-hwb08-n8-gc1604-qc4862.positive.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.004290099001082126
+      },
+      "candidate_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "hwb8_113.real",
+          "maslov-hwb08-n8-gc1604-qc4862.positive.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.008456167997792363
+      },
+      "negative_control": {
+        "mutation": "Append a NOT on final retained output wire a8",
+        "sha256": "34f29a2cf0aa38bef8aa3d54e7c05e19f1c57d950ef01ea40c09a6ae2e2433ce",
+        "check": {
+          "command": [
+            "revverify",
+            "equiv",
+            "hwb8_113.real",
+            "negative-final-X-maslov-hwb08-n8-gc1604-qc4862.positive.real"
+          ],
+          "exit_code": 1,
+          "stdout": "equivalent=NO\n",
+          "stderr": "",
+          "wall_seconds": 0.004013319994555786
+        }
+      },
+      "passed": true
+    },
+    {
+      "source": "maslov:hwb09-n9-gc4014-qc12293.real",
+      "source_url": "https://reversiblebenchmarks.github.io/hwb09-n9-gc4014-qc12293.tfc",
+      "original_source_sha256": "5cea1291633459e4dd0bc0511dd72c3a83ef4a6b49af01d66ea4e860688ee536",
+      "converted_source_sha256": "99c4771a693e04119e661eda7ff4c4d4d0826cea1be3d958f82b06f6229f45f0",
+      "alignment": "identity",
+      "aligned_source_file": "maslov-hwb09-n9-gc4014-qc12293.positive.real",
+      "aligned_source_sha256": "99c4771a693e04119e661eda7ff4c4d4d0826cea1be3d958f82b06f6229f45f0",
+      "reference": "hwb9_119.real",
+      "reference_sha256": "1349b0771c66750588031148cbdc021a5fd5563fc153337be5922fb3967f4c66",
+      "candidate": "records/circuits/hwb9_119.from_hwb09-n9-gc4014-qc12293.real",
+      "candidate_sha256": "7bbb182716c6aabb9f0bd50759e8ce50b816392acf2aad4826b65a4d787b2766",
+      "embedding": "9_0_0",
+      "mode": "strict",
+      "free_inputs": 9,
+      "input_assignments": 512,
+      "reference_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "hwb9_119.real",
+          "maslov-hwb09-n9-gc4014-qc12293.positive.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.008214646004489623
+      },
+      "candidate_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "hwb9_119.from_hwb09-n9-gc4014-qc12293.real",
+          "maslov-hwb09-n9-gc4014-qc12293.positive.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.013243272005638573
+      },
+      "negative_control": {
+        "mutation": "Append a NOT on final retained output wire a9",
+        "sha256": "7bd08ada9c1a79ffdf69e0f7ba8d9dbffa2ece251f28842cdc7be228a74463b9",
+        "check": {
+          "command": [
+            "revverify",
+            "equiv",
+            "hwb9_119.real",
+            "negative-final-X-maslov-hwb09-n9-gc4014-qc12293.positive.real"
+          ],
+          "exit_code": 1,
+          "stdout": "equivalent=NO\n",
+          "stderr": "",
+          "wall_seconds": 0.04684406799788121
+        }
+      },
+      "passed": true
+    },
+    {
+      "source": "lee2021:urf1_278",
+      "source_url": "https://raw.githubusercontent.com/ReversibleLogicCircuit/SizeReduction/9eb5ee91902e1a0d410b821cb2cd53fac746bc78/benchmark/URF1_out%28d4%2C1752%29.real",
+      "original_source_sha256": "cade6786fcf4625c8adafe162ae1ad6608fdbe6a60d06db6c59b0e1181d4ab16",
+      "converted_source_sha256": "cade6786fcf4625c8adafe162ae1ad6608fdbe6a60d06db6c59b0e1181d4ab16",
+      "alignment": "Reverse the .variables, .inputs and .outputs declaration lists. Gate operand labels and order remain unchanged. This identifies source wire i with RevLib wire n-1-i; all input/output wires are retained.",
+      "aligned_source_file": "mapped-lee-URF1_out(d4,1752).real",
+      "aligned_source_sha256": "6cd74e09baa01bf547c0f4990c52b15cc9ffbff77d15fb405fa07132ded653dc",
+      "reference": "urf1_278.real",
+      "reference_sha256": "3ffcdf39ca2e3c158e8f4cb0d7ab39042c7d4b8a8c78f43f3af9231711d6bd0b",
+      "candidate": "records/cc-by-nc-sa/urf1_278.real",
+      "candidate_sha256": "2d771266ebb2dd85922a4a2a3022f763fcd090a544625422bffcba3cda4ddd63",
+      "embedding": "9_0_0",
+      "mode": "strict",
+      "free_inputs": 9,
+      "input_assignments": 512,
+      "reference_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "urf1_278.real",
+          "mapped-lee-URF1_out(d4,1752).real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 1.1273086080036592
+      },
+      "candidate_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "urf1_278.real",
+          "mapped-lee-URF1_out(d4,1752).real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.05384503299865173
+      },
+      "negative_control": {
+        "mutation": "Append a NOT on final retained output wire x1",
+        "sha256": "7460b3f0d4f46cb5e984bbd159293b8bf1d6c09ad210259d5e480b0270216106",
+        "check": {
+          "command": [
+            "revverify",
+            "equiv",
+            "urf1_278.real",
+            "negative-final-X-mapped-lee-URF1_out(d4,1752).real"
+          ],
+          "exit_code": 1,
+          "stdout": "equivalent=NO\n",
+          "stderr": "",
+          "wall_seconds": 0.015616867996868677
+        }
+      },
+      "passed": true
+    },
+    {
+      "source": "lee2021:urf2_277",
+      "source_url": "https://raw.githubusercontent.com/ReversibleLogicCircuit/SizeReduction/9eb5ee91902e1a0d410b821cb2cd53fac746bc78/benchmark/URF2_out%28d6%2C654%29.real",
+      "original_source_sha256": "f68b5f0a67872b9b54f1834649e0200b3a491cf4ccec140ce1dc655059c1dd3a",
+      "converted_source_sha256": "f68b5f0a67872b9b54f1834649e0200b3a491cf4ccec140ce1dc655059c1dd3a",
+      "alignment": "Reverse the .variables, .inputs and .outputs declaration lists. Gate operand labels and order remain unchanged. This identifies source wire i with RevLib wire n-1-i; all input/output wires are retained.",
+      "aligned_source_file": "mapped-lee-URF2_out(d6,654).real",
+      "aligned_source_sha256": "8fa8fd0f473d4bc916a93f7053b31dcaf65047d805cc666faf1e7d1188cbebb5",
+      "reference": "urf2_277.real",
+      "reference_sha256": "d9bda63079ea1bb552d400bc479cc4b74e02a7abf983ab021df8b6e3af59e577",
+      "candidate": "records/cc-by-nc-sa/urf2_277.real",
+      "candidate_sha256": "2c65dde8342461c6e5abec67ec5349dbf0eceb9dbc8002d59b8657a7f54b44e9",
+      "embedding": "8_0_0",
+      "mode": "strict",
+      "free_inputs": 8,
+      "input_assignments": 256,
+      "reference_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "urf2_277.real",
+          "mapped-lee-URF2_out(d6,654).real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.02653651799482759
+      },
+      "candidate_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "urf2_277.real",
+          "mapped-lee-URF2_out(d6,654).real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.03284004899614956
+      },
+      "negative_control": {
+        "mutation": "Append a NOT on final retained output wire x1",
+        "sha256": "3adf71d8b71e89768dbb803d4e700be0157e2fa248bd1041fa39279d22e4c85a",
+        "check": {
+          "command": [
+            "revverify",
+            "equiv",
+            "urf2_277.real",
+            "negative-final-X-mapped-lee-URF2_out(d6,654).real"
+          ],
+          "exit_code": 1,
+          "stdout": "equivalent=NO\n",
+          "stderr": "",
+          "wall_seconds": 0.050534838999737985
+        }
+      },
+      "passed": true
+    },
+    {
+      "source": "lee2021:urf3_279",
+      "source_url": "https://raw.githubusercontent.com/ReversibleLogicCircuit/SizeReduction/9eb5ee91902e1a0d410b821cb2cd53fac746bc78/benchmark/URF3_out%28d4%2C4382%29.real",
+      "original_source_sha256": "b8687842952a6dcf9518d4a65347f044e07e7f5b4b127759a0169ae827acf773",
+      "converted_source_sha256": "b8687842952a6dcf9518d4a65347f044e07e7f5b4b127759a0169ae827acf773",
+      "alignment": "Reverse the .variables, .inputs and .outputs declaration lists. Gate operand labels and order remain unchanged. This identifies source wire i with RevLib wire n-1-i; all input/output wires are retained.",
+      "aligned_source_file": "mapped-lee-URF3_out(d4,4382).real",
+      "aligned_source_sha256": "0ec77795d9dce2c7389feee6e74ceb548fa719520dcc6282b1300ef66f8b57a8",
+      "reference": "urf3_279.real",
+      "reference_sha256": "b3fe82da68e1c8d96aa1de998aed5c7f3d5cf0784ede99144fb8af2886a8b16c",
+      "candidate": "records/cc-by-nc-sa/urf3_279.real",
+      "candidate_sha256": "9803f13b975ad07b57dec30d595eb24115deff7f00073aaee08a0dce21767a2a",
+      "embedding": "10_0_0",
+      "mode": "strict",
+      "free_inputs": 10,
+      "input_assignments": 1024,
+      "reference_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "urf3_279.real",
+          "mapped-lee-URF3_out(d4,4382).real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.21299626499967417
+      },
+      "candidate_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "urf3_279.real",
+          "mapped-lee-URF3_out(d4,4382).real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.10742928199761081
+      },
+      "negative_control": {
+        "mutation": "Append a NOT on final retained output wire x1",
+        "sha256": "36bd15f53a05760d7d9a2556c844a68c389a89b6cef26f182980ee7dc050c683",
+        "check": {
+          "command": [
+            "revverify",
+            "equiv",
+            "urf3_279.real",
+            "negative-final-X-mapped-lee-URF3_out(d4,4382).real"
+          ],
+          "exit_code": 1,
+          "stdout": "equivalent=NO\n",
+          "stderr": "",
+          "wall_seconds": 0.028360290998534765
+        }
+      },
+      "passed": true
+    },
+    {
+      "source": "lee2021:urf5_280",
+      "source_url": "https://raw.githubusercontent.com/ReversibleLogicCircuit/SizeReduction/9eb5ee91902e1a0d410b821cb2cd53fac746bc78/benchmark/URF5_out.real",
+      "original_source_sha256": "33f4a3b8b815102ab4fa8a334ed09115e759f6a269f9c469cc5459cb25767bf5",
+      "converted_source_sha256": "33f4a3b8b815102ab4fa8a334ed09115e759f6a269f9c469cc5459cb25767bf5",
+      "alignment": "Reverse the .variables, .inputs and .outputs declaration lists. Gate operand labels and order remain unchanged. This identifies source wire i with RevLib wire n-1-i; all input/output wires are retained.",
+      "aligned_source_file": "mapped-lee-URF5_out.real",
+      "aligned_source_sha256": "719685b5eef205051a83b82d976adf70b8d0e59d381259910513b7b331ec18b8",
+      "reference": "urf5_280.real",
+      "reference_sha256": "777fd2774b43777a653ab5e97b1eef3fb90d32a6906127e886eb0cd01e56be46",
+      "candidate": "records/cc-by-nc-sa/urf5_280.real",
+      "candidate_sha256": "96b6be7284f0cdfaf9918cd99d83ee5c1f06acdd53ef619f6e4eff4cd9f26a61",
+      "embedding": "9_0_0",
+      "mode": "strict",
+      "free_inputs": 9,
+      "input_assignments": 512,
+      "reference_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "urf5_280.real",
+          "mapped-lee-URF5_out.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.016947755000728648
+      },
+      "candidate_positive": {
+        "command": [
+          "revverify",
+          "equiv",
+          "urf5_280.real",
+          "mapped-lee-URF5_out.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.01409412499924656
+      },
+      "negative_control": {
+        "mutation": "Append a NOT on final retained output wire x1",
+        "sha256": "82c3c7f8e9182aa1f4187ef19d8fd5e5c9cc4f868fd4d64e87351bf0a3b0c6eb",
+        "check": {
+          "command": [
+            "revverify",
+            "equiv",
+            "urf5_280.real",
+            "negative-final-X-mapped-lee-URF5_out.real"
+          ],
+          "exit_code": 1,
+          "stdout": "equivalent=NO\n",
+          "stderr": "",
+          "wall_seconds": 0.007201731001259759
+        }
+      },
+      "passed": true
+    },
+    {
+      "source": "maslov:symmetric_6-n7-gc41-qc206.real",
+      "source_url": "https://reversiblebenchmarks.github.io/symmetric_6-n7-gc41-qc206.tfc",
+      "original_source_sha256": "e6187aae8b92c681d56915f46ce56827e802c48c65ccabc0ade8adec571a8d80",
+      "converted_source_sha256": "3ee3504282ac41e70ca7b924d4ac3e01c4cfaa9cb4a804718a4b0cb90c03ddf0",
+      "alignment": "identity",
+      "aligned_source_file": "maslov-symmetric_6-n7-gc41-qc206.positive.real",
+      "aligned_source_sha256": "3ee3504282ac41e70ca7b924d4ac3e01c4cfaa9cb4a804718a4b0cb90c03ddf0",
+      "reference": "sym6_145.real",
+      "reference_sha256": "004dfc48f3a667ecffc8579718c706904c05c541e6a23dfa6b7ca4b94d95614d",
+      "candidate": "records/circuits/sym6_145.real",
+      "candidate_sha256": "9db9a0c97bd5628b8a36e0f13cd3fdbcdc8c633e1cbaa787c6ed8c103921c324",
+      "embedding": "7_1_6",
+      "mode": "intended",
+      "free_inputs": 6,
+      "input_assignments": 64,
+      "reference_positive": {
+        "command": [
+          "revverify",
+          "--intended",
+          "equiv",
+          "sym6_145.real",
+          "maslov-symmetric_6-n7-gc41-qc206.positive.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.002222969000285957
+      },
+      "candidate_positive": {
+        "command": [
+          "revverify",
+          "--intended",
+          "equiv",
+          "sym6_145.real",
+          "maslov-symmetric_6-n7-gc41-qc206.positive.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.002977017000375781
+      },
+      "negative_control": {
+        "mutation": "Append a NOT on final retained output wire a7",
+        "sha256": "dd2c63a7441015c6eb258171cf71d3301e601967b7fa703c81788c1d7d5445b5",
+        "check": {
+          "command": [
+            "revverify",
+            "--intended",
+            "equiv",
+            "sym6_145.real",
+            "negative-final-X-maslov-symmetric_6-n7-gc41-qc206.positive.real"
+          ],
+          "exit_code": 1,
+          "stdout": "equivalent=NO\n",
+          "stderr": "",
+          "wall_seconds": 0.0028573890012921765
+        }
+      },
+      "passed": true
+    },
+    {
+      "source": "maslov:symmetric_9-n10-gc347-qc1975.real",
+      "source_url": "https://reversiblebenchmarks.github.io/symmetric_9-n10-gc347-qc1975.tfc",
+      "original_source_sha256": "c53d08ea361f5c64aa7ea9507a6a06c04f0933b044cb5de04426c728573eee98",
+      "converted_source_sha256": "87383d9df8880b104b05c35605e705cefe65be22be0a3215d955c80e5eee6013",
+      "alignment": "identity",
+      "aligned_source_file": "maslov-symmetric_9-n10-gc347-qc1975.positive.real",
+      "aligned_source_sha256": "87383d9df8880b104b05c35605e705cefe65be22be0a3215d955c80e5eee6013",
+      "reference": "sym9_148.real",
+      "reference_sha256": "ac71c74a300e4b71b141000c1d51b6872cd40144077711ed3d6efb6df29edc05",
+      "candidate": "records/circuits/sym9_148.real",
+      "candidate_sha256": "df77f246f58c5f9fd4c02fb78015d19ef25825de7f36df4fc37b5c2f596df8f2",
+      "embedding": "10_1_9",
+      "mode": "intended",
+      "free_inputs": 9,
+      "input_assignments": 512,
+      "reference_positive": {
+        "command": [
+          "revverify",
+          "--intended",
+          "equiv",
+          "sym9_148.real",
+          "maslov-symmetric_9-n10-gc347-qc1975.positive.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.0028386760022840463
+      },
+      "candidate_positive": {
+        "command": [
+          "revverify",
+          "--intended",
+          "equiv",
+          "sym9_148.real",
+          "maslov-symmetric_9-n10-gc347-qc1975.positive.real"
+        ],
+        "exit_code": 0,
+        "stdout": "equivalent=yes\n",
+        "stderr": "",
+        "wall_seconds": 0.0036002529959660023
+      },
+      "negative_control": {
+        "mutation": "Append a NOT on final retained output wire a10",
+        "sha256": "977400bde166786ab6e58373d65512f299f4beb9f92a061353234204ab039092",
+        "check": {
+          "command": [
+            "revverify",
+            "--intended",
+            "equiv",
+            "sym9_148.real",
+            "negative-final-X-maslov-symmetric_9-n10-gc347-qc1975.positive.real"
+          ],
+          "exit_code": 1,
+          "stdout": "equivalent=NO\n",
+          "stderr": "",
+          "wall_seconds": 0.004293946003599558
+        }
+      },
+      "passed": true
+    }
+  ],
+  "script_sha256": {
+    "convert_tfc.py": "f282d6915a2961fc755c34ed93462415619d06c7354404c4e08c7cafdb20201e",
+    "run.py": "f7cabc5d3293ea31fda4ebde1559b6f183a38548ca4a6d775a2f86ec9690d5f3",
+    "map_and_check.py": "c1fbe08ebe3788378e4c2484b25e27a291435def7b661824ede129f980139f5e"
+  },
+  "log_sha256": "0f3692263f2908182da8ebd6b517123bd10226beddaa798970ed4cd87de9bf3d"
+}

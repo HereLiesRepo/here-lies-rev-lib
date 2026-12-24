@@ -1,0 +1,23 @@
+{
+  "mode": "kissat",
+  "started_utc": "2026-10-23T18:13:08.102405+00:00",
+  "seconds": 10.647033606997866,
+  "command": [
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/solver-sources/kissat-8af8e56f174b778aef3aa45af9f739b2a5f492c2/build/kissat",
+    "-q",
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/replay-tmp/verify_all.3389487/m.17.cnf",
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/replay-tmp/verify_all.3389487/m.17.drat"
+  ],
+  "returncode": 20,
+  "timed_out": false,
+  "child_maxrss_kib": 19108,
+  "address_space_limit_bytes": 1073741824,
+  "binary_sha256": "f428eddedf0c1bb2ccc327532e66cd076d2f6f40521d0d715f334d29aaf142a3",
+  "cnf_sha256": "37b875de09f588b4e32b045a1c280900e954e33d702295cc4a790f8d239a45ba",
+  "proof_sha256": "546e4c9e40c991a5d148e35f2987cc77de2e05b8589099aa877050628ca3d022",
+  "proof_bytes": 11242020,
+  "log_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+  "verification_log": "m.17.kissat.log",
+  "proof_retention": "Current public replay deletes CNF and DRAT after checking; complete hashes and checker logs retained here.",
+  "verifier_binary_sha256": "4a45a6f60ce4149e73c3240cfaaf196660aaaab5d74487a777ce4845a1d2d3ea"
+}

@@ -1,0 +1,1600 @@
+{
+  "schema": "paper-classical-proof-bundle.v1",
+  "updated_utc": "2026-10-23T21:04:04.598521+00:00",
+  "source_pin": "c5d4552223a4db92a7359354a29c4eb4607c3ccd",
+  "scope": {
+    "SOURCE_RECONCILED": 44,
+    "LITERAL_COMPATIBLE": 86,
+    "DISPROVED_REQUIRED_OUTPUT": 52
+  },
+  "proof_status_counts": {
+    "EQUAL_EVERY_INPUT": 98,
+    "CONCRETE_REFERENCE_CANDIDATE_COUNTEREXAMPLE": 50,
+    "UNSAT_DRAT_VERIFIED": 30,
+    "CONCRETE_SOURCE_COUNTEREXAMPLE": 2,
+    "EQUAL_EVERY_CARE_INPUT": 2
+  },
+  "literal_replay_resolved_counts": {
+    "EQUAL_EVERY_INPUT": 32,
+    "UNSAT_DRAT_VERIFIED": 26
+  },
+  "publication_hold": false,
+  "important_boundaries": [
+    "182historical candidate rows classified;52required-output failures excluded, not retired or repaired.",
+    "130retained obligations use explicitly declared scope;98full-domain exhaustive,2care-domain,30DRAT if both checker retries pass.",
+    "replay-original.tsv is unmodified actual script output. replay-resolved.tsv changes only the two verdicts if separately rechecked retained proofs explicitly verify; original seconds remain originalrun timings.",
+    "Five compatible earlier DRAT checks retain hashes and explicit checker logs but original public script deleted certificate bytes; no repeated proof generation was performed. Remaining current-run certificates retained in scratch, not vendored here.",
+    "Exact receipts attest executed checks and bind bytes; hashes alone do not authenticate execution or prove parser/encoding correctness.",
+    "Actual shell instrumentation and patch are included; archival Python helpers are intentionally not published, their hashes remain in receipts. Public unmodified replay can reproduce mathematical checks.",
+    "Primary source function checks preserve care domains and explicit named/new bindings. in2 uses institutional MCNC recovery, not recovered originalRevLib file.",
+    "Full upstream phase evidence is a separate feynver bundle and does not inherit classical garbage semantics."
+  ],
+  "artifact_provenance": [
+    {
+      "public_path": "records/paper-evidence/classical/disposition.json",
+      "sha256": "5d757f6cfe55f3847ad29bd2caa67e437ab906ac36a3b4048be33a7e02f42331",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/current-182-disposition.json",
+      "source_sha256": "5d757f6cfe55f3847ad29bd2caa67e437ab906ac36a3b4048be33a7e02f42331"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/disposition.tsv",
+      "sha256": "7604a98742b1b73d3dcfc4c2b0e62d11cc1fcd8f1e9f62f6ee3b4e5dd7d7e2db",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/current-182-disposition.tsv",
+      "source_sha256": "7604a98742b1b73d3dcfc4c2b0e62d11cc1fcd8f1e9f62f6ee3b4e5dd7d7e2db"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/replay-original.tsv",
+      "sha256": "366e880c471c5545d6e0aa2f4cbcdc81133e58bb738dc1e6fb7d790b1827a208",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/replay.tsv",
+      "source_sha256": "366e880c471c5545d6e0aa2f4cbcdc81133e58bb738dc1e6fb7d790b1827a208"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/scope.json",
+      "sha256": "d251ab7c49032dd177212eb3113ad52fa1b1c5dfa6477ea593740c4aaf1b6684",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/scope.json",
+      "source_sha256": "d251ab7c49032dd177212eb3113ad52fa1b1c5dfa6477ea593740c4aaf1b6684"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/executed-verify-all.sh",
+      "sha256": "6251dee436558b3627bf75b94b5f1313696727fe11719f3b5566eb99d2914f48",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/snapshot/tools/verify_all.sh",
+      "source_sha256": "6251dee436558b3627bf75b94b5f1313696727fe11719f3b5566eb99d2914f48"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/instrumentation.patch",
+      "sha256": "22d22da9c3eff2fb712ce579a5dc3565f33ac84e74f337211eb63347c1c7630c",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/instrumentation.patch",
+      "source_sha256": "22d22da9c3eff2fb712ce579a5dc3565f33ac84e74f337211eb63347c1c7630c"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/executed-run.sh",
+      "sha256": "64e0026a52180437c5b4eb9cdaed9d7ccd28ca9e3b7684815fde152d177ab264",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/run.sh",
+      "source_sha256": "64e0026a52180437c5b4eb9cdaed9d7ccd28ca9e3b7684815fde152d177ab264"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/native-gate.log",
+      "sha256": "3064a9df939d911fb2a723e2de22b6b014e36e1dae4cb66298064e655ac36d20",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/native-gate.log",
+      "source_sha256": "3064a9df939d911fb2a723e2de22b6b014e36e1dae4cb66298064e655ac36d20"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/identity/fresh-reference-manifest.json",
+      "sha256": "cacd972b4d89e6355b066b852f9bae9209db5eb25eeb7a596349203f0e450041",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-reference-manifest.json",
+      "source_sha256": "cacd972b4d89e6355b066b852f9bae9209db5eb25eeb7a596349203f0e450041"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/identity/solver-source-manifest.json",
+      "sha256": "c95eae6ba5aeb7dbdde6514287cc8275ab0e64bdb2fb6d08495c5de0c0682321",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/solver-source-manifest.json",
+      "source_sha256": "c95eae6ba5aeb7dbdde6514287cc8275ab0e64bdb2fb6d08495c5de0c0682321"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/identity/fresh-identity-recomputation.json",
+      "sha256": "fc021ad776a66aa0cc4136b0d6a512ea5a98164ada8adecb678d7b6a51977965",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-identity-recomputation.json",
+      "source_sha256": "fc021ad776a66aa0cc4136b0d6a512ea5a98164ada8adecb678d7b6a51977965"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/identity/classical-source-compatibility.json",
+      "sha256": "70d43ffd5e8aafd1f438877739579ae78d277511eccc4018ea3ad35096472f51",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/classical-source-compatibility.json",
+      "source_sha256": "70d43ffd5e8aafd1f438877739579ae78d277511eccc4018ea3ad35096472f51"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.10.drat.json",
+      "sha256": "2123d022d1816b59b801f4a14769ebe02da67369fbfcb97c2031937af7b9b7d7",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.10.drat.json",
+      "source_sha256": "2123d022d1816b59b801f4a14769ebe02da67369fbfcb97c2031937af7b9b7d7"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.10.drat.log",
+      "sha256": "09f6ea0bacdb22373e6d7fda03b8be470c78a32579ae21f0427f2a15141e94a9",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.10.drat.log",
+      "source_sha256": "09f6ea0bacdb22373e6d7fda03b8be470c78a32579ae21f0427f2a15141e94a9"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.10.kissat.json",
+      "sha256": "dbbe46cc37b6339e510099b147f927eb379d1fc728bdd5895922ddcaaee9d3dd",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.10.kissat.json",
+      "source_sha256": "dbbe46cc37b6339e510099b147f927eb379d1fc728bdd5895922ddcaaee9d3dd"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.10.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.10.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.11.drat.json",
+      "sha256": "3b11309638cd9ace671b836f07b131a20fc3785a24a3e0f8d2a6520b6d233c61",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.11.drat.json",
+      "source_sha256": "3b11309638cd9ace671b836f07b131a20fc3785a24a3e0f8d2a6520b6d233c61"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.11.drat.log",
+      "sha256": "7cdbfa9530b9751488b2eca9cc2e6bcc5988af724aa6fd9338fdad16ceb1f9aa",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.11.drat.log",
+      "source_sha256": "7cdbfa9530b9751488b2eca9cc2e6bcc5988af724aa6fd9338fdad16ceb1f9aa"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.11.kissat.json",
+      "sha256": "a9d5d94d06342af8fb511e6984d317eeb86d9c7c478db9e194a2afcf58ed36a3",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.11.kissat.json",
+      "source_sha256": "a9d5d94d06342af8fb511e6984d317eeb86d9c7c478db9e194a2afcf58ed36a3"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.11.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.11.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.17.drat.json",
+      "sha256": "3048b0eef3958dbc4808d6f884a81ef691cdcd84b3a1f0086aeb399da240376a",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.17.drat.json",
+      "source_sha256": "3048b0eef3958dbc4808d6f884a81ef691cdcd84b3a1f0086aeb399da240376a"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.17.drat.log",
+      "sha256": "e5428e8c95050bad9ee509b320f014f9fdf656cb880344fffddacb82d0b35b5f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.17.drat.log",
+      "source_sha256": "e5428e8c95050bad9ee509b320f014f9fdf656cb880344fffddacb82d0b35b5f"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.17.kissat.json",
+      "sha256": "0dc3855ff663f9a346819b524b9196068aa93cc8acb43952729ad7785ded3055",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.17.kissat.json",
+      "source_sha256": "0dc3855ff663f9a346819b524b9196068aa93cc8acb43952729ad7785ded3055"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.17.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.17.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.18.drat.json",
+      "sha256": "51eb2fc53f279dbb09340558a7e789671ca34e0e273c04be030ba2e1bf3ecdc0",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.18.drat.json",
+      "source_sha256": "51eb2fc53f279dbb09340558a7e789671ca34e0e273c04be030ba2e1bf3ecdc0"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.18.drat.log",
+      "sha256": "429198715511fdeaff2505975d29212729beaceabb6b948792f8faa0f2f8ce34",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.18.drat.log",
+      "source_sha256": "429198715511fdeaff2505975d29212729beaceabb6b948792f8faa0f2f8ce34"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.18.kissat.json",
+      "sha256": "5f0c52f6fef381f26b19cfece87a9784abe95354ff2a8958824bb198602c49e4",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.18.kissat.json",
+      "source_sha256": "5f0c52f6fef381f26b19cfece87a9784abe95354ff2a8958824bb198602c49e4"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.18.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.18.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.31.drat.json",
+      "sha256": "23507cd78f5a00b650e2d0843f3cb7768357379c8e8495586d70d8f8e0acaee5",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.31.drat.json",
+      "source_sha256": "23507cd78f5a00b650e2d0843f3cb7768357379c8e8495586d70d8f8e0acaee5"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.31.drat.log",
+      "sha256": "71d676858abaaa8e145ed270b60a85ad0db76a1f290d1bc48503f9e7f5c6182b",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.31.drat.log",
+      "source_sha256": "71d676858abaaa8e145ed270b60a85ad0db76a1f290d1bc48503f9e7f5c6182b"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.31.kissat.json",
+      "sha256": "b168edd56242bd2a74196e35277fcfa6e2129aff7fd0950511fbf520c938d1c8",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.31.kissat.json",
+      "source_sha256": "b168edd56242bd2a74196e35277fcfa6e2129aff7fd0950511fbf520c938d1c8"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/compatible_completed_original_run/m.31.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-proof-receipts/m.31.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.47.drat.json",
+      "sha256": "66fe4a62a97f2357f0c8880151afa929d37527f8eb2ca65b71bdd1df56a1f73c",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.47.drat.json",
+      "source_sha256": "66fe4a62a97f2357f0c8880151afa929d37527f8eb2ca65b71bdd1df56a1f73c"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.47.drat.log",
+      "sha256": "fdf6f124d8340ac6e246474e525b073f20a56cea7fa8964d4598dbf11f35354f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.47.drat.log",
+      "source_sha256": "fdf6f124d8340ac6e246474e525b073f20a56cea7fa8964d4598dbf11f35354f"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.47.kissat.json",
+      "sha256": "29f7f8a7dff354735fb98e51e89beeae829e22e760c36d1d00ec1f62951e21a4",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.47.kissat.json",
+      "source_sha256": "29f7f8a7dff354735fb98e51e89beeae829e22e760c36d1d00ec1f62951e21a4"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.47.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.47.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.48.drat.json",
+      "sha256": "6e427172fb05e6f60c02b7f2482c3ec37c9134938dc5381e9ea08d6e13eb5d3e",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.48.drat.json",
+      "source_sha256": "6e427172fb05e6f60c02b7f2482c3ec37c9134938dc5381e9ea08d6e13eb5d3e"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.48.drat.log",
+      "sha256": "636866dd11cdda0b872ac4f1f52b5f4e9247717aaa3ec741e8389f13cef347d2",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.48.drat.log",
+      "source_sha256": "636866dd11cdda0b872ac4f1f52b5f4e9247717aaa3ec741e8389f13cef347d2"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.48.kissat.json",
+      "sha256": "d2fcdd2bba9aeb0c2e9f2512be2251bb321bc29eda1b427a5823252925934d38",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.48.kissat.json",
+      "source_sha256": "d2fcdd2bba9aeb0c2e9f2512be2251bb321bc29eda1b427a5823252925934d38"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.48.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.48.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.55.drat.json",
+      "sha256": "1e756d6d973969482483b598bf305c36169e47a2393bc51fc41fadcac5ae1333",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.55.drat.json",
+      "source_sha256": "1e756d6d973969482483b598bf305c36169e47a2393bc51fc41fadcac5ae1333"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.55.drat.log",
+      "sha256": "e1b2b079a365cf454f01ed172cff138d1af5cb4b09d4a71a638473acb16b7c45",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.55.drat.log",
+      "source_sha256": "e1b2b079a365cf454f01ed172cff138d1af5cb4b09d4a71a638473acb16b7c45"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.55.kissat.json",
+      "sha256": "afdeaf009032382accabc690da9367139f67fe0fbac416bb776d30e3c6219c62",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.55.kissat.json",
+      "source_sha256": "afdeaf009032382accabc690da9367139f67fe0fbac416bb776d30e3c6219c62"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.55.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.55.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.56.drat.json",
+      "sha256": "39fb4afcf4b20e772ee590d3644ef7395844ae448bf18881deb8493468c79f94",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.56.drat.json",
+      "source_sha256": "39fb4afcf4b20e772ee590d3644ef7395844ae448bf18881deb8493468c79f94"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.56.drat.log",
+      "sha256": "34aa543c10d851046131a7c91fb2c2f8bfe87b122f9f47aa3a9dcf9313ccb256",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.56.drat.log",
+      "source_sha256": "34aa543c10d851046131a7c91fb2c2f8bfe87b122f9f47aa3a9dcf9313ccb256"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.56.kissat.json",
+      "sha256": "5eb2c7bc38d40276910b4c229387e97afb019c0ae8d6de8fddecdaf67cbf2282",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.56.kissat.json",
+      "source_sha256": "5eb2c7bc38d40276910b4c229387e97afb019c0ae8d6de8fddecdaf67cbf2282"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.56.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.56.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.59.drat.json",
+      "sha256": "86dc540027118e22d97bd0fa18beac98eae2deda7dd011548dd7008dc6279f2f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.59.drat.json",
+      "source_sha256": "86dc540027118e22d97bd0fa18beac98eae2deda7dd011548dd7008dc6279f2f"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.59.drat.log",
+      "sha256": "776bb5a5417a38f9369da634922d8a9e055314c5a43c32598ceeec80d17715b7",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.59.drat.log",
+      "source_sha256": "776bb5a5417a38f9369da634922d8a9e055314c5a43c32598ceeec80d17715b7"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.59.kissat.json",
+      "sha256": "6037138f73f24ba9b8b5a37169a19daf29ec7221ded66093d4dbdadad7691292",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.59.kissat.json",
+      "source_sha256": "6037138f73f24ba9b8b5a37169a19daf29ec7221ded66093d4dbdadad7691292"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.59.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.59.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.61.drat.json",
+      "sha256": "a370df26174bf7e4c0ae6c2aa0cab74d47d0700a24a7a5e0964b2404c8ffa1cd",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.61.drat.json",
+      "source_sha256": "a370df26174bf7e4c0ae6c2aa0cab74d47d0700a24a7a5e0964b2404c8ffa1cd"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.61.drat.log",
+      "sha256": "812facad48123823a4482fef2ea04500c2bf89d7a7eb2d41bb33cbf51fcdbf9c",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.61.drat.log",
+      "source_sha256": "812facad48123823a4482fef2ea04500c2bf89d7a7eb2d41bb33cbf51fcdbf9c"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.61.kissat.json",
+      "sha256": "d2f43a2e3ffaddde6ee8213bc9cf38d01e7fc00c83cbca94e3960aa21ce6f9fa",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.61.kissat.json",
+      "source_sha256": "d2f43a2e3ffaddde6ee8213bc9cf38d01e7fc00c83cbca94e3960aa21ce6f9fa"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.61.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.61.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.72.drat.json",
+      "sha256": "d3b0015a3e866bbfed99d623f96471485b25e7ddfc4371bfe01d78cb74d70e43",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.72.drat.json",
+      "source_sha256": "d3b0015a3e866bbfed99d623f96471485b25e7ddfc4371bfe01d78cb74d70e43"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.72.drat.log",
+      "sha256": "92abd97e5f21370264d6b9bb24308c999df8ffd58c980bac357c4a0ab54b014f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.72.drat.log",
+      "source_sha256": "92abd97e5f21370264d6b9bb24308c999df8ffd58c980bac357c4a0ab54b014f"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.72.kissat.json",
+      "sha256": "c7cd34e540c6f5dca3ce7e4664550724ab35663303e321511a585da1c82e8fe2",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.72.kissat.json",
+      "source_sha256": "c7cd34e540c6f5dca3ce7e4664550724ab35663303e321511a585da1c82e8fe2"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.72.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.72.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.75.drat.json",
+      "sha256": "5d629ce734cffc8a2f48ea311af2a8b8685ea9ce80f80fa0f0c74ed7f7def0df",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.75.drat.json",
+      "source_sha256": "5d629ce734cffc8a2f48ea311af2a8b8685ea9ce80f80fa0f0c74ed7f7def0df"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.75.drat.log",
+      "sha256": "7fad7582a49406846e1722073c2c35f0690e645b00232eab6dff1a89d96c1e2a",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.75.drat.log",
+      "source_sha256": "7fad7582a49406846e1722073c2c35f0690e645b00232eab6dff1a89d96c1e2a"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.75.kissat.json",
+      "sha256": "c5be7500e878839bc4b09ace89f196cf361449ce5257bf92fe1da012a090fac7",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.75.kissat.json",
+      "source_sha256": "c5be7500e878839bc4b09ace89f196cf361449ce5257bf92fe1da012a090fac7"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.75.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.75.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.76.drat.json",
+      "sha256": "ee9e0878729d76f92a50bcab62c1529eb9c27bd9f9f8345c3e6f90c16380d984",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.76.drat.json",
+      "source_sha256": "ee9e0878729d76f92a50bcab62c1529eb9c27bd9f9f8345c3e6f90c16380d984"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.76.drat.log",
+      "sha256": "b69f3b7660827850a914f5141ed726d04e5d325bcf2fc6e2c02912f5e513ab64",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.76.drat.log",
+      "source_sha256": "b69f3b7660827850a914f5141ed726d04e5d325bcf2fc6e2c02912f5e513ab64"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.76.kissat.json",
+      "sha256": "4a565a3477e709510b11908a9e3ea48412a8905d4141e54bfad51096e3dd4f69",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.76.kissat.json",
+      "source_sha256": "4a565a3477e709510b11908a9e3ea48412a8905d4141e54bfad51096e3dd4f69"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.76.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.76.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.77.drat.json",
+      "sha256": "0e9d323f9880c99f15e334d6712e084075cbfc5b51f47c210ea94d983e4a1f41",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.77.drat.json",
+      "source_sha256": "0e9d323f9880c99f15e334d6712e084075cbfc5b51f47c210ea94d983e4a1f41"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.77.drat.log",
+      "sha256": "81efa28fcb45dc8105cb8af340b6049aa24f1e4f5ed7285b4b58f92e133d02b0",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.77.drat.log",
+      "source_sha256": "81efa28fcb45dc8105cb8af340b6049aa24f1e4f5ed7285b4b58f92e133d02b0"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.77.kissat.json",
+      "sha256": "4b0147ca1f9489074c1d167bee8e0444083e1f9e27b75480507e2b47d0c321c5",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.77.kissat.json",
+      "source_sha256": "4b0147ca1f9489074c1d167bee8e0444083e1f9e27b75480507e2b47d0c321c5"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.77.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.77.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.81.drat.json",
+      "sha256": "e27c8b901386a3386b29335e082c2c83cc1e0110752aa453b2aa891c25ac2f79",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.81.drat.json",
+      "source_sha256": "e27c8b901386a3386b29335e082c2c83cc1e0110752aa453b2aa891c25ac2f79"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.81.drat.log",
+      "sha256": "1b68748f3b90794e1d518e032416d7d23cdba01ad2d624748448ac88b9a371c1",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.81.drat.log",
+      "source_sha256": "1b68748f3b90794e1d518e032416d7d23cdba01ad2d624748448ac88b9a371c1"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.81.kissat.json",
+      "sha256": "3465084e1b9636ce1d90ca43785c5a71694e317e0a2b8ea6294a17c5ecb95b46",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.81.kissat.json",
+      "source_sha256": "3465084e1b9636ce1d90ca43785c5a71694e317e0a2b8ea6294a17c5ecb95b46"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.81.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.81.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-retries/m.81.receipt.json",
+      "sha256": "0089e252bf7d9d413268837697cf548d9a02cfdd8c31ffacada80530043acb56",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/drat-retry-4g/m.81.receipt.json",
+      "source_sha256": "0089e252bf7d9d413268837697cf548d9a02cfdd8c31ffacada80530043acb56"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-retries/m.81.drat.log",
+      "sha256": "e4a7c8514f1252a85d596c6c0cbf7881ea88b1891f40962f04dd089dccddf789",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/drat-retry-4g/m.81.drat.log",
+      "source_sha256": "e4a7c8514f1252a85d596c6c0cbf7881ea88b1891f40962f04dd089dccddf789"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.82.drat.json",
+      "sha256": "7c301fc7a1b2d01f24ec78b33d2c6a9fc64298ea9c0bfedd503bb503232fde6d",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.82.drat.json",
+      "source_sha256": "7c301fc7a1b2d01f24ec78b33d2c6a9fc64298ea9c0bfedd503bb503232fde6d"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.82.drat.log",
+      "sha256": "cec5a2448d3090f4d6f0ebe4745b75ee9baa657f3ed55d4355020695c3cc4021",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.82.drat.log",
+      "source_sha256": "cec5a2448d3090f4d6f0ebe4745b75ee9baa657f3ed55d4355020695c3cc4021"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.82.kissat.json",
+      "sha256": "2c3b1f65e2ba5715a9b08deeb52d454fe91288987a116615dbae8d875f4daa8b",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.82.kissat.json",
+      "source_sha256": "2c3b1f65e2ba5715a9b08deeb52d454fe91288987a116615dbae8d875f4daa8b"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.82.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.82.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-retries/m.82.receipt.json",
+      "sha256": "24d5845bddf62004e3e59d6c9f0ec033e54f7614b572fbf73cfcac56febe2617",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/drat-retry-4g/m.82.receipt.json",
+      "source_sha256": "24d5845bddf62004e3e59d6c9f0ec033e54f7614b572fbf73cfcac56febe2617"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-retries/m.82.drat.log",
+      "sha256": "1e71226c1c3a672b96187e55bec044428d2cbb9b0880747a1a5fa3fb8765cea2",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/drat-retry-4g/m.82.drat.log",
+      "source_sha256": "1e71226c1c3a672b96187e55bec044428d2cbb9b0880747a1a5fa3fb8765cea2"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.88.drat.json",
+      "sha256": "59ef8db8e00f30c04ad92f4e407ab34f8c2bd7c170f11505ed68bd121baad1c0",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.88.drat.json",
+      "source_sha256": "59ef8db8e00f30c04ad92f4e407ab34f8c2bd7c170f11505ed68bd121baad1c0"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.88.drat.log",
+      "sha256": "56fcc711e13d451fe509102087604a2813733fe4e31f71e63ddb92641a304556",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.88.drat.log",
+      "source_sha256": "56fcc711e13d451fe509102087604a2813733fe4e31f71e63ddb92641a304556"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.88.kissat.json",
+      "sha256": "7e7d63fda4aed573309c63362a9f4b3f3e82e4626c3dd326f6a1a1e31daae73c",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.88.kissat.json",
+      "source_sha256": "7e7d63fda4aed573309c63362a9f4b3f3e82e4626c3dd326f6a1a1e31daae73c"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.88.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.88.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.95.drat.json",
+      "sha256": "a2c301926625066a30b4ad630337c891d0db9b59ffa0108ca3a5d71e095baf7d",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.95.drat.json",
+      "source_sha256": "a2c301926625066a30b4ad630337c891d0db9b59ffa0108ca3a5d71e095baf7d"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.95.drat.log",
+      "sha256": "4ba5247149714c1601457dcb9f6c47dddf6fe6665bdb11e84e0099fffa51cbac",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.95.drat.log",
+      "source_sha256": "4ba5247149714c1601457dcb9f6c47dddf6fe6665bdb11e84e0099fffa51cbac"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.95.kissat.json",
+      "sha256": "a8cadc017d43557326e80c485bdf28154f4df48d662fc10bc9c2c92d8e53591f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.95.kissat.json",
+      "source_sha256": "a8cadc017d43557326e80c485bdf28154f4df48d662fc10bc9c2c92d8e53591f"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.95.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.95.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.97.drat.json",
+      "sha256": "762d29bd95f924c3d09e65e515db1ae07d031f1f147a96605f22e345e3357a15",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.97.drat.json",
+      "source_sha256": "762d29bd95f924c3d09e65e515db1ae07d031f1f147a96605f22e345e3357a15"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.97.drat.log",
+      "sha256": "d708762b07f1a3e63e5683d9084a759e560881eb39b517208d02aadc747d1f43",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.97.drat.log",
+      "source_sha256": "d708762b07f1a3e63e5683d9084a759e560881eb39b517208d02aadc747d1f43"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.97.kissat.json",
+      "sha256": "fb95aa598d3f4b6e2960503ccd3337c132c6f474196b222fd67244ff0c3350ad",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.97.kissat.json",
+      "source_sha256": "fb95aa598d3f4b6e2960503ccd3337c132c6f474196b222fd67244ff0c3350ad"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.97.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.97.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.104.drat.json",
+      "sha256": "0622c5a8fc2ad916f34f86da88096cb5cc4db6ddc908c0b48e9a0f66a09b2b7f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.104.drat.json",
+      "source_sha256": "0622c5a8fc2ad916f34f86da88096cb5cc4db6ddc908c0b48e9a0f66a09b2b7f"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.104.drat.log",
+      "sha256": "cbcbe58fac5b2f7b8e2ea366e018aa14f8a21f465b017bc50a3a1a324562cae9",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.104.drat.log",
+      "source_sha256": "cbcbe58fac5b2f7b8e2ea366e018aa14f8a21f465b017bc50a3a1a324562cae9"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.104.kissat.json",
+      "sha256": "95200471a0ca808621da7876c4ef80a75eb35c1e0a45120fe87f71ddf23ff014",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.104.kissat.json",
+      "source_sha256": "95200471a0ca808621da7876c4ef80a75eb35c1e0a45120fe87f71ddf23ff014"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.104.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.104.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.106.drat.json",
+      "sha256": "c8c9834b113859c2637fd0dec834bc92c2194059eba8a3025a704059b2929688",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.106.drat.json",
+      "source_sha256": "c8c9834b113859c2637fd0dec834bc92c2194059eba8a3025a704059b2929688"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.106.drat.log",
+      "sha256": "06ce26fd5f9e7f8f5481c836bc26295eeee4d4e5a38cb63fbbcb53d9544432d8",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.106.drat.log",
+      "source_sha256": "06ce26fd5f9e7f8f5481c836bc26295eeee4d4e5a38cb63fbbcb53d9544432d8"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.106.kissat.json",
+      "sha256": "ddb6348e2e51908d2181b927e5847539be169c5e16a21c8b7591eb9c87457ea2",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.106.kissat.json",
+      "source_sha256": "ddb6348e2e51908d2181b927e5847539be169c5e16a21c8b7591eb9c87457ea2"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.106.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.106.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.129.drat.json",
+      "sha256": "af8a5f9e33d3af16483de9169454a21a9c91188a229e36fb7b7e70f710d059c7",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.129.drat.json",
+      "source_sha256": "af8a5f9e33d3af16483de9169454a21a9c91188a229e36fb7b7e70f710d059c7"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.129.drat.log",
+      "sha256": "ca2c7ac4782822ad0d425ec74b5aff6f7ec1dec5df6ebab0ade8729bc0687c1c",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.129.drat.log",
+      "source_sha256": "ca2c7ac4782822ad0d425ec74b5aff6f7ec1dec5df6ebab0ade8729bc0687c1c"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.129.kissat.json",
+      "sha256": "afb4c1b10f4f28f240266156e224f17e081584e578b93af7c05bb5339c9c909b",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.129.kissat.json",
+      "source_sha256": "afb4c1b10f4f28f240266156e224f17e081584e578b93af7c05bb5339c9c909b"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.129.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.129.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.138.drat.json",
+      "sha256": "2433ae849d2675554427ae24e15343a9dc8a077f52ca8e7d0cacece4d4f7ca91",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.138.drat.json",
+      "source_sha256": "2433ae849d2675554427ae24e15343a9dc8a077f52ca8e7d0cacece4d4f7ca91"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.138.drat.log",
+      "sha256": "0784e472d69b10c3174796f19e359a3e76962b23c22a67285216a61031245f5f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.138.drat.log",
+      "source_sha256": "0784e472d69b10c3174796f19e359a3e76962b23c22a67285216a61031245f5f"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.138.kissat.json",
+      "sha256": "f64eab38f1a3193bf28ee66dd98ea85e61cf1596f1bf7d737e66d6382242cbf5",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.138.kissat.json",
+      "source_sha256": "f64eab38f1a3193bf28ee66dd98ea85e61cf1596f1bf7d737e66d6382242cbf5"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.138.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.138.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.139.drat.json",
+      "sha256": "1b00a122b056c111a1d83306ee8765f37feb688046c0ea58142b94992b5ffd6d",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.139.drat.json",
+      "source_sha256": "1b00a122b056c111a1d83306ee8765f37feb688046c0ea58142b94992b5ffd6d"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.139.drat.log",
+      "sha256": "898167d82940d1600b3cd443a949b8b0c46f349ec38285a271fc0c7ecdf29cd0",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.139.drat.log",
+      "source_sha256": "898167d82940d1600b3cd443a949b8b0c46f349ec38285a271fc0c7ecdf29cd0"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.139.kissat.json",
+      "sha256": "00d300d6c0e95829ab44c87fe104fc61b5e944f01d04325b3358e7067e54fef8",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.139.kissat.json",
+      "source_sha256": "00d300d6c0e95829ab44c87fe104fc61b5e944f01d04325b3358e7067e54fef8"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.139.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.139.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.165.drat.json",
+      "sha256": "69cb74ddc07d2a3138eb877414fcee890456e38508ec7335ecf8d06853a67f1e",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.165.drat.json",
+      "source_sha256": "69cb74ddc07d2a3138eb877414fcee890456e38508ec7335ecf8d06853a67f1e"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.165.drat.log",
+      "sha256": "efe1095a7abc26a0dcf73d93dd94d860fcf4082b598d6464f438296e604342ce",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.165.drat.log",
+      "source_sha256": "efe1095a7abc26a0dcf73d93dd94d860fcf4082b598d6464f438296e604342ce"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.165.kissat.json",
+      "sha256": "582a63991f2a88522dc9bd3056ac6a6647edeb8858f7ec4b4b52a619374829ca",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.165.kissat.json",
+      "source_sha256": "582a63991f2a88522dc9bd3056ac6a6647edeb8858f7ec4b4b52a619374829ca"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-receipts/survivor_run/m.165.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.165.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-retries/native-gate.log",
+      "sha256": "244ffe9aa3ef8ce07cd048e5eb808a3788efc6140403a48912ad8fef3e7d718d",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/drat-retry-4g/native-gate.log",
+      "source_sha256": "244ffe9aa3ef8ce07cd048e5eb808a3788efc6140403a48912ad8fef3e7d718d"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/literal-58/drat-retries/native-admission-after-relief.log",
+      "sha256": "ad6a74ea2bc9111d0e164345553450a4e21c115ee72aa3faf3cebd0266f5c3bc",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/drat-retry-4g/native-admission-after-relief.log",
+      "source_sha256": "ad6a74ea2bc9111d0e164345553450a4e21c115ee72aa3faf3cebd0266f5c3bc"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-sat/nestedif_16_418.real.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_418.real.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-sat/nestedif_16_466.real.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_466.real.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-sat/nestedif_16_466.real.miter.log",
+      "sha256": "50ddb440cd0f461fdc64402451d3428c4fee57e75e0f268e8ad92e33bf8057d2",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_466.real.miter.log",
+      "source_sha256": "50ddb440cd0f461fdc64402451d3428c4fee57e75e0f268e8ad92e33bf8057d2"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-sat/nestedif_16_466.real.drat.log",
+      "sha256": "4bee452e9b91ccca82daf7bb20237fa90c41a6627fa70c72e7f59472988ebd14",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_466.real.drat.log",
+      "source_sha256": "4bee452e9b91ccca82daf7bb20237fa90c41a6627fa70c72e7f59472988ebd14"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-sat/nestedif_16_418.real.miter.log",
+      "sha256": "145c7d836315b78dbacd03f1e248b49c7654cf6fc321f973752744a88b25ab72",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_418.real.miter.log",
+      "source_sha256": "145c7d836315b78dbacd03f1e248b49c7654cf6fc321f973752744a88b25ab72"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-sat/results.json",
+      "sha256": "7f627bd496f415ed2794f1310ee05678992c98bf36d0f95aaca6a02658e93ca7",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/results.json",
+      "source_sha256": "7f627bd496f415ed2794f1310ee05678992c98bf36d0f95aaca6a02658e93ca7"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-sat/nestedif_16_466.real.receipt.json",
+      "sha256": "5b5ff809605638a90cf8711c1fbd1eaff4b65ebf93f38182f434d09a049e07b3",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_466.real.receipt.json",
+      "source_sha256": "5b5ff809605638a90cf8711c1fbd1eaff4b65ebf93f38182f434d09a049e07b3"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-sat/nestedif_16_418.real.drat.log",
+      "sha256": "86dc907d3538f85cd4c5d4d8f80d7e95f866ddfc2e6f9b645128b24293f69840",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_418.real.drat.log",
+      "source_sha256": "86dc907d3538f85cd4c5d4d8f80d7e95f866ddfc2e6f9b645128b24293f69840"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-sat/nestedif_16_418.real.receipt.json",
+      "sha256": "5fc945132c77bc4167978f2457729f7831d22843445ac1957f13ea48497ad59a",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_418.real.receipt.json",
+      "source_sha256": "5fc945132c77bc4167978f2457729f7831d22843445ac1957f13ea48497ad59a"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/bubblesort_32_365.real.miter.log",
+      "sha256": "ce0c3679a0d2c72443fed16efc53ac985d16bc78a31ef572b28ad321f3fdfc16",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/bubblesort_32_365.real.miter.log",
+      "source_sha256": "ce0c3679a0d2c72443fed16efc53ac985d16bc78a31ef572b28ad321f3fdfc16"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/bubblesort_32_437.real.miter.log",
+      "sha256": "778289c3174e27f3b711a1c711e48e42cabbe3b364d3f5ebe050c4dafdb2173a",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/bubblesort_32_437.real.miter.log",
+      "source_sha256": "778289c3174e27f3b711a1c711e48e42cabbe3b364d3f5ebe050c4dafdb2173a"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/bubblesort_32_365.real.drat.log",
+      "sha256": "69c708effd50a431f515ea5bee82c3e7e247e4dd35dbe3630606f93c06c0d89b",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/bubblesort_32_365.real.drat.log",
+      "source_sha256": "69c708effd50a431f515ea5bee82c3e7e247e4dd35dbe3630606f93c06c0d89b"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/bubblesort_32_437.real.receipt.json",
+      "sha256": "4cc23b14b76adde7b5ae3fc63946b58dd8acf0559dd22eb8d6e74fe1aa63d03a",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/bubblesort_32_437.real.receipt.json",
+      "source_sha256": "4cc23b14b76adde7b5ae3fc63946b58dd8acf0559dd22eb8d6e74fe1aa63d03a"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/bubblesort_32_437.real.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/bubblesort_32_437.real.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/targets.json",
+      "sha256": "425845ea5eea70572f6beb6ec5a811e30107ac48810e56b2cef3a3a48418bdff",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/targets.json",
+      "source_sha256": "425845ea5eea70572f6beb6ec5a811e30107ac48810e56b2cef3a3a48418bdff"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/bubblesort_32_365.real.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/bubblesort_32_365.real.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/bubblesort_32_437.real.drat.log",
+      "sha256": "90fee28088ce997268bf711c27516e92d63fa76128c00aa7f743d65dfdea6550",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/bubblesort_32_437.real.drat.log",
+      "source_sha256": "90fee28088ce997268bf711c27516e92d63fa76128c00aa7f743d65dfdea6550"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/results.json",
+      "sha256": "61f0e55bb371448d68cd4472e69405b6ac71283fb4c449db5d653ceca325d5f7",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/results.json",
+      "source_sha256": "61f0e55bb371448d68cd4472e69405b6ac71283fb4c449db5d653ceca325d5f7"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/bubblesort_32_365.real.receipt.json",
+      "sha256": "f829f80c72df321e777a04992e4a4e7845637e8290ae62ae942f7abdcbf3b8aa",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/bubblesort_32_365.real.receipt.json",
+      "source_sha256": "f829f80c72df321e777a04992e4a4e7845637e8290ae62ae942f7abdcbf3b8aa"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/specification/declared-mask-witnesses.json",
+      "sha256": "84bb0fd909f9c06236f8789808707b422eaa155d3d028e6838774f8636d2196d",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/declared-mask-witnesses.json",
+      "source_sha256": "84bb0fd909f9c06236f8789808707b422eaa155d3d028e6838774f8636d2196d"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/specification/declared-mask-witnesses.tsv",
+      "sha256": "541231cac9c87557c716c999e13ead8b5ea3b74fd863a9161b68e9713b1f75de",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/declared-mask-witnesses.tsv",
+      "source_sha256": "541231cac9c87557c716c999e13ead8b5ea3b74fd863a9161b68e9713b1f75de"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/specification/canonical-classification.json",
+      "sha256": "27803130210ce79f4785aaaf4f0b6c7436f0c9f305831a2a0ccee2bbdcc82df8",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-classification.json",
+      "source_sha256": "27803130210ce79f4785aaaf4f0b6c7436f0c9f305831a2a0ccee2bbdcc82df8"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/specification/canonical-confirmation.json",
+      "sha256": "838b14f05c4f87c8d6efaafc8b1f65a3d697a69087a74cd89259cf47f9bd5fa7",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-confirmation.json",
+      "source_sha256": "838b14f05c4f87c8d6efaafc8b1f65a3d697a69087a74cd89259cf47f9bd5fa7"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/specification/syrec-observable-mapping.json",
+      "sha256": "d3d500dfd3369ce8a279cbfeda6e0ca790a2eb81bb87642aaf97d4e17b4ec2bd",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/syrec-observable-mapping.json",
+      "source_sha256": "d3d500dfd3369ce8a279cbfeda6e0ca790a2eb81bb87642aaf97d4e17b4ec2bd"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/specification/varops16-primary-disproof.json",
+      "sha256": "ee83b600b3349d75f690659370c2911a9abe8cc60fa9e007f45ef1b82cbf8a9c",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops16-primary-disproof.json",
+      "source_sha256": "ee83b600b3349d75f690659370c2911a9abe8cc60fa9e007f45ef1b82cbf8a9c"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/specification/varops32-primary-disproof.json",
+      "sha256": "12642832017533da3eb34dc32a4248fa57e975ac98655d668e8e85a0b287eb6f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-primary-disproof.json",
+      "source_sha256": "12642832017533da3eb34dc32a4248fa57e975ac98655d668e8e85a0b287eb6f"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/rd84-repaired-binding/candidate-NOT.log",
+      "sha256": "c8b42153ae1f4e2e26378a3e00af5cc1ca849c2539a914ddc013e3f2a03aafd5",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/candidate-NOT.log",
+      "source_sha256": "c8b42153ae1f4e2e26378a3e00af5cc1ca849c2539a914ddc013e3f2a03aafd5"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/rd84-repaired-binding/reference-rd84_253-NOT.real",
+      "sha256": "b3c3939ef03f57ffd8c8257deebfc7c394fbf131336f284320b8b753c4ef2a20",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/reference-rd84_253-NOT.real",
+      "source_sha256": "b3c3939ef03f57ffd8c8257deebfc7c394fbf131336f284320b8b753c4ef2a20"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/rd84-repaired-binding/candidate-rd84_253.real",
+      "sha256": "3528d3e99594041488cd1cd0d429e96c45b0966e5074686f4a045ba049991678",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/candidate-rd84_253.real",
+      "source_sha256": "3528d3e99594041488cd1cd0d429e96c45b0966e5074686f4a045ba049991678"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/rd84-repaired-binding/receipt.json",
+      "sha256": "40d1be6eed46df5a3c82755afd26803e28b5ef79e3e6e453986f300aabadb066",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/receipt.json",
+      "source_sha256": "40d1be6eed46df5a3c82755afd26803e28b5ef79e3e6e453986f300aabadb066"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/rd84-repaired-binding/candidate-rd84_253-NOT.real",
+      "sha256": "574b29de1e1741ce4aeafa01da6eea4dc21f343abc2a0caedd7cb8886a0237e2",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/candidate-rd84_253-NOT.real",
+      "source_sha256": "574b29de1e1741ce4aeafa01da6eea4dc21f343abc2a0caedd7cb8886a0237e2"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/rd84-repaired-binding/reference.log",
+      "sha256": "fdd173545ec41c32e97a42754548f73088b2d783d643d4520c29b7e05cd0d8c8",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/reference.log",
+      "source_sha256": "fdd173545ec41c32e97a42754548f73088b2d783d643d4520c29b7e05cd0d8c8"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/rd84-repaired-binding/reference-NOT.log",
+      "sha256": "d59f0ababfea8d3b6d804280fe0cc5a80b4522a866c2e6be4f66436a30137445",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/reference-NOT.log",
+      "source_sha256": "d59f0ababfea8d3b6d804280fe0cc5a80b4522a866c2e6be4f66436a30137445"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/rd84-repaired-binding/candidate.log",
+      "sha256": "7aacb63e187e566d5993182454bfd37ba375898193237e9fbe88f714e4267579",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/candidate.log",
+      "source_sha256": "7aacb63e187e566d5993182454bfd37ba375898193237e9fbe88f714e4267579"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/rd84-repaired-binding/reference-rd84_253.real",
+      "sha256": "5baa04ec03b22662a8b4faba0797f68c54767f494a52ff1e1a90e4cd370906f7",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/reference-rd84_253.real",
+      "source_sha256": "5baa04ec03b22662a8b4faba0797f68c54767f494a52ff1e1a90e4cd370906f7"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/in2-recovered-specification/candidate-NOT.log",
+      "sha256": "e83a89fb8f25f4ec78f7fb2d09d866d08b3e9238d0403c3b26608faead5066ad",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/candidate-NOT.log",
+      "source_sha256": "e83a89fb8f25f4ec78f7fb2d09d866d08b3e9238d0403c3b26608faead5066ad"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/in2-recovered-specification/receipt.json",
+      "sha256": "3d7426beac5b5d29e6e772ef8ea106501986e9aadc10f0103aa05f7128dfbe9d",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/receipt.json",
+      "source_sha256": "3d7426beac5b5d29e6e772ef8ea106501986e9aadc10f0103aa05f7128dfbe9d"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/in2-recovered-specification/reference.log",
+      "sha256": "bf9efdc80690aa60cefdb261f57949e1dbaf5bf39695764c73d1658d5b91a457",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/reference.log",
+      "source_sha256": "bf9efdc80690aa60cefdb261f57949e1dbaf5bf39695764c73d1658d5b91a457"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/in2-recovered-specification/reference-NOT.real",
+      "sha256": "3d885f28cac5ed1ff6222960598fc5e6d017e3f6239796292bc848b89cf02d38",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/reference-NOT.real",
+      "source_sha256": "3d885f28cac5ed1ff6222960598fc5e6d017e3f6239796292bc848b89cf02d38"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/in2-recovered-specification/in2-explicit-positional-map.pla",
+      "sha256": "d954b16995d2186609f23d89b3f3038fd3e1a9a014167d0f2739f1e6a4b71e45",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/in2-explicit-positional-map.pla",
+      "source_sha256": "d954b16995d2186609f23d89b3f3038fd3e1a9a014167d0f2739f1e6a4b71e45"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/in2-recovered-specification/reference-NOT.log",
+      "sha256": "7c951f2efd536a046ba3646b47267a1d82072128869ebe08ff4b7373f85da3c6",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/reference-NOT.log",
+      "source_sha256": "7c951f2efd536a046ba3646b47267a1d82072128869ebe08ff4b7373f85da3c6"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/in2-recovered-specification/candidate.log",
+      "sha256": "f8c1a84bb088057f2444be3f825a9a70db625545148e6a3cfc3b54e80aa2bd78",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/candidate.log",
+      "source_sha256": "f8c1a84bb088057f2444be3f825a9a70db625545148e6a3cfc3b54e80aa2bd78"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/in2-recovered-specification/candidate-NOT.real",
+      "sha256": "1f5a73d884bf283c9d1f45ea9d9e600fcd09069472df6bd2238e89a9d9194bc2",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/candidate-NOT.real",
+      "source_sha256": "1f5a73d884bf283c9d1f45ea9d9e600fcd09069472df6bd2238e89a9d9194bc2"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control2.drat.log",
+      "sha256": "786be0affbb4c86a6e65f2acae0ff70c914a754d116d7094de0bf106bdfa07e2",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control2.drat.log",
+      "source_sha256": "786be0affbb4c86a6e65f2acae0ff70c914a754d116d7094de0bf106bdfa07e2"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control1.drat",
+      "sha256": "dbe42d751bf37e146fa32e0b1506d4085ec8230f88c6cc710face1e71d2f0cb9",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control1.drat",
+      "source_sha256": "dbe42d751bf37e146fa32e0b1506d4085ec8230f88c6cc710face1e71d2f0cb9"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control1.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control1.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control2.cnf",
+      "sha256": "95a4745f05fbdd7e3244cb2a442b94c026277ebdfe0914fde93e2d563d39dfc5",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control2.cnf",
+      "source_sha256": "95a4745f05fbdd7e3244cb2a442b94c026277ebdfe0914fde93e2d563d39dfc5"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control3.receipt.json",
+      "sha256": "1e1ff108c58e09c16d517cab33fb5f4a93685767c9153a36b9614e415ef761b6",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control3.receipt.json",
+      "source_sha256": "1e1ff108c58e09c16d517cab33fb5f4a93685767c9153a36b9614e415ef761b6"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control3.miter.log",
+      "sha256": "d90188cdfd2b4055261363d8ca38d503e714eaf8af1134d2a8689c4d3ab153a5",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control3.miter.log",
+      "source_sha256": "d90188cdfd2b4055261363d8ca38d503e714eaf8af1134d2a8689c4d3ab153a5"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/source_miter.c",
+      "sha256": "a03ad97559a2a9ee1f7829dd1c64a4ba2e238e4a0ca0426503ebbedcd3b0b79f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/source_miter.c",
+      "source_sha256": "a03ad97559a2a9ee1f7829dd1c64a4ba2e238e4a0ca0426503ebbedcd3b0b79f"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control3.cnf",
+      "sha256": "ce4918a2d7d2fbbbc805a45b6e24cde22a106c91425da7532ddca30e01e38b80",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control3.cnf",
+      "source_sha256": "ce4918a2d7d2fbbbc805a45b6e24cde22a106c91425da7532ddca30e01e38b80"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control2.drat",
+      "sha256": "175e683a5ba8c38e8774aefff334ce56972311855d10e54c82a204f50c19e0a1",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control2.drat",
+      "source_sha256": "175e683a5ba8c38e8774aefff334ce56972311855d10e54c82a204f50c19e0a1"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/build.json",
+      "sha256": "2e9637b4e8035ec3c700179390ba5f72e535f4081a63ccf1e1df115726ffa13e",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/build.json",
+      "source_sha256": "2e9637b4e8035ec3c700179390ba5f72e535f4081a63ccf1e1df115726ffa13e"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/mutant3.miter.log",
+      "sha256": "d90188cdfd2b4055261363d8ca38d503e714eaf8af1134d2a8689c4d3ab153a5",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/mutant3.miter.log",
+      "source_sha256": "d90188cdfd2b4055261363d8ca38d503e714eaf8af1134d2a8689c4d3ab153a5"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/mutant3.drat",
+      "sha256": "0624bb638cc53dcae08be3e3c4ca933fa7f2b3ea84e0e376230f8915741a2f3c",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/mutant3.drat",
+      "source_sha256": "0624bb638cc53dcae08be3e3c4ca933fa7f2b3ea84e0e376230f8915741a2f3c"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control2.receipt.json",
+      "sha256": "510a36ccdb8348a497476ee3c834486ceb48a600100f63ee8f808876fb9e4099",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control2.receipt.json",
+      "source_sha256": "510a36ccdb8348a497476ee3c834486ceb48a600100f63ee8f808876fb9e4099"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/mutant3.cnf",
+      "sha256": "5635cea5076b879b6633eec597e8b04149b1666a2ad1e9284833351fa98edac8",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/mutant3.cnf",
+      "source_sha256": "5635cea5076b879b6633eec597e8b04149b1666a2ad1e9284833351fa98edac8"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control1.drat.log",
+      "sha256": "4dadd5604c7d085b958d72e4f1962718457084e1cff74a78e78614e445498de2",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control1.drat.log",
+      "source_sha256": "4dadd5604c7d085b958d72e4f1962718457084e1cff74a78e78614e445498de2"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/results.json",
+      "sha256": "2195b499eeee0ba32cf17034a38934624c2ef8d16073d1d641c0828b460b2f00",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/results.json",
+      "source_sha256": "2195b499eeee0ba32cf17034a38934624c2ef8d16073d1d641c0828b460b2f00"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control3.drat.log",
+      "sha256": "6c020f8cd9505dab11b7fc5cb664ecdbc221b82bd1a1254555cf719a44caffa2",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control3.drat.log",
+      "source_sha256": "6c020f8cd9505dab11b7fc5cb664ecdbc221b82bd1a1254555cf719a44caffa2"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control2.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control2.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control1.cnf",
+      "sha256": "6a5e3da63841a624d91e03234c3b90aa1cd98d96e77b27804daf51ba60b90a52",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control1.cnf",
+      "source_sha256": "6a5e3da63841a624d91e03234c3b90aa1cd98d96e77b27804daf51ba60b90a52"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/mutant3.receipt.json",
+      "sha256": "8a2b7768f5632058a2fd7fdf2ffa61a52fa2c4a1c2891ebb5c8969ab5b70c0ef",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/mutant3.receipt.json",
+      "source_sha256": "8a2b7768f5632058a2fd7fdf2ffa61a52fa2c4a1c2891ebb5c8969ab5b70c0ef"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control1.miter.log",
+      "sha256": "237c03ec4487e31de4d8d575d1f849d30f1b16b046691406c8f39e3d55390fe5",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control1.miter.log",
+      "source_sha256": "237c03ec4487e31de4d8d575d1f849d30f1b16b046691406c8f39e3d55390fe5"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/native-gate.log",
+      "sha256": "b10284da14400ca3d01adca97fc678d82d05b6a0733de4b2fba1829baa50a3b8",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/native-gate.log",
+      "source_sha256": "b10284da14400ca3d01adca97fc678d82d05b6a0733de4b2fba1829baa50a3b8"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/reference.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/reference.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control2.miter.log",
+      "sha256": "1152dd396a642f85aa0f56a51162aace10b18d541243c2153fa68f76d86a5944",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control2.miter.log",
+      "source_sha256": "1152dd396a642f85aa0f56a51162aace10b18d541243c2153fa68f76d86a5944"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control1.receipt.json",
+      "sha256": "5756ec806b27ed93a5413ea0a04b066b5cb2dca058000863e334eaa04cd748be",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control1.receipt.json",
+      "source_sha256": "5756ec806b27ed93a5413ea0a04b066b5cb2dca058000863e334eaa04cd748be"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control3.kissat.log",
+      "sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control3.kissat.log",
+      "source_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/reference.miter.log",
+      "sha256": "44a7f7cc63a830ca2ac51b800559d1bcf4d4bb65479c629fcc77ad6093c6a1aa",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/reference.miter.log",
+      "source_sha256": "44a7f7cc63a830ca2ac51b800559d1bcf4d4bb65479c629fcc77ad6093c6a1aa"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/reference.drat.log",
+      "sha256": "f29aab6b8d52f4a9f73ea18e7094ab913c7336c31cbe926462566d3d4b97f51a",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/reference.drat.log",
+      "source_sha256": "f29aab6b8d52f4a9f73ea18e7094ab913c7336c31cbe926462566d3d4b97f51a"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/control3.drat",
+      "sha256": "d71bfddf2a32d69e7017dd5c1cf2672fecbf335c8fe64787a7ee97b41fb3bfa4",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/control3.drat",
+      "source_sha256": "d71bfddf2a32d69e7017dd5c1cf2672fecbf335c8fe64787a7ee97b41fb3bfa4"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/mutant3.kissat.log",
+      "sha256": "95dcb85a0e3864670700b0641358b5b070be3661525dbdd1365f68c743d61d51",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/mutant3.kissat.log",
+      "source_sha256": "95dcb85a0e3864670700b0641358b5b070be3661525dbdd1365f68c743d61d51"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/reference.receipt.json",
+      "sha256": "26c6749a3006e55de49f39fe603608cb845ea41e6e6408ad4f0ce1f2bdc14d47",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/reference.receipt.json",
+      "source_sha256": "26c6749a3006e55de49f39fe603608cb845ea41e6e6408ad4f0ce1f2bdc14d47"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/varops32/varops_250.src",
+      "sha256": "1b72157c1db13e132fc8b3f4653a9298b86c3320b88677b9a3ae4327d0f1bc16",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/references/revlib-semantics/disputed-primary/varops_250.src",
+      "source_sha256": "1b72157c1db13e132fc8b3f4653a9298b86c3320b88677b9a3ae4327d0f1bc16"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/reviews/pla-fd-independent-source-review.json",
+      "sha256": "6457e7dc4a1e22756fc9e954a2c3eb64bd379d0fa005056f0dff22c9e201a503",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/control/pla-fd-independent-source-review.json",
+      "source_sha256": "6457e7dc4a1e22756fc9e954a2c3eb64bd379d0fa005056f0dff22c9e201a503"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/reviews/pla-fd-author-verification.json",
+      "sha256": "b2622e703344b9575af311fc64db59962cf671751e65c2cf8eefd5d3a858feee",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/control/pla-fd-author-verification.json",
+      "source_sha256": "b2622e703344b9575af311fc64db59962cf671751e65c2cf8eefd5d3a858feee"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/reviews/varops32-independent-source-review.json",
+      "sha256": "bde7049e629b0eeb46f475d5aa674603ddf44a6cfc119f2faaf1cbbaef70238c",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/control/varops32-independent-source-review.json",
+      "source_sha256": "bde7049e629b0eeb46f475d5aa674603ddf44a6cfc119f2faaf1cbbaef70238c"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/source-bindings/pla/primary-results.json",
+      "sha256": "d92a7a7ca63e76e5b9ab24b49890d7b01c2297b1d3953dc69885b781afd5ca82",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/primary-results.json",
+      "source_sha256": "d92a7a7ca63e76e5b9ab24b49890d7b01c2297b1d3953dc69885b781afd5ca82"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-nestedif_16_466.real",
+      "sha256": "45638a575f0ac78facec94c6da9464b4148fe72f2badff2aaabc6191e21e0d91",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-nestedif_16_466.real",
+      "source_sha256": "45638a575f0ac78facec94c6da9464b4148fe72f2badff2aaabc6191e21e0d91"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-nestedif_16_466.real",
+      "sha256": "3999ae7e5e8caf68f10ee2ee5648dae777a638f8bd0b762d4df2acba403a9052",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-nestedif_16_466.real",
+      "source_sha256": "3999ae7e5e8caf68f10ee2ee5648dae777a638f8bd0b762d4df2acba403a9052"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-nestedif_16_418.real",
+      "sha256": "3ca6416767ffea6e40c8db363fc6cb1fe2225d9398ee709a0f2668e46570e70c",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-nestedif_16_418.real",
+      "source_sha256": "3ca6416767ffea6e40c8db363fc6cb1fe2225d9398ee709a0f2668e46570e70c"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-nestedif_16_418.real",
+      "sha256": "fd7c6c3f1e9843128d6c756301f85eb525a3caa9d006ae8f8760f16c738aea9f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-nestedif_16_418.real",
+      "source_sha256": "fd7c6c3f1e9843128d6c756301f85eb525a3caa9d006ae8f8760f16c738aea9f"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-alu4_201.real",
+      "sha256": "44e15b9c6b6a0855ace8ccc5c0a7e872db13c958b3fd19317e8b6f27018ca905",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-alu4_201.real",
+      "source_sha256": "44e15b9c6b6a0855ace8ccc5c0a7e872db13c958b3fd19317e8b6f27018ca905"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-alu4_201.real",
+      "sha256": "64132468621b7ef6cd8abcf1ebd81e0de1f9072a0439c0b4cd2b7f7c628249a5",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-alu4_201.real",
+      "source_sha256": "64132468621b7ef6cd8abcf1ebd81e0de1f9072a0439c0b4cd2b7f7c628249a5"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-cm151a_211.real",
+      "sha256": "bb87dc1462ea60386c9832e2c6da449edc011566972570618ec9685c4f88d307",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-cm151a_211.real",
+      "source_sha256": "bb87dc1462ea60386c9832e2c6da449edc011566972570618ec9685c4f88d307"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-cm151a_211.real",
+      "sha256": "0a0827520d4a9e535efaa054e10d90a155acd043d3c257e7c6c34790a1884026",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-cm151a_211.real",
+      "source_sha256": "0a0827520d4a9e535efaa054e10d90a155acd043d3c257e7c6c34790a1884026"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-cm152a_212.real",
+      "sha256": "2ea8f0c8543ec29d9c60fd1ecdf37959be9bad75597025fd686dc03b89f332f7",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-cm152a_212.real",
+      "source_sha256": "2ea8f0c8543ec29d9c60fd1ecdf37959be9bad75597025fd686dc03b89f332f7"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-cm152a_212.real",
+      "sha256": "b62b6eb9b45414c0b1f8d5ef5026a2c644c83121593a962dd52a0bbbdc3c67fa",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-cm152a_212.real",
+      "source_sha256": "b62b6eb9b45414c0b1f8d5ef5026a2c644c83121593a962dd52a0bbbdc3c67fa"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-cm163a_213.real",
+      "sha256": "e74c52f4d660008c254d2b19eccca9bb1bbfb12334867d144935fbf021dc4f32",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-cm163a_213.real",
+      "source_sha256": "e74c52f4d660008c254d2b19eccca9bb1bbfb12334867d144935fbf021dc4f32"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-cm163a_213.real",
+      "sha256": "c33b30039ad96eaf6c867cc53f338c54f7b292e4a1a273d15dd6308611d89972",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-cm163a_213.real",
+      "source_sha256": "c33b30039ad96eaf6c867cc53f338c54f7b292e4a1a273d15dd6308611d89972"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-cm42a_207.real",
+      "sha256": "4d8ce01a9757e308f8c7df6440e43edaf4d2eb31da015c2b09abd7304aee5824",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-cm42a_207.real",
+      "source_sha256": "4d8ce01a9757e308f8c7df6440e43edaf4d2eb31da015c2b09abd7304aee5824"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-cm42a_207.real",
+      "sha256": "15dafe533b7729b6a3ce0b181a1c64bd5241a4d5053e6c1332e666cc081e7e37",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-cm42a_207.real",
+      "source_sha256": "15dafe533b7729b6a3ce0b181a1c64bd5241a4d5053e6c1332e666cc081e7e37"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-cmb_214.real",
+      "sha256": "494a4f23a8fe269b134211becfda3a6005f140bed06235387fda1ef55db0be59",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-cmb_214.real",
+      "source_sha256": "494a4f23a8fe269b134211becfda3a6005f140bed06235387fda1ef55db0be59"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-cmb_214.real",
+      "sha256": "40b66ae4e6a1f31b66044a75678ed41e8e6b465b91cf7eeda3a5e92b6604990f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-cmb_214.real",
+      "source_sha256": "40b66ae4e6a1f31b66044a75678ed41e8e6b465b91cf7eeda3a5e92b6604990f"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-co14_215.real",
+      "sha256": "51bf77e59fa3bbcbcaea8a3dbf776279422bb452235a30bc9ec43d5434dedb5a",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-co14_215.real",
+      "source_sha256": "51bf77e59fa3bbcbcaea8a3dbf776279422bb452235a30bc9ec43d5434dedb5a"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-co14_215.real",
+      "sha256": "d93f48259f50b3ce113c26adddf5af93973d743b4eb1687bdd878a5e3d4543fb",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-co14_215.real",
+      "source_sha256": "d93f48259f50b3ce113c26adddf5af93973d743b4eb1687bdd878a5e3d4543fb"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-cordic_218.real",
+      "sha256": "9242e723d59d0a3f5720dc360b52e21386be8cdd14aa3cb9ff6bd71e42f430b6",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-cordic_218.real",
+      "source_sha256": "9242e723d59d0a3f5720dc360b52e21386be8cdd14aa3cb9ff6bd71e42f430b6"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-cordic_218.real",
+      "sha256": "36f20624ea8eaffcafc78e25d667492eab1b05c260151a9217fc4aba8912359b",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-cordic_218.real",
+      "source_sha256": "36f20624ea8eaffcafc78e25d667492eab1b05c260151a9217fc4aba8912359b"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-dc1_221.real",
+      "sha256": "3d862ce2cb2e12086866ee993d21332e463813c6e6be8fe7f4665c5b0706c388",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-dc1_221.real",
+      "source_sha256": "3d862ce2cb2e12086866ee993d21332e463813c6e6be8fe7f4665c5b0706c388"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-dc1_221.real",
+      "sha256": "b03bd1a4c539c30eb81196796dafc2b924353e356977e45298d7348feecb3a64",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-dc1_221.real",
+      "source_sha256": "b03bd1a4c539c30eb81196796dafc2b924353e356977e45298d7348feecb3a64"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-dc2_222.real",
+      "sha256": "d242b21b715fe2e708f26eb308ce9ef21c0afda06ebccef7b054e75287913047",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-dc2_222.real",
+      "source_sha256": "d242b21b715fe2e708f26eb308ce9ef21c0afda06ebccef7b054e75287913047"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-dc2_222.real",
+      "sha256": "3e7c31c5e13434c0e572cdeb69a6593e620afdd6e7cdf010d3540d6fa6990d46",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-dc2_222.real",
+      "source_sha256": "3e7c31c5e13434c0e572cdeb69a6593e620afdd6e7cdf010d3540d6fa6990d46"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-decod_217.real",
+      "sha256": "9b654d12ca7eb64add24e4c326bd4794b32f82631a1c737fcd7703b53be457a5",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-decod_217.real",
+      "source_sha256": "9b654d12ca7eb64add24e4c326bd4794b32f82631a1c737fcd7703b53be457a5"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-decod_217.real",
+      "sha256": "b457affb60087924c2979faddfaedb97593c304927c6370694028d7e53e1be54",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-decod_217.real",
+      "source_sha256": "b457affb60087924c2979faddfaedb97593c304927c6370694028d7e53e1be54"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-dk17_224.real",
+      "sha256": "e1224f307c41fb1f62149cdcad450ff946b35cafb3fde224e31b46756dbf4492",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-dk17_224.real",
+      "source_sha256": "e1224f307c41fb1f62149cdcad450ff946b35cafb3fde224e31b46756dbf4492"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-dk17_224.real",
+      "sha256": "6cc74737f4fe8cb727599f4674299af78d0637bfc95429425bde4dbf17121654",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-dk17_224.real",
+      "source_sha256": "6cc74737f4fe8cb727599f4674299af78d0637bfc95429425bde4dbf17121654"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-dk27_225.real",
+      "sha256": "735325ae377cacf91305f7cdf75aeda6976e5d15efd35a4670891004c27b8de4",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-dk27_225.real",
+      "source_sha256": "735325ae377cacf91305f7cdf75aeda6976e5d15efd35a4670891004c27b8de4"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-dk27_225.real",
+      "sha256": "885c9b1c8341c1ea84ca5b827b7aedf795812c2a6ab85c9b1b7b5da9a17fe737",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-dk27_225.real",
+      "source_sha256": "885c9b1c8341c1ea84ca5b827b7aedf795812c2a6ab85c9b1b7b5da9a17fe737"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-ex1_226.real",
+      "sha256": "de49d71228a40cb7e5a31b74ad8d1ca540c082880abcbd0423533ffc21bfd495",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-ex1_226.real",
+      "source_sha256": "de49d71228a40cb7e5a31b74ad8d1ca540c082880abcbd0423533ffc21bfd495"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-ex1_226.real",
+      "sha256": "8aa9b4e2c890753178a12dc4add2b2b41f69a225af2d6e65985054c2fe1a7c62",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-ex1_226.real",
+      "source_sha256": "8aa9b4e2c890753178a12dc4add2b2b41f69a225af2d6e65985054c2fe1a7c62"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-ex3_229.real",
+      "sha256": "c674b08b244b00ec134082e62fe3b6f6aaf0d5bfb3fb10c2a63380ec9ab27e68",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-ex3_229.real",
+      "source_sha256": "c674b08b244b00ec134082e62fe3b6f6aaf0d5bfb3fb10c2a63380ec9ab27e68"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-ex3_229.real",
+      "sha256": "8417e5284c8c6d5c5651c72311bcf9b1376c70b8bf9c702fe1318dc29e8780c3",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-ex3_229.real",
+      "source_sha256": "8417e5284c8c6d5c5651c72311bcf9b1376c70b8bf9c702fe1318dc29e8780c3"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-in0_235.real",
+      "sha256": "a8c92a0efd7f30e39392c5164f424b550700af4fa9444f2a0d78d74473378264",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-in0_235.real",
+      "source_sha256": "a8c92a0efd7f30e39392c5164f424b550700af4fa9444f2a0d78d74473378264"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-in0_235.real",
+      "sha256": "afea228cc64d17be99e2d8ed4ea1513957eef48aa8b5a834b7eb77c946bfce72",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-in0_235.real",
+      "source_sha256": "afea228cc64d17be99e2d8ed4ea1513957eef48aa8b5a834b7eb77c946bfce72"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-life_238.real",
+      "sha256": "151866a79ea5a84f78078c137e1a4486145f9a18d8d2826d86e134e06d540223",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-life_238.real",
+      "source_sha256": "151866a79ea5a84f78078c137e1a4486145f9a18d8d2826d86e134e06d540223"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-life_238.real",
+      "sha256": "c00a53758707beca64637ff94947d72051bee2ceca06f943935225a5fc335d20",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-life_238.real",
+      "source_sha256": "c00a53758707beca64637ff94947d72051bee2ceca06f943935225a5fc335d20"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-majority_239.real",
+      "sha256": "5a39f2573d1aa004efe0e550231c3875a9cc57ee6f8833509b1bf93ff33e71fb",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-majority_239.real",
+      "source_sha256": "5a39f2573d1aa004efe0e550231c3875a9cc57ee6f8833509b1bf93ff33e71fb"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-majority_239.real",
+      "sha256": "55db92f5214b58fcd06b20e1e754c7dd435ddcf18624643d8fc62d742dcd4571",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-majority_239.real",
+      "source_sha256": "55db92f5214b58fcd06b20e1e754c7dd435ddcf18624643d8fc62d742dcd4571"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-misex3c_244.real",
+      "sha256": "6e25af64f9f1af9e437c000edd327099394291e3b6b1674b8208736b1b3602df",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-misex3c_244.real",
+      "source_sha256": "6e25af64f9f1af9e437c000edd327099394291e3b6b1674b8208736b1b3602df"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-misex3c_244.real",
+      "sha256": "bc9aa894c083a22a151f7e9759510874efb223072c3ff18285bcf0df7738db8f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-misex3c_244.real",
+      "source_sha256": "bc9aa894c083a22a151f7e9759510874efb223072c3ff18285bcf0df7738db8f"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-misex3_242.real",
+      "sha256": "112d26eb0ce3892370fe48c01393e534b5aa80be64ac9698297dcbbc3e20d0a0",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-misex3_242.real",
+      "source_sha256": "112d26eb0ce3892370fe48c01393e534b5aa80be64ac9698297dcbbc3e20d0a0"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-misex3_242.real",
+      "sha256": "1975585310a29c60ad3747325cd8fd4bf066ec05f93c9fa7ee3103a61cdec780",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-misex3_242.real",
+      "source_sha256": "1975585310a29c60ad3747325cd8fd4bf066ec05f93c9fa7ee3103a61cdec780"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-pm1_249.real",
+      "sha256": "136296bc75b886f4daed6aa78f74e639dc4f0a6ca77a5b49719a533c921a7d7c",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-pm1_249.real",
+      "source_sha256": "136296bc75b886f4daed6aa78f74e639dc4f0a6ca77a5b49719a533c921a7d7c"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-pm1_249.real",
+      "sha256": "15dafe533b7729b6a3ce0b181a1c64bd5241a4d5053e6c1332e666cc081e7e37",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-pm1_249.real",
+      "source_sha256": "15dafe533b7729b6a3ce0b181a1c64bd5241a4d5053e6c1332e666cc081e7e37"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-squar5_261.real",
+      "sha256": "bd52b4909cc20608161d378c285676e159b9ea3236b6e79fd7877bd74391d479",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-squar5_261.real",
+      "source_sha256": "bd52b4909cc20608161d378c285676e159b9ea3236b6e79fd7877bd74391d479"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-squar5_261.real",
+      "sha256": "eb47c5ec1ad6f982787896969291ebcd8eacfeb03a7025a44f84372465fcca32",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-squar5_261.real",
+      "source_sha256": "eb47c5ec1ad6f982787896969291ebcd8eacfeb03a7025a44f84372465fcca32"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-sym10_262.real",
+      "sha256": "1715d924ebc5bab10f663baad54f1067b6a59923a121e807f07386e29dabc2d9",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-sym10_262.real",
+      "source_sha256": "1715d924ebc5bab10f663baad54f1067b6a59923a121e807f07386e29dabc2d9"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-sym10_262.real",
+      "sha256": "f5c505932dc62165a06fbd1658b8e8941e7ebbdb946c09178a33a6fdc44c5e73",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-sym10_262.real",
+      "source_sha256": "f5c505932dc62165a06fbd1658b8e8941e7ebbdb946c09178a33a6fdc44c5e73"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-table3_264.real",
+      "sha256": "9fdee18f395fcf69628e0589e19c208498b0fa6df58421d91b91541490f36b6b",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-table3_264.real",
+      "source_sha256": "9fdee18f395fcf69628e0589e19c208498b0fa6df58421d91b91541490f36b6b"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-table3_264.real",
+      "sha256": "1cf07f61361338f952d9743e9bbb6103296d59fc178a2dd465e9ce01914c0993",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-table3_264.real",
+      "source_sha256": "1cf07f61361338f952d9743e9bbb6103296d59fc178a2dd465e9ce01914c0993"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-tial_265.real",
+      "sha256": "a5f290a2644670412c0e5deb4c74f3a8c3f30ccbabecb75ac0f7dba7dbe571cf",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-tial_265.real",
+      "source_sha256": "a5f290a2644670412c0e5deb4c74f3a8c3f30ccbabecb75ac0f7dba7dbe571cf"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-tial_265.real",
+      "sha256": "7089ee05c08e4447beb07238cf82212fd879293e936d53a9ee4ecec52aed333d",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-tial_265.real",
+      "source_sha256": "7089ee05c08e4447beb07238cf82212fd879293e936d53a9ee4ecec52aed333d"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/reference-xor5_254.real",
+      "sha256": "d6fdf792b9322019e7f1ee70dc80f7791723097e1cb9a2b767e9e72283364e83",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-xor5_254.real",
+      "source_sha256": "d6fdf792b9322019e7f1ee70dc80f7791723097e1cb9a2b767e9e72283364e83"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/canonical-inputs/candidate-xor5_254.real",
+      "sha256": "8aa9b4e2c890753178a12dc4add2b2b41f69a225af2d6e65985054c2fe1a7c62",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-xor5_254.real",
+      "source_sha256": "8aa9b4e2c890753178a12dc4add2b2b41f69a225af2d6e65985054c2fe1a7c62"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/inputs/reference-bubblesort_32_365.real",
+      "sha256": "30464e062095e1e864cf4672e87b368ee1b41efc439a9d3d64be955da7fbde85",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/reference-bubblesort_32_365.real",
+      "source_sha256": "30464e062095e1e864cf4672e87b368ee1b41efc439a9d3d64be955da7fbde85"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/inputs/candidate-bubblesort_32_365.real",
+      "sha256": "fe11f7dce2ecf165d84892045a202fa503927693a20b3c7f5164b5f690c5561e",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/candidate-bubblesort_32_365.real",
+      "source_sha256": "fe11f7dce2ecf165d84892045a202fa503927693a20b3c7f5164b5f690c5561e"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/inputs/reference-bubblesort_32_437.real",
+      "sha256": "803393f4e3beea660b0944b44d5d0689d85f6c17bedf6114991b81d4611b8e9f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/reference-bubblesort_32_437.real",
+      "source_sha256": "803393f4e3beea660b0944b44d5d0689d85f6c17bedf6114991b81d4611b8e9f"
+    },
+    {
+      "public_path": "records/paper-evidence/classical/bubblesort-source-sat/inputs/candidate-bubblesort_32_437.real",
+      "sha256": "72dd5583d3d1c309df286727f861f9f86eba4c730a04f4918eb9a3e005a3204f",
+      "source_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/bubblesort-source-sat/candidate-bubblesort_32_437.real",
+      "source_sha256": "72dd5583d3d1c309df286727f861f9f86eba4c730a04f4918eb9a3e005a3204f"
+    }
+  ]
+}

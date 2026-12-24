@@ -1,0 +1,17 @@
+# Transcribed from Jung, Dalmeijer, Van Hentenryck CP 2024, Appendix C Figure 11, p.16:20.
+# Top-to-bottom wires a,b,E,c,d,e; three 2-control Toffolis and three CNOTs, QC18.
+.version 1.0
+.numvars 6
+.variables a b E c d e
+.inputs a b E 0 0 0
+.outputs g g e0 e2 e1 e3
+.constants ---000
+.garbage 11----
+.begin
+t3 a E c
+t2 c E
+t3 b c e
+t2 e c
+t3 b E d
+t2 d E
+.end

@@ -1,0 +1,21 @@
+# Run from the release root. The phase court is a separate required command.
+.PHONY: proof paper-check paper-selftest paper-summary paper-metadata-check paper-metadata-selftest pla-checker-selftest feynman-evidence-check feynver-evidence-check
+proof: paper-check paper-selftest paper-metadata-check paper-metadata-selftest pla-checker-selftest feynman-evidence-check feynver-evidence-check
+paper-check:
+	sh tools/check_paper.sh --root .
+paper-selftest:
+	sh tools/check_paper.sh --selftest
+paper-summary:
+	sh tools/check_paper.sh --root . --summary
+paper-metadata-check:
+	sh tools/check_paper.sh --root . --metadata
+paper-metadata-selftest:
+	sh tools/check_paper.sh --root . --metadata-selftest
+pla-checker-selftest:
+	@tmp=$$(mktemp -d); trap 'rm -rf "$$tmp"' EXIT HUP INT TERM; \
+	cc -std=c11 -O2 -Wall -Wextra -Werror tools/check_pla.c -o "$$tmp/check_pla"; \
+	sh tools/test_check_pla.sh "$$tmp/check_pla"
+feynman-evidence-check:
+	sh records/paper-evidence/feynman-current/replay.sh
+feynver-evidence-check:
+	cd records/paper-evidence/feynver && sha256sum -c MANIFEST.sha256

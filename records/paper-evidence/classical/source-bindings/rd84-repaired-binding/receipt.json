@@ -1,0 +1,68 @@
+{
+  "status": "PROVEN_NEW_EXPLICIT_OUTPUT_BINDING",
+  "scope": "The unique exhaustive truth-vector permutation is a new disclosed specification correction. No claim is made that the historical labels already meant this permutation. Both original circuits have identical repaired output mapping; gates,wires,constants unchanged.",
+  "checker_binary_sha256": "5cb519e27e003f22b28fd84f34531d1b53ff81189ffe07933c21432d304fae99",
+  "checker_source_sha256": "4ed1d9a4c7a54e948cb49118f8c715e5cc370e5b3a913ec06fd918e898b2df29",
+  "rows": [
+    {
+      "kind": "reference",
+      "original_sha256": "124a9387bf574ba1c2e5b0b8c7569b6341fcd4fe2099ac8763add8bc0673ee4b",
+      "corrected_file": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/reference-rd84_253.real",
+      "corrected_sha256": "5baa04ec03b22662a8b4faba0797f68c54767f494a52ff1e1a90e4cd370906f7",
+      "source_pla_sha256": "b29eb0c8493f68003230fed28b837b49762ffee851583124b7ddad495d145738",
+      "binding": {
+        "s0": 2,
+        "s1": 3,
+        "s2": 0,
+        "s3": 1
+      },
+      "garbage": "----11111111",
+      "verdict": "EQUAL_EVERY_INPUT",
+      "assignments": 256,
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/check_pla",
+        "/workspace/scratch/revlib-paper-repair-20261023/references/revlib-semantics/disputed-primary/rd84_70.pla",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/reference-rd84_253.real"
+      ],
+      "log_sha256": "fdd173545ec41c32e97a42754548f73088b2d783d643d4520c29b7e05cd0d8c8",
+      "negative_command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/check_pla",
+        "/workspace/scratch/revlib-paper-repair-20261023/references/revlib-semantics/disputed-primary/rd84_70.pla",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/reference-rd84_253-NOT.real"
+      ],
+      "negative_sha256": "b3c3939ef03f57ffd8c8257deebfc7c394fbf131336f284320b8b753c4ef2a20",
+      "negative_verdict": "DIFFERENT",
+      "negative_log_sha256": "d59f0ababfea8d3b6d804280fe0cc5a80b4522a866c2e6be4f66436a30137445"
+    },
+    {
+      "kind": "candidate",
+      "original_sha256": "2eb52cb45dabe0e641a92b42774c7f8de3cfb1c42b956bae30e6d0fe509e3c8d",
+      "corrected_file": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/candidate-rd84_253.real",
+      "corrected_sha256": "3528d3e99594041488cd1cd0d429e96c45b0966e5074686f4a045ba049991678",
+      "source_pla_sha256": "b29eb0c8493f68003230fed28b837b49762ffee851583124b7ddad495d145738",
+      "binding": {
+        "s0": 2,
+        "s1": 3,
+        "s2": 0,
+        "s3": 1
+      },
+      "garbage": "----11111111",
+      "verdict": "EQUAL_EVERY_INPUT",
+      "assignments": 256,
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/check_pla",
+        "/workspace/scratch/revlib-paper-repair-20261023/references/revlib-semantics/disputed-primary/rd84_70.pla",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/candidate-rd84_253.real"
+      ],
+      "log_sha256": "7aacb63e187e566d5993182454bfd37ba375898193237e9fbe88f714e4267579",
+      "negative_command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/check_pla",
+        "/workspace/scratch/revlib-paper-repair-20261023/references/revlib-semantics/disputed-primary/rd84_70.pla",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/rd84-repaired-binding/candidate-rd84_253-NOT.real"
+      ],
+      "negative_sha256": "574b29de1e1741ce4aeafa01da6eea4dc21f343abc2a0caedd7cb8886a0237e2",
+      "negative_verdict": "DIFFERENT",
+      "negative_log_sha256": "c8b42153ae1f4e2e26378a3e00af5cc1ca849c2539a914ddc013e3f2a03aafd5"
+    }
+  ]
+}

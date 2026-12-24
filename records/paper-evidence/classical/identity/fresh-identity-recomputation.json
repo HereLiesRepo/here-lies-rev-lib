@@ -1,0 +1,6 @@
+{
+  "verifier_identity": "4ac83a114f9efcd0aa56cacfd75fef76d240736c839cd927b9a2be814637811d",
+  "recomputed_rows": 3,
+  "result": "PASS",
+  "scope": "Actual compiled binary and source, build command, compiler version, mutant=unset; each available fresh row obligation independently recomputed."
+}

@@ -1,0 +1,43 @@
+--- public/tools/verify_all.sh
++++ executed/tools/verify_all.sh
+@@ -36,16 +36,16 @@
+       else c=$TMP/m.$idx.cnf; p=; [ -n "$DRAT" ] && p=$TMP/m.$idx.drat
+            $V $iv miter "$REF/$ref" "$file" "$c" > /dev/null 2>&1 && {
+              if [ -n "${VERIFY_SAT_TIMEOUT:-}" ]; then
+-               if [ -n "$DRAT" ]; then timeout "$VERIFY_SAT_TIMEOUT" "$SAT" -q "$c" "$p" > /dev/null 2>&1; else timeout "$VERIFY_SAT_TIMEOUT" "$SAT" -q "$c" > /dev/null 2>&1; fi
++               if [ -n "$DRAT" ]; then timeout "$VERIFY_SAT_TIMEOUT" python3 /workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/proof_tool_runner.py kissat -q "$c" "$p" > /dev/null 2>&1; else timeout "$VERIFY_SAT_TIMEOUT" python3 /workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/proof_tool_runner.py kissat -q "$c" > /dev/null 2>&1; fi
+              else
+-               if [ -n "$DRAT" ]; then "$SAT" -q "$c" "$p" > /dev/null 2>&1; else "$SAT" -q "$c" > /dev/null 2>&1; fi
++               if [ -n "$DRAT" ]; then python3 /workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/proof_tool_runner.py kissat -q "$c" "$p" > /dev/null 2>&1; else python3 /workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/proof_tool_runner.py kissat -q "$c" > /dev/null 2>&1; fi
+              fi
+              e=$?
+            } || e=-1
+            case $e in 20) v=UNSAT_EQUAL
+                  # with a proof checker, UNSAT counts only when drat-trim verifies the solver's proof; the exit code alone is not a certificate
+-                 if [ -n "$DRAT" ]; then d=$("$DRAT" "$c" "$p" 2>&1 | tr -d '\r' | grep '^s ' | tail -1); [ "$d" = "s VERIFIED" ] && v=UNSAT_DRAT_VERIFIED || v="DRAT_FAILED:${d:-no verdict}"; fi ;;
+-             10) v=SAT_DIFFERENT;; *) v="UNDECIDED:$e";; esac; rm -f "$c" ${p:+"$p"}; fi ;;
++                 if [ -n "$DRAT" ]; then d=$(python3 /workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/proof_tool_runner.py drat "$c" "$p" 2>&1 | tr -d '\r' | grep '^s ' | tail -1); [ "$d" = "s VERIFIED" ] && v=UNSAT_DRAT_VERIFIED || v="DRAT_FAILED:${d:-no verdict}"; fi ;;
++             10) v=SAT_DIFFERENT;; *) v="UNDECIDED:$e";; esac; :; fi ;;
+     *) v=SKIPPED_NOT_EXACT ;;
+   esac; fi
+   printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' \
+@@ -54,8 +54,8 @@
+   exit 0
+ fi
+ REF=$1; SAT=${2:-}; OUT=${3:-/dev/stdout}; DRAT=${4:-}; cd "$(dirname "$0")/.."
+-V=/tmp/revverify.$$; build='cc -std=c11 -O2'; $build -o "$V" verifier/revverify.c || exit 2
+-TMP=/tmp/verify_all.$$; mkdir -p "$TMP"
++V=/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/tmp/revverify.$$; build='cc -std=c11 -O2'; $build -o "$V" verifier/revverify.c || exit 2
++TMP=/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/tmp/verify_all.$$; mkdir -p "$TMP"
+ # REVVERIFY_MUTANT is read at run time by the verifier (any value, even empty, turns on a broken encoder), so its presence
+ # and value belong to the identity: a mutant run's rows cannot be reused by a clean run, or the reverse
+ if [ "${REVVERIFY_MUTANT+x}" = x ]; then mut="set:$REVVERIFY_MUTANT"; else mut=unset; fi
+@@ -90,6 +90,6 @@
+ { printf 'function\tlines_constants_garbage\tfile\tsha256\tcheck\tverdict\tseconds\treference\treference_sha256\tverifier\tsolver\tdrat_trim\tobligation\n'
+   for f in "$TMP"/r.*; do [ -f "$f" ] && printf '%s\n' "${f##*/r.}"; done | sort -n | while read i; do cat "$TMP/r.$i"; done
+ } > "$TMP/out"
+-[ "$got" = "$n" ] || { echo "verify_all: $got results for $n claimed rows" >&2; rm -rf "$TMP" "$V"; exit 3; }
++[ "$got" = "$n" ] || { echo "verify_all: $got results for $n claimed rows" >&2; rm -f "$V"; exit 3; }
+ [ "$OUT" = /dev/stdout ] && cat "$TMP/out" || { cp "$TMP/out" "$OUT"; rm -f "$PARTIAL"; awk -F'\t' 'NR>1{print $6}' "$OUT" | sed 's/:.*//' | sort | uniq -c; }
+-rm -rf "$TMP" "$V"
++rm -f "$V"

@@ -1,0 +1,164 @@
+[
+  {
+    "reference": "nestedif_16_466.real",
+    "file": "records/circuits/nestedif_16_466.real",
+    "identity": {
+      "original_reference_sha256": "6c71d22ff3e99e043674c34dcbbfcf5c0a76854bfb3e6579fa34e2aaa181895c",
+      "original_candidate_sha256": "c4fccd443f4b8641a1aa206cc8bf8da7f43e4a0e90047dc2a8edc98264a81fcd",
+      "canonical_reference_sha256": "45638a575f0ac78facec94c6da9464b4148fe72f2badff2aaabc6191e21e0d91",
+      "canonical_candidate_sha256": "3999ae7e5e8caf68f10ee2ee5648dae777a638f8bd0b762d4df2acba403a9052",
+      "literal_garbage": "11--------------------------------111",
+      "constants_preserved": true,
+      "wire_order_preserved": true,
+      "gates_preserved": true,
+      "verifier_binary_sha256": "4a45a6f60ce4149e73c3240cfaaf196660aaaab5d74487a777ce4845a1d2d3ea",
+      "verifier_source_sha256": "3acad2ed2d766091995bdf755174bda6a96152df0ccbaef5314ef4c1dd4aee5b",
+      "solver_sha256": "f428eddedf0c1bb2ccc327532e66cd076d2f6f40521d0d715f334d29aaf142a3",
+      "drat_trim_sha256": "b6974d090765ed6191d94fede7a082e58b5020c655865a27a2ad98214f6a3f74",
+      "runner_sha256": "ddffc06e3f78d2fd9b7e65743bfa7000a5547db25acd6793d8d798dd2cf9b4a6"
+    },
+    "scope": "Canonical forward RevLib garbage mask; normalized output labels make public strict parsing exact for that mask.",
+    "stages": [
+      {
+        "stage": "miter",
+        "command": [
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-replay-verifier.bin",
+          "miter",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-nestedif_16_466.real",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-nestedif_16_466.real",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_466.real.cnf"
+        ],
+        "returncode": 0,
+        "seconds": 0.009488142000918742,
+        "address_space_cap_bytes": 1073741824,
+        "wall_timeout_seconds": null,
+        "log_sha256": "50ddb440cd0f461fdc64402451d3428c4fee57e75e0f268e8ad92e33bf8057d2",
+        "log": "nestedif_16_466.real.miter.log",
+        "cumulative_child_peak_rss_kib": 7900
+      },
+      {
+        "stage": "kissat",
+        "command": [
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/solver-sources/kissat-8af8e56f174b778aef3aa45af9f739b2a5f492c2/build/kissat",
+          "-q",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_466.real.cnf",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_466.real.drat"
+        ],
+        "returncode": 20,
+        "seconds": 0.10754233199986629,
+        "address_space_cap_bytes": 1073741824,
+        "wall_timeout_seconds": null,
+        "log_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+        "log": "nestedif_16_466.real.kissat.log",
+        "cumulative_child_peak_rss_kib": 7900
+      },
+      {
+        "stage": "drat",
+        "command": [
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/solver-sources/drat-trim-2e3b2dc0ecf938addbd779d42877b6ed69d9a985/drat-trim",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_466.real.cnf",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_466.real.drat"
+        ],
+        "returncode": 0,
+        "seconds": 0.26388545500230975,
+        "address_space_cap_bytes": 1073741824,
+        "wall_timeout_seconds": null,
+        "log_sha256": "4bee452e9b91ccca82daf7bb20237fa90c41a6627fa70c72e7f59472988ebd14",
+        "log": "nestedif_16_466.real.drat.log",
+        "cumulative_child_peak_rss_kib": 63872
+      }
+    ],
+    "verdict": "UNSAT_DRAT_VERIFIED",
+    "cnf": {
+      "path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_466.real.cnf",
+      "sha256": "2857c1c3732a83f2dd48a7b7c427dcd6d108cf8ef36b33b4b015146cf3c3f075",
+      "bytes": 88570
+    },
+    "drat_proof": {
+      "path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_466.real.drat",
+      "sha256": "eae653e17aa5564ee0ddd82ac0c82c505435f2fa29a6960f68409603f0a3fbc7",
+      "bytes": 199679
+    }
+  },
+  {
+    "reference": "nestedif_16_418.real",
+    "file": "records/circuits/nestedif_16_418.real",
+    "identity": {
+      "original_reference_sha256": "1ffe743d316ef3e49f0873ded52d4303caac78589b61e1d1e689d6a2fa2b3752",
+      "original_candidate_sha256": "81384e0a474afbd722243a12229d266e7368b5755d133b9f5bdb4fee2d9d00db",
+      "canonical_reference_sha256": "3ca6416767ffea6e40c8db363fc6cb1fe2225d9398ee709a0f2668e46570e70c",
+      "canonical_candidate_sha256": "fd7c6c3f1e9843128d6c756301f85eb525a3caa9d006ae8f8760f16c738aea9f",
+      "literal_garbage": "11--------------------------------1111",
+      "constants_preserved": true,
+      "wire_order_preserved": true,
+      "gates_preserved": true,
+      "verifier_binary_sha256": "4a45a6f60ce4149e73c3240cfaaf196660aaaab5d74487a777ce4845a1d2d3ea",
+      "verifier_source_sha256": "3acad2ed2d766091995bdf755174bda6a96152df0ccbaef5314ef4c1dd4aee5b",
+      "solver_sha256": "f428eddedf0c1bb2ccc327532e66cd076d2f6f40521d0d715f334d29aaf142a3",
+      "drat_trim_sha256": "b6974d090765ed6191d94fede7a082e58b5020c655865a27a2ad98214f6a3f74",
+      "runner_sha256": "ddffc06e3f78d2fd9b7e65743bfa7000a5547db25acd6793d8d798dd2cf9b4a6"
+    },
+    "scope": "Canonical forward RevLib garbage mask; normalized output labels make public strict parsing exact for that mask.",
+    "stages": [
+      {
+        "stage": "miter",
+        "command": [
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-replay-verifier.bin",
+          "miter",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-nestedif_16_418.real",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-nestedif_16_418.real",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_418.real.cnf"
+        ],
+        "returncode": 0,
+        "seconds": 0.011508563999086618,
+        "address_space_cap_bytes": 1073741824,
+        "wall_timeout_seconds": null,
+        "log_sha256": "145c7d836315b78dbacd03f1e248b49c7654cf6fc321f973752744a88b25ab72",
+        "log": "nestedif_16_418.real.miter.log",
+        "cumulative_child_peak_rss_kib": 63872
+      },
+      {
+        "stage": "kissat",
+        "command": [
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/solver-sources/kissat-8af8e56f174b778aef3aa45af9f739b2a5f492c2/build/kissat",
+          "-q",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_418.real.cnf",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_418.real.drat"
+        ],
+        "returncode": 20,
+        "seconds": 0.35051387600105954,
+        "address_space_cap_bytes": 1073741824,
+        "wall_timeout_seconds": null,
+        "log_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+        "log": "nestedif_16_418.real.kissat.log",
+        "cumulative_child_peak_rss_kib": 63872
+      },
+      {
+        "stage": "drat",
+        "command": [
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/solver-sources/drat-trim-2e3b2dc0ecf938addbd779d42877b6ed69d9a985/drat-trim",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_418.real.cnf",
+          "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_418.real.drat"
+        ],
+        "returncode": 0,
+        "seconds": 0.4973190059972694,
+        "address_space_cap_bytes": 1073741824,
+        "wall_timeout_seconds": null,
+        "log_sha256": "86dc907d3538f85cd4c5d4d8f80d7e95f866ddfc2e6f9b645128b24293f69840",
+        "log": "nestedif_16_418.real.drat.log",
+        "cumulative_child_peak_rss_kib": 64128
+      }
+    ],
+    "verdict": "UNSAT_DRAT_VERIFIED",
+    "cnf": {
+      "path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_418.real.cnf",
+      "sha256": "183829992224dafb0a16fe6049801477d1871a5d533ac704208c2bcd91135b85",
+      "bytes": 88098
+    },
+    "drat_proof": {
+      "path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-sat/nestedif_16_418.real.drat",
+      "sha256": "6d4aa197f62e5797f91a23a59ede0223d675fe9e92c7742a9a23de6632973ccd",
+      "bytes": 301706
+    }
+  }
+]

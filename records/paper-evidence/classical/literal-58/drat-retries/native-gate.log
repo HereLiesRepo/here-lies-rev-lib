@@ -1,0 +1,1 @@
+{"schema":"scarlet-resource-run.v1","ok":false,"refused":true,"reason":"starvation_guard","detail":"waited 900s (guard 900s) with 0 ahead in the queue; holders: none (memory gate)","exit_code":75}

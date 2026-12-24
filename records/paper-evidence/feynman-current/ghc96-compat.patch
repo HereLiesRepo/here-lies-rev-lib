@@ -1,0 +1,10 @@
+--- a/src/Feynman/Optimization/StateFold.hs
++++ b/src/Feynman/Optimization/StateFold.hs
+@@ -24,6 +24,7 @@
+ import qualified Data.Map.Strict as Map
+ import Data.Set (Set)
+ import qualified Data.Set as Set
++import Control.Monad (liftM, msum)
+ import Control.Monad.State.Strict hiding (join)
+ import Data.Bits
+ import Data.Coerce (coerce)

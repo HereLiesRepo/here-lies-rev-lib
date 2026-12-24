@@ -1,0 +1,9 @@
+{
+  "upstream_commit": "d2c382a2ab43a40a87f12f4255645bbb55f704f8",
+  "change": "Add explicit import Control.Monad (liftM, msum), formerly re-exported by Control.Monad.State.Strict in older mtl. No algorithm expression changed.",
+  "file": "src/Feynman/Optimization/StateFold.hs",
+  "upstream_sha256": "ba3c181f145abbf9da2a2c682d8fdf6bab46c6812c89f099a333d078ae11564f",
+  "patched_sha256": "e996b705cc63c03107082562fa7a9713a6f69e5ce645d0123e7cc501dee3a576",
+  "patch_sha256": "3173891265a95832b2e78435dc308a8fad28d1cefb6f9dc501050c305d4aa442",
+  "reason": "Upstream StateFold.hs uses msum/liftM without explicit imports; GHC9.6.6 bundles mtl2.3.1, which no longer re-exports them. mtl2.2.2 constraint conflicts with bundled transformers0.6.1.0."
+}

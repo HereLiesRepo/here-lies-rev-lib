@@ -1,0 +1,74 @@
+{
+  "scope": "Recovered institutional MCNC in2 onset specification, not recovered original RevLib in2_164.pla. Explicit new positional mapping: source input columnj\u2192REAL labelxj, output columnj\u2192REAL labelfj. No historical authorial mapping inferred.",
+  "original_collection_source": "https://ddd.fit.cvut.cz/www/prj/Benchmarks/MCNC.7z",
+  "original_member": "Combinational/pla/All_PLAs/in2.pla",
+  "recovered_source_sha256": "41c57210cb5f8ac3e3d7591f40fe1a5de0ac7a068594adbf5efc5befce5363f4",
+  "mapped_source_sha256": "d954b16995d2186609f23d89b3f3038fd3e1a9a014167d0f2739f1e6a4b71e45",
+  "mapping_transformation": "Prepend explicit .ilb/.ob labels and append newline+.e to normalize the original EOF terminator; every original sourcebyte/cube is preserved unchanged. Espresso(5) explicitly allows EOF, .e or .end termination; strict checker requires explicit .e.",
+  "checker_binary_sha256": "5cb519e27e003f22b28fd84f34531d1b53ff81189ffe07933c21432d304fae99",
+  "checker_source_sha256": "4ed1d9a4c7a54e948cb49118f8c715e5cc370e5b3a913ec06fd918e898b2df29",
+  "rows": [
+    {
+      "kind": "reference",
+      "original_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-references/in2_236.real",
+      "original_sha256": "a13f876a885ee5ec5c76b3c8f4026daf9c5d5cdffb5cc423c7e31884d709999c",
+      "checks": [
+        {
+          "command": [
+            "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/check_pla",
+            "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/in2-explicit-positional-map.pla",
+            "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-references/in2_236.real"
+          ],
+          "returncode": 0,
+          "verdict": "EQUAL_EVERY_INPUT",
+          "stdout": "EQUAL_EVERY_INPUT assignments=2^19 outputs=10 outputs_without_care=0\n",
+          "log_sha256": "bf9efdc80690aa60cefdb261f57949e1dbaf5bf39695764c73d1658d5b91a457",
+          "circuit_sha256": "a13f876a885ee5ec5c76b3c8f4026daf9c5d5cdffb5cc423c7e31884d709999c"
+        },
+        {
+          "command": [
+            "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/check_pla",
+            "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/in2-explicit-positional-map.pla",
+            "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/reference-NOT.real"
+          ],
+          "returncode": 1,
+          "verdict": "DIFFERENT",
+          "stdout": "DIFFERENT pla_inputs=0000000000000000000 expected=0000000000 actual=1000000000 care=1111111111\n",
+          "log_sha256": "7c951f2efd536a046ba3646b47267a1d82072128869ebe08ff4b7373f85da3c6",
+          "circuit_sha256": "3d885f28cac5ed1ff6222960598fc5e6d017e3f6239796292bc848b89cf02d38"
+        }
+      ]
+    },
+    {
+      "kind": "candidate",
+      "original_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/replay/records/circuits/in2_236.real",
+      "original_sha256": "a69002a2f37662656025545cd36d53e13dfb01358e6c989d9115f3898e07edbe",
+      "checks": [
+        {
+          "command": [
+            "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/check_pla",
+            "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/in2-explicit-positional-map.pla",
+            "/workspace/scratch/revlib-paper-repair-20261023/proof-search/replay/records/circuits/in2_236.real"
+          ],
+          "returncode": 0,
+          "verdict": "EQUAL_EVERY_INPUT",
+          "stdout": "EQUAL_EVERY_INPUT assignments=2^19 outputs=10 outputs_without_care=0\n",
+          "log_sha256": "f8c1a84bb088057f2444be3f825a9a70db625545148e6a3cfc3b54e80aa2bd78",
+          "circuit_sha256": "a69002a2f37662656025545cd36d53e13dfb01358e6c989d9115f3898e07edbe"
+        },
+        {
+          "command": [
+            "/workspace/scratch/revlib-paper-repair-20261023/pla-checker-fd-candidate/check_pla",
+            "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/in2-explicit-positional-map.pla",
+            "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/in2-recovered-specification/candidate-NOT.real"
+          ],
+          "returncode": 1,
+          "verdict": "DIFFERENT",
+          "stdout": "DIFFERENT pla_inputs=0000000000000000000 expected=0000000000 actual=1000000000 care=1111111111\n",
+          "log_sha256": "e83a89fb8f25f4ec78f7fb2d09d866d08b3e9238d0403c3b26608faead5066ad",
+          "circuit_sha256": "1f5a73d884bf283c9d1f45ea9d9e600fcd09069472df6bd2238e89a9d9194bc2"
+        }
+      ]
+    }
+  ]
+}

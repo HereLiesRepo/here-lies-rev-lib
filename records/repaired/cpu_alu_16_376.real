@@ -1,0 +1,426 @@
+# This file has been generated using RevKit 1.3-snapshot (www.revkit.org)
+.version 2.0
+.numvars 142
+.variables x0 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x11 x12 x13 x14 x15 x16 x17 x18 x19 x20 x21 x22 x23 x24 x25 x26 x27 x28 x29 x30 x31 x32 x33 x34 x35 x36 x37 x38 x39 x40 x41 x42 x43 x44 x45 x46 x47 x48 x49 x50 x51 x52 x53 x54 x55 x56 x57 x58 x59 x60 x61 x62 x63 x64 x65 x66 x67 x68 x69 x70 x71 x72 x73 x74 x75 x76 x77 x78 x79 x80 x81 x82 x83 x84 x85 x86 x87 x88 x89 x90 x91 x92 x93 x94 x95 x96 x97 x98 x99 x100 x101 x102 x103 x104 x105 x106 x107 x108 x109 x110 x111 x112 x113 x114 x115 x116 x117 x118 x119 x120 x121 x122 x123 x124 x125 x126 x127 x128 x129 x130 x131 x132 x133 x134 x135 x136 x137 x138 x139 x140 x141
+.inputs aluEnable.0 oprt.0 oprt.1 oprt.2 oprt.3 oprd1.0 oprd1.1 oprd1.2 oprd1.3 oprd1.4 oprd1.5 oprd1.6 oprd1.7 oprd1.8 oprd1.9 oprd1.10 oprd1.11 oprd1.12 oprd1.13 oprd1.14 oprd1.15 oprd2.0 oprd2.1 oprd2.2 oprd2.3 oprd2.4 oprd2.5 oprd2.6 oprd2.7 oprd2.8 oprd2.9 oprd2.10 oprd2.11 oprd2.12 oprd2.13 oprd2.14 oprd2.15 data.0 data.1 data.2 data.3 data.4 data.5 data.6 data.7 data.8 data.9 data.10 data.11 data.12 data.13 data.14 data.15 cCarry.0 cZero.0 op1.0 op1.1 op1.2 op1.3 op1.4 op1.5 op1.6 op1.7 op1.8 op1.9 op1.10 op1.11 op1.12 op1.13 op1.14 op1.15 op1.16 op2.0 op2.1 op2.2 op2.3 op2.4 op2.5 op2.6 op2.7 op2.8 op2.9 op2.10 op2.11 op2.12 op2.13 op2.14 op2.15 op2.16 data_tmp.0 data_tmp.1 data_tmp.2 data_tmp.3 data_tmp.4 data_tmp.5 data_tmp.6 data_tmp.7 data_tmp.8 data_tmp.9 data_tmp.10 data_tmp.11 data_tmp.12 data_tmp.13 data_tmp.14 data_tmp.15 data_tmp.16 tmp.0 cZero_copy.0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0
+.outputs  aluEnable.0 oprt.0 oprt.1 oprt.2 oprt.3 oprd1.0 oprd1.1 oprd1.2 oprd1.3 oprd1.4 oprd1.5 oprd1.6 oprd1.7 oprd1.8 oprd1.9 oprd1.10 oprd1.11 oprd1.12 oprd1.13 oprd1.14 oprd1.15 oprd2.0 oprd2.1 oprd2.2 oprd2.3 oprd2.4 oprd2.5 oprd2.6 oprd2.7 oprd2.8 oprd2.9 oprd2.10 oprd2.11 oprd2.12 oprd2.13 oprd2.14 oprd2.15 data.0 data.1 data.2 data.3 data.4 data.5 data.6 data.7 data.8 data.9 data.10 data.11 data.12 data.13 data.14 data.15 cCarry.0 cZero.0 op1.0 op1.1 op1.2 op1.3 op1.4 op1.5 op1.6 op1.7 op1.8 op1.9 op1.10 op1.11 op1.12 op1.13 op1.14 op1.15 op1.16 op2.0 op2.1 op2.2 op2.3 op2.4 op2.5 op2.6 op2.7 op2.8 op2.9 op2.10 op2.11 op2.12 op2.13 op2.14 op2.15 op2.16 data_tmp.0 data_tmp.1 data_tmp.2 data_tmp.3 data_tmp.4 data_tmp.5 data_tmp.6 data_tmp.7 data_tmp.8 data_tmp.9 data_tmp.10 data_tmp.11 data_tmp.12 data_tmp.13 data_tmp.14 data_tmp.15 data_tmp.16 tmp.0 cZero_copy.0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0 const_0
+.constants -------------------------------------0000000000000000--000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+.garbage 1111111111111111111111111111111111111------------------111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+.begin
+t1 x1
+t1 x2
+t3 x1 x2 x55
+t1 x1
+t1 x2
+t1 x2
+t3 x1 x2 x56
+t1 x2
+t1 x1
+t3 x1 x2 x57
+t1 x1
+t3 x1 x2 x58
+t1 x3
+t1 x4
+t4 x0 x3 x4 x59
+t1 x3
+t1 x4
+t1 x4
+t4 x0 x3 x4 x60
+t1 x4
+t1 x3
+t4 x0 x3 x4 x61
+t1 x3
+t4 x0 x3 x4 x62
+t3 x59 x55 x63
+t3 x59 x56 x64
+t3 x59 x57 x65
+t3 x59 x58 x66
+t3 x60 x55 x67
+t3 x60 x56 x68
+t3 x60 x57 x69
+t3 x60 x58 x70
+t3 x61 x55 x71
+t3 x61 x56 x72
+t3 x61 x57 x73
+t3 x61 x58 x74
+t3 x62 x55 x75
+t3 x62 x56 x76
+t3 x62 x57 x77
+t3 x62 x58 x78
+t1 x79
+t2 x0 x79
+t2 x79 x80
+t2 x64 x80
+t2 x65 x80
+t2 x72 x80
+t2 x73 x80
+t2 x74 x80
+t2 x64 x81
+t2 x65 x81
+t2 x65 x82
+t2 x66 x82
+t2 x67 x83
+t2 x75 x83
+t2 x68 x84
+t2 x76 x84
+t2 x69 x85
+t2 x70 x85
+t2 x77 x85
+t2 x78 x85
+t2 x69 x86
+t2 x77 x86
+t2 x72 x87
+t2 x73 x87
+t2 x71 x88
+t2 x73 x88
+t2 x74 x88
+t2 x67 x89
+t2 x68 x89
+t2 x75 x89
+t2 x76 x89
+t2 x69 x89
+t2 x70 x89
+t2 x77 x89
+t2 x78 x89
+t2 x53 x91
+t3 x80 x5 x37
+t3 x81 x21 x37
+t4 x82 x5 x21 x37
+t3 x80 x6 x38
+t3 x81 x22 x38
+t4 x82 x6 x22 x38
+t3 x80 x7 x39
+t3 x81 x23 x39
+t4 x82 x7 x23 x39
+t3 x80 x8 x40
+t3 x81 x24 x40
+t4 x82 x8 x24 x40
+t3 x80 x9 x41
+t3 x81 x25 x41
+t4 x82 x9 x25 x41
+t3 x80 x10 x42
+t3 x81 x26 x42
+t4 x82 x10 x26 x42
+t3 x80 x11 x43
+t3 x81 x27 x43
+t4 x82 x11 x27 x43
+t3 x80 x12 x44
+t3 x81 x28 x44
+t4 x82 x12 x28 x44
+t3 x80 x13 x45
+t3 x81 x29 x45
+t4 x82 x13 x29 x45
+t3 x80 x14 x46
+t3 x81 x30 x46
+t4 x82 x14 x30 x46
+t3 x80 x15 x47
+t3 x81 x31 x47
+t4 x82 x15 x31 x47
+t3 x80 x16 x48
+t3 x81 x32 x48
+t4 x82 x16 x32 x48
+t3 x80 x17 x49
+t3 x81 x33 x49
+t4 x82 x17 x33 x49
+t3 x80 x18 x50
+t3 x81 x34 x50
+t4 x82 x18 x34 x50
+t3 x80 x19 x51
+t3 x81 x35 x51
+t4 x82 x19 x35 x51
+t3 x80 x20 x52
+t3 x81 x36 x52
+t4 x82 x20 x36 x52
+t2 x63 x37
+t2 x63 x38
+t2 x63 x39
+t2 x63 x40
+t2 x63 x41
+t2 x63 x42
+t2 x63 x43
+t2 x63 x44
+t2 x63 x45
+t2 x63 x46
+t2 x63 x47
+t2 x63 x48
+t2 x63 x49
+t2 x63 x50
+t2 x63 x51
+t2 x63 x52
+t2 x63 x90
+t3 x83 x5 x38
+t3 x83 x6 x39
+t3 x83 x7 x40
+t3 x83 x8 x41
+t3 x83 x9 x42
+t3 x83 x10 x43
+t3 x83 x11 x44
+t3 x83 x12 x45
+t3 x83 x13 x46
+t3 x83 x14 x47
+t3 x83 x15 x48
+t3 x83 x16 x49
+t3 x83 x17 x50
+t3 x83 x18 x51
+t3 x83 x19 x52
+t3 x83 x20 x90
+t3 x84 x6 x37
+t3 x84 x7 x38
+t3 x84 x8 x39
+t3 x84 x9 x40
+t3 x84 x10 x41
+t3 x84 x11 x42
+t3 x84 x12 x43
+t3 x84 x13 x44
+t3 x84 x14 x45
+t3 x84 x15 x46
+t3 x84 x16 x47
+t3 x84 x17 x48
+t3 x84 x18 x49
+t3 x84 x19 x50
+t3 x84 x20 x51
+t3 x75 x91 x37
+t3 x76 x91 x52
+t1 x25
+t1 x26
+t1 x27
+t1 x28
+t1 x29
+t1 x30
+t1 x31
+t1 x32
+t1 x33
+t1 x34
+t1 x35
+t1 x36
+t13 x25 x26 x27 x28 x29 x30 x31 x32 x33 x34 x35 x36 x92
+t1 x25
+t1 x26
+t1 x27
+t1 x28
+t1 x29
+t1 x30
+t1 x31
+t1 x32
+t1 x33
+t1 x34
+t1 x35
+t1 x36
+t1 x21
+t1 x22
+t3 x21 x22 x93
+t1 x21
+t1 x22
+t1 x22
+t3 x21 x22 x94
+t1 x22
+t1 x21
+t3 x21 x22 x95
+t1 x21
+t3 x21 x22 x96
+t1 x23
+t1 x24
+t4 x92 x23 x24 x97
+t1 x23
+t1 x24
+t1 x24
+t4 x92 x23 x24 x98
+t1 x24
+t1 x23
+t4 x92 x23 x24 x99
+t1 x23
+t4 x92 x23 x24 x100
+t3 x97 x93 x101
+t3 x97 x94 x102
+t3 x97 x95 x103
+t3 x97 x96 x104
+t3 x98 x93 x105
+t3 x98 x94 x106
+t3 x98 x95 x107
+t3 x98 x96 x108
+t3 x99 x93 x109
+t3 x99 x94 x110
+t3 x99 x95 x111
+t3 x99 x96 x112
+t3 x100 x93 x113
+t3 x100 x94 x114
+t3 x100 x95 x115
+t3 x100 x96 x116
+t3 x87 x101 x37
+t4 x88 x101 x5 x37
+t3 x87 x102 x38
+t4 x88 x102 x6 x38
+t3 x87 x103 x39
+t4 x88 x103 x7 x39
+t3 x87 x104 x40
+t4 x88 x104 x8 x40
+t3 x87 x105 x41
+t4 x88 x105 x9 x41
+t3 x87 x106 x42
+t4 x88 x106 x10 x42
+t3 x87 x107 x43
+t4 x88 x107 x11 x43
+t3 x87 x108 x44
+t4 x88 x108 x12 x44
+t3 x87 x109 x45
+t4 x88 x109 x13 x45
+t3 x87 x110 x46
+t4 x88 x110 x14 x46
+t3 x87 x111 x47
+t4 x88 x111 x15 x47
+t3 x87 x112 x48
+t4 x88 x112 x16 x48
+t3 x87 x113 x49
+t4 x88 x113 x17 x49
+t3 x87 x114 x50
+t4 x88 x114 x18 x50
+t3 x87 x115 x51
+t4 x88 x115 x19 x51
+t3 x87 x116 x52
+t4 x88 x116 x20 x52
+t3 x89 x91 x53
+t3 x83 x20 x53
+t3 x84 x5 x53
+t2 x69 x117
+t3 x77 x91 x117
+t2 x77 x117
+t3 x78 x91 x117
+t2 x86 x21
+t2 x86 x22
+t2 x86 x23
+t2 x86 x24
+t2 x86 x25
+t2 x86 x26
+t2 x86 x27
+t2 x86 x28
+t2 x86 x29
+t2 x86 x30
+t2 x86 x31
+t2 x86 x32
+t2 x86 x33
+t2 x86 x34
+t2 x86 x35
+t2 x86 x36
+t3 x5 x21 x118
+t2 x5 x21
+t3 x117 x21 x118
+t2 x117 x21
+t3 x6 x22 x119
+t2 x6 x22
+t3 x118 x22 x119
+t2 x118 x22
+t3 x7 x23 x120
+t2 x7 x23
+t3 x119 x23 x120
+t2 x119 x23
+t3 x8 x24 x121
+t2 x8 x24
+t3 x120 x24 x121
+t2 x120 x24
+t3 x9 x25 x122
+t2 x9 x25
+t3 x121 x25 x122
+t2 x121 x25
+t3 x10 x26 x123
+t2 x10 x26
+t3 x122 x26 x123
+t2 x122 x26
+t3 x11 x27 x124
+t2 x11 x27
+t3 x123 x27 x124
+t2 x123 x27
+t3 x12 x28 x125
+t2 x12 x28
+t3 x124 x28 x125
+t2 x124 x28
+t3 x13 x29 x126
+t2 x13 x29
+t3 x125 x29 x126
+t2 x125 x29
+t3 x14 x30 x127
+t2 x14 x30
+t3 x126 x30 x127
+t2 x126 x30
+t3 x15 x31 x128
+t2 x15 x31
+t3 x127 x31 x128
+t2 x127 x31
+t3 x16 x32 x129
+t2 x16 x32
+t3 x128 x32 x129
+t2 x128 x32
+t3 x17 x33 x130
+t2 x17 x33
+t3 x129 x33 x130
+t2 x129 x33
+t3 x18 x34 x131
+t2 x18 x34
+t3 x130 x34 x131
+t2 x130 x34
+t3 x19 x35 x132
+t2 x19 x35
+t3 x131 x35 x132
+t2 x131 x35
+t3 x20 x36 x133
+t2 x20 x36
+t3 x132 x36 x133
+t2 x132 x36
+t3 x85 x21 x37
+t3 x85 x22 x38
+t3 x85 x23 x39
+t3 x85 x24 x40
+t3 x85 x25 x41
+t3 x85 x26 x42
+t3 x85 x27 x43
+t3 x85 x28 x44
+t3 x85 x29 x45
+t3 x85 x30 x46
+t3 x85 x31 x47
+t3 x85 x32 x48
+t3 x85 x33 x49
+t3 x85 x34 x50
+t3 x85 x35 x51
+t3 x85 x36 x52
+t3 x85 x133 x90
+t2 x86 x90
+t3 x85 x133 x53
+t2 x86 x53
+t1 x37
+t1 x38
+t1 x39
+t1 x40
+t1 x41
+t1 x42
+t1 x43
+t1 x44
+t1 x45
+t1 x46
+t1 x47
+t1 x48
+t1 x49
+t1 x50
+t1 x51
+t1 x52
+t1 x90
+t18 x37 x38 x39 x40 x41 x42 x43 x44 x45 x46 x47 x48 x49 x50 x51 x52 x90 x134
+t1 x37
+t1 x38
+t1 x39
+t1 x40
+t1 x41
+t1 x42
+t1 x43
+t1 x44
+t1 x45
+t1 x46
+t1 x47
+t1 x48
+t1 x49
+t1 x50
+t1 x51
+t1 x52
+t1 x90
+t2 x54 x135
+t3 x0 x135 x54
+t3 x0 x134 x54
+.end

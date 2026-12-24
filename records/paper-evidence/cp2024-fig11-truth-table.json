@@ -1,0 +1,201 @@
+{
+  "wiremap": "top to bottom a,b,E,c,d,e",
+  "constants": "---000",
+  "garbage": "11----",
+  "source": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CP.2024.16",
+  "rows": [
+    {
+      "input": [
+        0,
+        0,
+        0
+      ],
+      "revlib": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cp2024": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_wires_equal": true
+    },
+    {
+      "input": [
+        0,
+        0,
+        1
+      ],
+      "revlib": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "cp2024": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "all_wires_equal": true
+    },
+    {
+      "input": [
+        0,
+        1,
+        0
+      ],
+      "revlib": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cp2024": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_wires_equal": true
+    },
+    {
+      "input": [
+        0,
+        1,
+        1
+      ],
+      "revlib": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "cp2024": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "all_wires_equal": true
+    },
+    {
+      "input": [
+        1,
+        0,
+        0
+      ],
+      "revlib": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cp2024": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_wires_equal": true
+    },
+    {
+      "input": [
+        1,
+        0,
+        1
+      ],
+      "revlib": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "cp2024": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "all_wires_equal": true
+    },
+    {
+      "input": [
+        1,
+        1,
+        0
+      ],
+      "revlib": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cp2024": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_wires_equal": true
+    },
+    {
+      "input": [
+        1,
+        1,
+        1
+      ],
+      "revlib": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "cp2024": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "all_wires_equal": true
+    }
+  ],
+  "all_wires_equal": true
+}

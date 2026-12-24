@@ -1,0 +1,5 @@
+CP 2024 Figure 11 transcription
+Jihye Jung, Kevin Dalmeijer, and Pascal Van Hentenryck, A New Optimization Model for Multiple-Control Toffoli Quantum Circuit Design, LIPIcs 307, 16:1–16:20 (2024), Appendix C, Figure 11, page 16:20. DOI:10.4230/LIPIcs.CP.2024.16.
+Source: https://drops.dagstuhl.de/storage/00lipics/lipics-vol307-cp2024/LIPIcs.CP.2024.16/LIPIcs.CP.2024.16.pdf
+The paper is copyright its authors, licensed CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ .
+Changes: transcribed the published diagram into RevLib .real syntax; mapped the top-to-bottom wires a,b,E,c,d,e to RevLib decod24-enable_125. Constants ---000; garbage 11----; required output labels g,g,e0,e2,e1,e3. No gate changes. Three positive-control Toffolis and three CNOTs cost 18 in the stated RevKit table.

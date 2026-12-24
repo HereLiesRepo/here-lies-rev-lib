@@ -1,0 +1,22 @@
+{
+  "mode": "drat",
+  "started_utc": "2026-10-23T18:13:18.954946+00:00",
+  "seconds": 5.3042088729998795,
+  "command": [
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/solver-sources/drat-trim-2e3b2dc0ecf938addbd779d42877b6ed69d9a985/drat-trim",
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/replay-tmp/verify_all.3389487/m.17.cnf",
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/replay-tmp/verify_all.3389487/m.17.drat"
+  ],
+  "returncode": 0,
+  "timed_out": false,
+  "child_maxrss_kib": 83328,
+  "address_space_limit_bytes": 1073741824,
+  "binary_sha256": "b6974d090765ed6191d94fede7a082e58b5020c655865a27a2ad98214f6a3f74",
+  "cnf_sha256": "37b875de09f588b4e32b045a1c280900e954e33d702295cc4a790f8d239a45ba",
+  "proof_sha256": "546e4c9e40c991a5d148e35f2987cc77de2e05b8589099aa877050628ca3d022",
+  "proof_bytes": 11242020,
+  "log_sha256": "e5428e8c95050bad9ee509b320f014f9fdf656cb880344fffddacb82d0b35b5f",
+  "verification_log": "m.17.drat.log",
+  "proof_retention": "Current public replay deletes CNF and DRAT after checking; complete hashes and checker logs retained here.",
+  "verifier_binary_sha256": "4a45a6f60ce4149e73c3240cfaaf196660aaaab5d74487a777ce4845a1d2d3ea"
+}
