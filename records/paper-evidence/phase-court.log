@@ -1,0 +1,31 @@
+make: Entering directory '/workspace/scratch/revlib-paper-repair-20261023/phase-refresh-80747d3-20261023/fixture'
+sh verifier/test_phase_parser.sh phase/.build/pathverify phase/.build/phaseverify
+parser court: phase/.build/pathverify refused 30 malformed files; valid syntax and full-unitary/zero-ancilla modes hold
+parser court: phase/.build/phaseverify refused 30 malformed files; valid syntax and full-unitary/zero-ancilla modes hold
+phase/.build/pathverify selftest | tail -1 | grep -qx 'selftest: every control holds'
+phase/.build/phaseverify selftest | tail -1 | grep -qx 'selftest: every control holds'
+phase/.build/pathverify equiv phase/controls/allegedly_control.qc phase/controls/allegedly_control.out.qc | grep -q '^EQUAL'
+phase/.build/phaseverify equiv phase/controls/allegedly_control.qc phase/controls/allegedly_control.out.qc | grep -q '^EQUAL'
+phase/.build/phaseverify --zero-ancillas equiv phase/controls/zero_ancilla_guess_control.qc phase/controls/zero_ancilla_guess_control.out.qc | grep -q '^EQUAL'
+awk 'BEGIN{d=0} /^T /&&!d{print "T* " $2; d=1; next} {print}' phase/controls/allegedly_control.out.qc > phase/.build/cheat.qc
+phase/.build/pathverify equiv phase/controls/allegedly_control.qc phase/.build/cheat.qc | grep -q '^NOT_EQUAL'
+phase/.build/phaseverify equiv phase/controls/allegedly_control.qc phase/.build/cheat.qc | grep -q '^NOT_EQUAL'
+cc -std=c11 -O1 -fsanitize=undefined -fno-sanitize-recover=all -D_POSIX_C_SOURCE=200809L -o phase/.build/phaseverify_ub verifier/phaseverify.c
+phase/.build/phaseverify_ub selftest | grep -q '^checked 128-bit edge .* ok '
+phase/.build/phaseverify expand phase/controls/wide_inputs.qc | grep -qx '\.i q61 q62 q63'
+phase/.build/pathverify equiv phase/controls/nonlinear_output_control.qc phase/controls/nonlinear_output_control.out.qc | grep -q '^EQUAL'
+awk '/^tof/{c++; if(c==70) next} {print}' phase/controls/nonlinear_output_control.out.qc > phase/.build/nlo_cheat.qc
+phase/.build/pathverify equiv phase/controls/nonlinear_output_control.qc phase/.build/nlo_cheat.qc | grep -q '^NOT_EQUAL'
+phase/.build/revverify qc2real phase/controls/nonlinear_output_control.qc > phase/.build/nlo_a.real && phase/.build/revverify qc2real phase/controls/nonlinear_output_control.out.qc > phase/.build/nlo_b.real
+phase/.build/revverify qc2real phase/.build/nlo_cheat.qc > phase/.build/nlo_c.real
+phase/.build/revverify equiv phase/.build/nlo_a.real phase/.build/nlo_b.real | grep -qx 'equivalent=yes'
+phase/.build/revverify equiv phase/.build/nlo_a.real phase/.build/nlo_c.real | grep -qx 'equivalent=NO'
+! phase/.build/revverify qc2real phase/controls/allegedly_control.out.qc > /dev/null 2>&1
+for r in 7:103 8:113 9:139 10:177; do n=${r%:*}; t=${r#*:}; f=phase/records/gf2_${n}_mult.${t}t.qc; \
+  phase/.build/pathverify equiv phase/records/gf2_${n}_mult.qc $f | grep -q '^EQUAL' || exit 1; \
+  test "$(grep -c '^T ' $f)" = "$t" && test "$(grep -c '^T\*' $f)" = 0 || exit 1; \
+  awk '/^T /&&!d{d=1;next}{print}' $f > phase/.build/rec_cheat.qc; \
+  phase/.build/pathverify equiv phase/records/gf2_${n}_mult.qc phase/.build/rec_cheat.qc | grep -q '^NOT_EQUAL' || exit 1; done
+phase court: both provers hold every control; the published control outputs are proven EQUAL by both; the planted cheater is refused by both; the nonlinear-output control is proven and its cheater refused, by pathverify and as a permutation; a phase circuit is refused as classical; the four records are proven, their T recounted, and a dropped T refused for each
+make: Leaving directory '/workspace/scratch/revlib-paper-repair-20261023/phase-refresh-80747d3-20261023/fixture'
+manager-tools run: class=light priority=normal cpus=0-4 slot=-1+0 queue_wait=0.0s wall=5.4s peak_rss=42MB exit=0

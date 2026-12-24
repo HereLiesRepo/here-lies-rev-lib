@@ -1,0 +1,998 @@
+{
+  "date": "2026-10-23",
+  "bibliography": [
+    {
+      "number": 1,
+      "key": "old1",
+      "citation": "R. Wille, D. Gro\u00dfe, L. Teuber, G. W. Dueck, and R. Drechsler. RevLib: An Online Resource for Reversible Functions and Reversible Circuits. 38th International Symposium on Multiple-Valued Logic (ISMVL), 220\u2013225, 2008. DOI:10.1109/ISMVL.2008.43.",
+      "primary_urls": [
+        "https://portal.fis.tum.de/en/publications/revlib-an-online-resource-for-reversible-functions-and-reversible-2/",
+        "https://revlib.org/"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 1
+    },
+    {
+      "number": 2,
+      "key": "old2",
+      "citation": "Dmitri Maslov. Reversible Logic Synthesis Benchmarks Page. https://reversiblebenchmarks.github.io/ (accessed 23 October 2026; page last updated 8 July 2021).",
+      "primary_urls": [
+        "https://reversiblebenchmarks.github.io/",
+        "https://reversiblebenchmarks.github.io/hwb7.html",
+        "https://reversiblebenchmarks.github.io/hwb8.html",
+        "https://reversiblebenchmarks.github.io/hwb9.html",
+        "https://reversiblebenchmarks.github.io/9sym.html"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 2
+    },
+    {
+      "number": 3,
+      "key": "old3",
+      "citation": "Hochang Lee, Kyung Chul Jeong, Daewan Han, and Panjin Kim. An Algorithm for Reversible Logic Circuit Synthesis Based on Tensor Decomposition. ACM Transactions on Quantum Computing 5(3), Article 15, 1\u201328, 2024. DOI:10.1145/3673242; arXiv:2107.04298.",
+      "primary_urls": [
+        "https://arxiv.org/abs/2107.04298",
+        "https://doi.org/10.1145/3673242"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 3
+    },
+    {
+      "number": 4,
+      "key": "old4",
+      "citation": "Marek Szyprowski and Pawe\u0142 Kerntopf. Reducing Quantum Cost in Reversible Toffoli Circuits. Proceedings of the Reed-Muller 2011 Workshop, 127\u2013136, 2011. arXiv:1105.5831v2.",
+      "primary_urls": [
+        "https://arxiv.org/abs/1105.5831"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 4
+    },
+    {
+      "number": 5,
+      "key": "old5",
+      "citation": "Xiaoxiao Wang, Licheng Jiao, Yangyang Li, Yutao Qi, and Jianshe Wu. A Variable-Length Chromosome Evolutionary Algorithm for Reversible Circuit Synthesis. Journal of Multiple-Valued Logic and Soft Computing 25(6), 643\u2013671, 2015.",
+      "primary_urls": [
+        "https://www.oldcitypublishing.com/journals/mvlsc-home/mvlsc-issue-contents/mvlsc-volume-25-number-6-2015/mvlsc-25-6-p-643-671/"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 5
+    },
+    {
+      "number": 6,
+      "key": "old6",
+      "citation": "Jihye Jung and In-Chan Choi. A multi-commodity network model for optimal quantum reversible circuit synthesis. PLOS ONE 16(6), e0253140, 2021. DOI:10.1371/journal.pone.0253140.",
+      "primary_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0253140",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8219173/"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 6
+    },
+    {
+      "number": 7,
+      "key": "old7a",
+      "citation": "Kamalika Datta, Gaurav Rathi, Robert Wille, Indranil Sengupta, Hafizur Rahaman, and Rolf Drechsler. Exploiting Negative Control Lines in the Optimization of Reversible Circuits. Reversible Computation (RC 2013), LNCS 7948, 209\u2013220, 2013. DOI:10.1007/978-3-642-38986-3_17.",
+      "primary_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-642-38986-3_17",
+        "https://portal.fis.tum.de/en/publications/optimizing-dd-based-synthesis-of-reversible-circuits-using-negati-2/",
+        "https://www.cs.uleth.ca/~rice/publications/2015RahmanRice.pdf",
+        "https://portal.fis.tum.de/en/publications/post-synthesis-optimization-of-reversible-circuit-using-template--2/"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 7
+    },
+    {
+      "number": 8,
+      "key": "old7b",
+      "citation": "Eleonora Sch\u00f6nborn, Kamalika Datta, Robert Wille, Indranil Sengupta, Hafizur Rahaman, and Rolf Drechsler. Optimizing DD-based synthesis of reversible circuits using negative control lines. DDECS 2014, 129\u2013134. DOI:10.1109/DDECS.2014.6868776.",
+      "primary_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-642-38986-3_17",
+        "https://portal.fis.tum.de/en/publications/optimizing-dd-based-synthesis-of-reversible-circuits-using-negati-2/",
+        "https://www.cs.uleth.ca/~rice/publications/2015RahmanRice.pdf",
+        "https://portal.fis.tum.de/en/publications/post-synthesis-optimization-of-reversible-circuit-using-template--2/"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 7
+    },
+    {
+      "number": 9,
+      "key": "old7c",
+      "citation": "Md Zamilur Rahman and Jacqueline E. Rice. Template Matching with Ranking for Toffoli Circuits. International Journal of Computer and Information Technology 5(1), 18\u201324, January 2016.",
+      "primary_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-642-38986-3_17",
+        "https://portal.fis.tum.de/en/publications/optimizing-dd-based-synthesis-of-reversible-circuits-using-negati-2/",
+        "https://www.cs.uleth.ca/~rice/publications/2015RahmanRice.pdf",
+        "https://portal.fis.tum.de/en/publications/post-synthesis-optimization-of-reversible-circuit-using-template--2/"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 7
+    },
+    {
+      "number": 10,
+      "key": "old7d",
+      "citation": "Chandan Bandyopadhyay, Robert Wille, Rolf Drechsler, and Hafizur Rahaman. Post Synthesis-Optimization of Reversible Circuit using Template Matching. 24th International Symposium on VLSI Design and Test (VDAT), Article 9190279, 2020. DOI:10.1109/VDAT50263.2020.9190279.",
+      "primary_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-642-38986-3_17",
+        "https://portal.fis.tum.de/en/publications/optimizing-dd-based-synthesis-of-reversible-circuits-using-negati-2/",
+        "https://www.cs.uleth.ca/~rice/publications/2015RahmanRice.pdf",
+        "https://portal.fis.tum.de/en/publications/post-synthesis-optimization-of-reversible-circuit-using-template--2/"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 7
+    },
+    {
+      "number": 11,
+      "key": "old8",
+      "citation": "Francisco J. R. Ruiz, Tuomas Laakkonen, Johannes Bausch, Matej Balog, Mohammadamin Barekatain, Francisco J. H. Heras, Alexander Novikov, Nathan Fitzpatrick, Bernardino Romera-Paredes, John van de Wetering, Alhussein Fawzi, Konstantinos Meichanetzidis, and Pushmeet Kohli. Quantum circuit optimization with AlphaTensor. Nature Machine Intelligence 7(3), 374\u2013385, 2025. DOI:10.1038/s42256-025-01001-1; arXiv:2402.14396.",
+      "primary_urls": [
+        "https://www.nature.com/articles/s42256-025-01001-1",
+        "https://github.com/google-deepmind/alphatensor_quantum"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 8
+    },
+    {
+      "number": 12,
+      "key": "old9",
+      "citation": "Vivien Vandaele. Lower T-count with faster algorithms. Quantum 9, 1860, 2025. DOI:10.22331/q-2025-09-16-1860; arXiv:2407.08695v2.",
+      "primary_urls": [
+        "https://arxiv.org/abs/2407.08695",
+        "https://doi.org/10.22331/q-2025-09-16-1860"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 9
+    },
+    {
+      "number": 13,
+      "key": "old10",
+      "citation": "Hanyu Wang, Mingfei Yu, Xinrui Wu, and Jason Cong. Quantum Circuit Synthesis Using an Exact T Library. arXiv:2605.15476v1, 2026.",
+      "primary_urls": [
+        "https://arxiv.org/abs/2605.15476"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 10
+    },
+    {
+      "number": 14,
+      "key": "old11",
+      "citation": "Luke E. Heyfron and Earl T. Campbell. An efficient quantum compiler that reduces T count. Quantum Science and Technology 4(1), 015004, 2019 (published online 12 September 2018). DOI:10.1088/2058-9565/aad604; arXiv:1712.01557.",
+      "primary_urls": [
+        "https://arxiv.org/abs/1712.01557",
+        "https://api.crossref.org/works/10.1088/2058-9565/aad604"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 11
+    },
+    {
+      "number": 15,
+      "key": "old12",
+      "citation": "Matthew Amy, Dmitri Maslov, and Michele Mosca. Polynomial-time T-depth optimization of Clifford+T circuits via matroid partitioning. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 33(10), 1476\u20131489, 2014. DOI:10.1109/TCAD.2014.2341953; arXiv:1303.2042.",
+      "primary_urls": [
+        "https://arxiv.org/abs/1303.2042"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 12
+    },
+    {
+      "number": 16,
+      "key": "old13",
+      "citation": "Matthew Amy. Towards Large-scale Functional Verification of Universal Quantum Circuits. Proceedings QPL 2018, EPTCS 287, 1\u201321, 2019. DOI:10.4204/EPTCS.287.1; arXiv:1805.06908.",
+      "primary_urls": [
+        "https://arxiv.org/abs/1805.06908",
+        "https://doi.org/10.4204/EPTCS.287.1"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 13
+    },
+    {
+      "number": 17,
+      "key": "old14",
+      "citation": "Lukas Burgholzer and Robert Wille. Advanced Equivalence Checking for Quantum Circuits. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 40(9), 1810\u20131824, 2021. DOI:10.1109/TCAD.2020.3032630; arXiv:2004.08420.",
+      "primary_urls": [
+        "https://arxiv.org/abs/2004.08420",
+        "https://research.jku.at/en/publications/advanced-equivalence-checking-for-quantum-circuits/"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 14
+    },
+    {
+      "number": 18,
+      "key": "old15",
+      "citation": "Armin Biere, Katalin Fazekas, Mathias Fleury, and Maximillian Heisinger. CaDiCaL, Kissat, Paracooba, Plingeling and Treengeling Entering the SAT Competition 2020. In SAT Competition 2020\u2014Solver and Benchmark Descriptions, University of Helsinki Department of Computer Science Report Series B, B-2020-1, 50\u201353, 2020.",
+      "primary_urls": [
+        "https://fmv.jku.at/kissat/"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 15
+    },
+    {
+      "number": 19,
+      "key": "old16",
+      "citation": "Nathan Wetzler, Marijn J. H. Heule, and Warren A. Hunt Jr. DRAT-trim: Efficient Checking and Trimming Using Expressive Clausal Proofs. Theory and Applications of Satisfiability Testing\u2014SAT 2014, LNCS 8561, 422\u2013429, 2014. DOI:10.1007/978-3-319-09284-3_31.",
+      "primary_urls": [
+        "https://www.cs.utexas.edu/~marijn/drat-trim/",
+        "https://link.springer.com/chapter/10.1007/978-3-319-09284-3_31"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 16
+    },
+    {
+      "number": 20,
+      "key": "old17",
+      "citation": "Alan Mishchenko and Marek Perkowski. Fast Heuristic Minimization of Exclusive-Sums-of-Products. Workshop on Applications of the Reed-Muller Expansion in Circuit Design (RM 2001), 242\u2013250, August 2001.",
+      "primary_urls": [
+        "https://pdxscholar.library.pdx.edu/ece_fac/195/",
+        "https://people.eecs.berkeley.edu/~alanmi/publications/2001/rm01_heu.pdf"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 17
+    },
+    {
+      "number": 21,
+      "key": "old18",
+      "citation": "Andreas Kuehlmann, Viresh Paruthi, Florian Krohm, and Malay K. Ganai. Robust Boolean reasoning for equivalence checking and functional property verification. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 21(12), 1377\u20131394, 2002. DOI:10.1109/TCAD.2002.804386.",
+      "primary_urls": [
+        "https://people.eecs.berkeley.edu/~alanmi/courses/2005_290A/papers/01097859.pdf",
+        "https://api.crossref.org/works/10.1109/TCAD.2002.804386"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 18
+    },
+    {
+      "number": 22,
+      "key": "old19",
+      "citation": "Anna Bernasconi, Alessandro Berti, Valentina Ciriani, Gianna M. Del Corso, and Innocenzo Fulginiti. XOR-AND-XOR Logic Forms for Autosymmetric Functions and Applications to Quantum Computing. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 42(6), 1861\u20131872, 2023. DOI:10.1109/TCAD.2022.3213214.",
+      "primary_urls": [
+        "https://api.crossref.org/works/10.1109/TCAD.2022.3213214",
+        "https://air.unimi.it/handle/2434/946530"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 19
+    },
+    {
+      "number": 23,
+      "key": "old20",
+      "citation": "Dmitri Maslov, Gerhard W. Dueck, and D. Michael Miller. Toffoli network synthesis with templates. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 24(6), 807\u2013817, 2005. DOI:10.1109/TCAD.2005.847911.",
+      "primary_urls": [
+        "https://www.cs.unb.ca/~gdueck/reversible/TCADtoffoli.pdf",
+        "https://api.crossref.org/works/10.1109/TCAD.2005.847911"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 20
+    },
+    {
+      "number": 24,
+      "key": "old21",
+      "citation": "Daniel Gro\u00dfe, Robert Wille, Gerhard W. Dueck, and Rolf Drechsler. Exact Multiple-Control Toffoli Network Synthesis With SAT Techniques. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 28(5), 703\u2013715, 2009. DOI:10.1109/TCAD.2009.2017215.",
+      "primary_urls": [
+        "https://portal.fis.tum.de/en/publications/exact-multiple-control-toffoli-network-synthesis-with-sat-techniq-3/"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 21
+    },
+    {
+      "number": 25,
+      "key": "old22",
+      "citation": "Matthew Amy, Dmitri Maslov, Michele Mosca, and Martin Roetteler. A meet-in-the-middle algorithm for fast synthesis of depth-optimal quantum circuits. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 32(6), 818\u2013830, 2013. DOI:10.1109/TCAD.2013.2244643; arXiv:1206.0758.",
+      "primary_urls": [
+        "https://arxiv.org/abs/1206.0758"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 22
+    },
+    {
+      "number": 26,
+      "key": "old23",
+      "citation": "Peter E. Hart, Nils J. Nilsson, and Bertram Raphael. A Formal Basis for the Heuristic Determination of Minimum Cost Paths. IEEE Transactions on Systems Science and Cybernetics 4(2), 100\u2013107, 1968. DOI:10.1109/TSSC.1968.300136.",
+      "primary_urls": [
+        "https://api.crossref.org/works/10.1109/TSSC.1968.300136",
+        "https://ai.stanford.edu/~nilsson/publications.html"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 23
+    },
+    {
+      "number": 27,
+      "key": "old24",
+      "citation": "Helena R. Louren\u00e7o, Olivier C. Martin, and Thomas St\u00fctzle. Iterated Local Search. In Fred Glover and Gary A. Kochenberger (eds.), Handbook of Metaheuristics, International Series in Operations Research & Management Science 57, 320\u2013353, 2003. DOI:10.1007/0-306-48056-5_11; arXiv:math/0102188.",
+      "primary_urls": [
+        "https://link.springer.com/book/10.1007/b101874",
+        "https://arxiv.org/abs/math/0102188"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 24
+    },
+    {
+      "number": 28,
+      "key": "old25",
+      "citation": "Adriano Barenco, Charles H. Bennett, Richard Cleve, David P. DiVincenzo, Norman Margolus, Peter Shor, Tycho Sleator, John A. Smolin, and Harald Weinfurter. Elementary gates for quantum computation. Physical Review A 52(5), 3457\u20133467, 1995. DOI:10.1103/PhysRevA.52.3457; arXiv:quant-ph/9503016.",
+      "primary_urls": [
+        "https://arxiv.org/abs/quant-ph/9503016",
+        "https://api.crossref.org/works/10.1103/PhysRevA.52.3457"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 25
+    },
+    {
+      "number": 29,
+      "key": "old26",
+      "citation": "Craig Gidney. Halving the cost of quantum addition. Quantum 2, 74, 2018. DOI:10.22331/q-2018-06-18-74; arXiv:1709.06648.",
+      "primary_urls": [
+        "https://quantum-journal.org/papers/q-2018-06-18-74/",
+        "https://arxiv.org/abs/1709.06648"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 26
+    },
+    {
+      "number": 30,
+      "key": "old27",
+      "citation": "David E. Goldberg and Kalyanmoy Deb. A Comparative Analysis of Selection Schemes Used in Genetic Algorithms. In Gregory J. E. Rawlins (ed.), Foundations of Genetic Algorithms 1, 69\u201393, Morgan Kaufmann, 1991. DOI:10.1016/B978-0-08-050684-5.50008-2.",
+      "primary_urls": [
+        "https://api.crossref.org/works/10.1016/B978-0-08-050684-5.50008-2",
+        "https://www.sciencedirect.com/science/article/pii/B9780080506845500082"
+      ],
+      "status": "VERIFIED",
+      "old_reference": 27
+    },
+    {
+      "number": 31,
+      "key": "revkit",
+      "citation": "Mathias Soeken, Stefan Frehse, Robert Wille, and Rolf Drechsler. RevKit: An Open Source Toolkit for the Design of Reversible Circuits. Reversible Computation (RC 2011), LNCS 7165, 64\u201376, 2012. DOI:10.1007/978-3-642-29517-1_6.",
+      "primary_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-642-29517-1_6"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "number": 32,
+      "key": "feynman",
+      "citation": "Matthew Amy. Feynman: Quantum circuit analysis toolkit. Software and benchmark repository, commit d2c382a2ab43a40a87f12f4255645bbb55f704f8. https://github.com/meamy/feynman.",
+      "primary_urls": [
+        "https://github.com/meamy/feynman/tree/d2c382a2ab43a40a87f12f4255645bbb55f704f8"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "number": 33,
+      "key": "amy-thesis",
+      "citation": "Matthew Amy. Formal Methods in Quantum Circuit Design. PhD thesis, University of Waterloo, 2019. https://uwspace.uwaterloo.ca/handle/10012/14480.",
+      "primary_urls": [
+        "https://uwspace.uwaterloo.ca/handle/10012/14480"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "number": 34,
+      "key": "maslov2016",
+      "citation": "Dmitri Maslov. Advantages of using relative-phase Toffoli gates with an application to multiple control Toffoli optimization. Physical Review A 93, 022311, 2016. DOI:10.1103/PhysRevA.93.022311; arXiv:1508.03273.",
+      "primary_urls": [
+        "https://arxiv.org/abs/1508.03273",
+        "https://doi.org/10.1103/PhysRevA.93.022311"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "number": 35,
+      "key": "saeedi2010",
+      "citation": "Mehdi Saeedi, Mehdi Sedighi, and Morteza Saheb Zamani. A Library-Based Synthesis Methodology for Reversible Logic. Microelectronics Journal 41(4), 185\u2013194, 2010. arXiv:1004.1697.",
+      "primary_urls": [
+        "https://arxiv.org/abs/1004.1697"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "number": 36,
+      "key": "zakablukov",
+      "citation": "Dmitry V. Zakablukov. Application of Permutation Group Theory in Reversible Logic Synthesis. Reversible Computation, 223\u2013238, 2016. DOI:10.1007/978-3-319-40578-0_17; arXiv:1507.04309.",
+      "primary_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-319-40578-0_17",
+        "https://arxiv.org/abs/1507.04309"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "number": 37,
+      "key": "cheung2009",
+      "citation": "Donny Cheung, Dmitri Maslov, Jimson Mathew, and Dhiraj K. Pradhan. On the Design and Optimization of a Quantum Polynomial-Time Attack on Elliptic Curve Cryptography. Quantum Information & Computation 9(7\u20138), 610\u2013621, 2009. arXiv:0710.1093.",
+      "primary_urls": [
+        "https://arxiv.org/abs/0710.1093"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "number": 38,
+      "key": "jung2024",
+      "citation": "Jihye Jung, Kevin Dalmeijer, and Pascal Van Hentenryck. A New Optimization Model for Multiple-Control Toffoli Quantum Circuit Design. 30th International Conference on Principles and Practice of Constraint Programming (CP 2024), LIPIcs 307, 16:1\u201316:20, 2024. DOI:10.4230/LIPIcs.CP.2024.16; arXiv:2404.14384.",
+      "primary_urls": [
+        "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CP.2024.16"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "number": 39,
+      "key": "jung2025",
+      "citation": "Jihye Jung and In-Chan Choi. A New Multicommodity Network Flow Model and Branch and Cut for Optimal Quantum Boolean Circuit Synthesis. INFORMS Journal on Computing 37(1), 42\u201362, 2025 (published online 14 November 2024). DOI:10.1287/ijoc.2024.0562.",
+      "primary_urls": [
+        "https://pubsonline.informs.org/doi/10.1287/ijoc.2024.0562",
+        "https://github.com/INFORMSJoC/2024.0562"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "number": 40,
+      "key": "jung2026",
+      "citation": "Jihye Jung, Kevin Dalmeijer, and Pascal Van Hentenryck. Optimizing multiple-control Toffoli quantum circuit design with constraint programming. Constraints, published online 18 July 2026. DOI:10.1007/s10601-026-09399-0.",
+      "primary_urls": [
+        "https://link.springer.com/article/10.1007/s10601-026-09399-0"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "number": 41,
+      "key": "bdd2seq",
+      "citation": "Mingkai Miao, Jianheng Tang, Guangyu Hu, and Hongce Zhang. BDD2Seq: Enabling Scalable Reversible-Circuit Synthesis via Graph-to-Sequence Learning. Proceedings of the AAAI Conference on Artificial Intelligence 40(2), 863\u2013872, 2026. DOI:10.1609/aaai.v40i2.37054; arXiv:2511.08315.",
+      "primary_urls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/view/37054",
+        "https://arxiv.org/abs/2511.08315"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "number": 42,
+      "key": "quantumevo",
+      "citation": "Yoonju Sim, Federico Berto, Chuanbo Hua, Jinkyoo Park, and Changhyun Kwon. LLM-Driven Algorithm Design for Quantum Circuit Synthesis based on Binary Decision Diagrams. arXiv:2609.05327v1, 2026.",
+      "primary_urls": [
+        "https://arxiv.org/abs/2609.05327"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "number": 43,
+      "key": "papakonstantinou2026",
+      "citation": "George Papakonstantinou. Systematic Synthesis and Optimization of Reversible Quantum Circuits via MINLP, Toffoli Permutation, and Local Search. Quantum Reports 8(3), 79, 2026. DOI:10.3390/quantum8030079.",
+      "primary_urls": [
+        "https://www.mdpi.com/2624-960X/8/3/79"
+      ],
+      "status": "VERIFIED"
+    },
+    {
+      "number": 44,
+      "key": "self-paper",
+      "citation": "Michael David Brown. I Did Not Read the README: Beating arXiv:2610.22367 on All Eight Tasks, Under Its Own Grader and a Stricter One. Zenodo, 20 October 2026. DOI:10.5281/zenodo.23486661.",
+      "primary_urls": [
+        "https://doi.org/10.5281/zenodo.23486661"
+      ],
+      "status": "VERIFIED"
+    }
+  ],
+  "source_matrix": [
+    {
+      "reference": 1,
+      "paper_line": 233,
+      "original": "1. R. Wille, D. Gro\u00dfe, L. Teuber, G. W. Dueck, R. Drechsler. RevLib: An Online Resource for Reversible Functions and Reversible Circuits. ISMVL 2008, 220-225. doi:10.1109/ISMVL.2008.43",
+      "status": "CONFIRMED",
+      "completeness": "ADEQUATE",
+      "corrected_citation": "R. Wille, D. Gro\u00dfe, L. Teuber, G. W. Dueck, and R. Drechsler. RevLib: An Online Resource for Reversible Functions and Reversible Circuits. 38th International Symposium on Multiple-Valued Logic (ISMVL), 220\u2013225, 2008. DOI:10.1109/ISMVL.2008.43.",
+      "primary_urls": [
+        "https://portal.fis.tum.de/en/publications/revlib-an-online-resource-for-reversible-functions-and-reversible-2/",
+        "https://revlib.org/"
+      ],
+      "metadata_notes": "All supplied fields match.",
+      "use_support": "Supports identification of library, not the historical/current best status of every individual circuit."
+    },
+    {
+      "reference": 2,
+      "paper_line": 234,
+      "original": "2. D. Maslov. Reversible Logic Synthesis Benchmarks Page. reversiblebenchmarks.github.io",
+      "status": "CONFIRMED",
+      "completeness": "ADEQUATE_AS_COLLECTION_ONLY",
+      "corrected_citation": "Dmitri Maslov. Reversible Logic Synthesis Benchmarks Page. https://reversiblebenchmarks.github.io/ (accessed 23 October 2026; page last updated 8 July 2021).",
+      "primary_urls": [
+        "https://reversiblebenchmarks.github.io/",
+        "https://reversiblebenchmarks.github.io/hwb7.html",
+        "https://reversiblebenchmarks.github.io/hwb8.html",
+        "https://reversiblebenchmarks.github.io/hwb9.html",
+        "https://reversiblebenchmarks.github.io/9sym.html"
+      ],
+      "metadata_notes": "Page title and maintainer confirmed. Collection credit must not substitute for circuit-author credit.",
+      "use_support": "Lowest displayed hwb7/8/9 and 9sym rows credit D. V. Zakablukov. Specific archived/downloaded circuits and recosts must accompany selected baseline."
+    },
+    {
+      "reference": 3,
+      "paper_line": 235,
+      "original": "3. H. Lee, K. C. Jeong, D. Han, P. Kim. An Algorithm for Reversible Logic Circuit Synthesis Based on Tensor Decomposition. ACM Trans. Quantum Computing 5(3), 2024. arXiv:2107.04298",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Hochang Lee, Kyung Chul Jeong, Daewan Han, and Panjin Kim. An Algorithm for Reversible Logic Circuit Synthesis Based on Tensor Decomposition. ACM Transactions on Quantum Computing 5(3), Article 15, 1\u201328, 2024. DOI:10.1145/3673242; arXiv:2107.04298.",
+      "primary_urls": [
+        "https://arxiv.org/abs/2107.04298",
+        "https://doi.org/10.1145/3673242"
+      ],
+      "metadata_notes": "Add article number, pages and DOI. Current arXiv v5 is revised 30 July 2026; cite version used for numerical table.",
+      "use_support": "Supports tensor-decomposition synthesis and associated circuits, subject to full-function/embedding matching; source distribution CC BY-NC-SA 4.0."
+    },
+    {
+      "reference": 4,
+      "paper_line": 236,
+      "original": "4. M. Szyprowski, P. Kerntopf. Reducing Quantum Cost in Reversible Toffoli Circuits. arXiv:1105.5831",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Marek Szyprowski and Pawe\u0142 Kerntopf. Reducing Quantum Cost in Reversible Toffoli Circuits. Proceedings of the Reed-Muller 2011 Workshop, 127\u2013136, 2011. arXiv:1105.5831v2.",
+      "primary_urls": [
+        "https://arxiv.org/abs/1105.5831"
+      ],
+      "metadata_notes": "Current arXiv explicitly gives workshop venue and pages; earlier audit notes describing this as preprint-only were incorrect.",
+      "use_support": "Supports exact quantum-cost reduction of four-bit circuits. Parent audits numerical mini-alu/mod10 claims separately."
+    },
+    {
+      "reference": 5,
+      "paper_line": 237,
+      "original": "5. X. Wang et al. J. Mult.-Valued Logic Soft Comput. 25 (2015) 643-671.",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Xiaoxiao Wang, Licheng Jiao, Yangyang Li, Yutao Qi, and Jianshe Wu. A Variable-Length Chromosome Evolutionary Algorithm for Reversible Circuit Synthesis. Journal of Multiple-Valued Logic and Soft Computing 25(6), 643\u2013671, 2015.",
+      "primary_urls": [
+        "https://www.oldcitypublishing.com/journals/mvlsc-home/mvlsc-issue-contents/mvlsc-volume-25-number-6-2015/mvlsc-25-6-p-643-671/"
+      ],
+      "metadata_notes": "Title, complete author list and issue absent from draft. No DOI shown on publisher record; do not invent one.",
+      "use_support": "Publisher abstract supports variable-length evolutionary reversible synthesis and quantum-cost objective. Per-circuit numbers require paper/circuit evidence."
+    },
+    {
+      "reference": 6,
+      "paper_line": 238,
+      "original": "6. Jung, Choi. PLOS ONE 16(6): e0253140, 2021.",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Jihye Jung and In-Chan Choi. A multi-commodity network model for optimal quantum reversible circuit synthesis. PLOS ONE 16(6), e0253140, 2021. DOI:10.1371/journal.pone.0253140.",
+      "primary_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0253140",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8219173/"
+      ],
+      "metadata_notes": "Add title, initials/full names and DOI.",
+      "use_support": "Supports direct quantum-cost MCT optimization. Parent audits four 4gt costs/embeddings separately."
+    },
+    {
+      "reference": 7,
+      "paper_line": 239,
+      "original": "7. Mixed-polarity work: Datta et al., RC 2013; Schonborn et al., DDECS 2014; Rahman, Rice, IJCIT 5(1), 2016; Bandyopadhyay et al., VDAT 2020 (full titles unverified).",
+      "status": "CONFIRMED",
+      "completeness": "PLACEHOLDER_REQUIRES_REPLACEMENT",
+      "corrected_citation": "Split into four references: (a) Kamalika Datta, Gaurav Rathi, Robert Wille, Indranil Sengupta, Hafizur Rahaman, and Rolf Drechsler. Exploiting Negative Control Lines in the Optimization of Reversible Circuits. Reversible Computation (RC 2013), LNCS 7948, 209\u2013220, 2013. DOI:10.1007/978-3-642-38986-3_17. (b) Eleonora Sch\u00f6nborn, Kamalika Datta, Robert Wille, Indranil Sengupta, Hafizur Rahaman, and Rolf Drechsler. Optimizing DD-based synthesis of reversible circuits using negative control lines. DDECS 2014, 129\u2013134. DOI:10.1109/DDECS.2014.6868776. (c) Md Zamilur Rahman and Jacqueline E. Rice. Template Matching with Ranking for Toffoli Circuits. International Journal of Computer and Information Technology 5(1), 18\u201324, January 2016. (d) Chandan Bandyopadhyay, Robert Wille, Rolf Drechsler, and Hafizur Rahaman. Post Synthesis-Optimization of Reversible Circuit using Template Matching. 24th International Symposium on VLSI Design and Test (VDAT), Article 9190279, 2020. DOI:10.1109/VDAT50263.2020.9190279.",
+      "primary_urls": [
+        "https://link.springer.com/chapter/10.1007/978-3-642-38986-3_17",
+        "https://portal.fis.tum.de/en/publications/optimizing-dd-based-synthesis-of-reversible-circuits-using-negati-2/",
+        "https://www.cs.uleth.ca/~rice/publications/2015RahmanRice.pdf",
+        "https://portal.fis.tum.de/en/publications/post-synthesis-optimization-of-reversible-circuit-using-template--2/"
+      ],
+      "metadata_notes": "All four identities resolved. Bandyopadhyay primary author record does not show page range; secondary DBLP gives 1\u20134, not promoted as primary verification here. Rahman/Rice has no DOI established.",
+      "use_support": "Negative controls explicitly supported by Datta/Sch\u00f6nborn abstracts and Rahman/Rice full paper. Bandyopadhyay accessible abstract confirms template optimization but not negative-control detail or all 13 named benchmark rows; that grouping remains PARTIALLY VERIFIED."
+    },
+    {
+      "reference": 8,
+      "paper_line": 240,
+      "original": "8. F. J. R. Ruiz et al. Quantum circuit optimization with AlphaTensor. Nature Machine Intelligence 7, 374-385, 2025. arXiv:2402.14396",
+      "status": "CONFIRMED",
+      "completeness": "ADEQUATE_BUT_ADD_DOI_ARTIFACT",
+      "corrected_citation": "Francisco J. R. Ruiz, Tuomas Laakkonen, Johannes Bausch, Matej Balog, Mohammadamin Barekatain, Francisco J. H. Heras, Alexander Novikov, Nathan Fitzpatrick, Bernardino Romera-Paredes, John van de Wetering, Alhussein Fawzi, Konstantinos Meichanetzidis, and Pushmeet Kohli. Quantum circuit optimization with AlphaTensor. Nature Machine Intelligence 7(3), 374\u2013385, 2025. DOI:10.1038/s42256-025-01001-1; arXiv:2402.14396.",
+      "primary_urls": [
+        "https://www.nature.com/articles/s42256-025-01001-1",
+        "https://github.com/google-deepmind/alphatensor_quantum"
+      ],
+      "metadata_notes": "Supplied metadata correct; DOI and artifact citation should be added.",
+      "use_support": "Supports AlphaTensor-Quantum and published decompositions; parent independently audits models/numbers. Data license CC BY 4.0, code Apache 2.0."
+    },
+    {
+      "reference": 9,
+      "paper_line": 241,
+      "original": "9. Vandaele. Lower T-count with faster algorithms. arXiv:2407.08695.",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Vivien Vandaele. Lower T-count with faster algorithms. Quantum 9, 1860, 2025. DOI:10.22331/q-2025-09-16-1860; arXiv:2407.08695v2.",
+      "primary_urls": [
+        "https://arxiv.org/abs/2407.08695",
+        "https://doi.org/10.22331/q-2025-09-16-1860"
+      ],
+      "metadata_notes": "Draft omits given name, year and published journal version. Single author: do not carry forward phase/README erroneous Vandaele/Martiel/Perdrix/Vuillot attribution.",
+      "use_support": "Supports FastTODD/T-count algorithms; parent audits exact multiplier columns."
+    },
+    {
+      "reference": 10,
+      "paper_line": 242,
+      "original": "10. Wang, Yu, Wu, Cong. Quantum Circuit Synthesis Using an Exact T Library. arXiv:2605.15476, 2026.",
+      "status": "CONFIRMED",
+      "completeness": "ADEQUATE_PREPRINT",
+      "corrected_citation": "Hanyu Wang, Mingfei Yu, Xinrui Wu, and Jason Cong. Quantum Circuit Synthesis Using an Exact T Library. arXiv:2605.15476v1, 2026 (arXiv marks accepted by DAC 2026).",
+      "primary_urls": [
+        "https://arxiv.org/abs/2605.15476"
+      ],
+      "metadata_notes": "Title, surnames, year and arXiv match. Add initials/full names. No proceedings DOI/pages verified; do not fabricate.",
+      "use_support": "Supports exact T library and mapping; parent audits ancilla/model and reported costs."
+    },
+    {
+      "reference": 11,
+      "paper_line": 243,
+      "original": "11. L. E. Heyfron, E. T. Campbell. An efficient quantum compiler that reduces T count. Quantum Sci. Technol. 4(1), 015004, 2018. arXiv:1712.01557",
+      "status": "CONFIRMED",
+      "completeness": "DATE_CONVENTION_AMBIGUOUS",
+      "corrected_citation": "Luke E. Heyfron and Earl T. Campbell. An efficient quantum compiler that reduces T count. Quantum Science and Technology 4(1), 015004, 2019 (published online 12 September 2018). DOI:10.1088/2058-9565/aad604; arXiv:1712.01557.",
+      "primary_urls": [
+        "https://arxiv.org/abs/1712.01557",
+        "https://api.crossref.org/works/10.1088/2058-9565/aad604"
+      ],
+      "metadata_notes": "Draft 2018 is defensible online date, while print issue year is 2019; specify convention. Earlier audit claim 2018 not 2019 is too categorical.",
+      "use_support": "Supports TODD T-count optimization; no proof Richard is novel."
+    },
+    {
+      "reference": 12,
+      "paper_line": 244,
+      "original": "12. M. Amy, D. Maslov, M. Mosca. Polynomial-time T-depth optimization of Clifford+T circuits via matroid partitioning. IEEE TCAD 33(10), 2014. arXiv:1303.2042",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Matthew Amy, Dmitri Maslov, and Michele Mosca. Polynomial-time T-depth optimization of Clifford+T circuits via matroid partitioning. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 33(10), 1476\u20131489, 2014. DOI:10.1109/TCAD.2014.2341953; arXiv:1303.2042.",
+      "primary_urls": [
+        "https://arxiv.org/abs/1303.2042"
+      ],
+      "metadata_notes": "Add pages and DOI.",
+      "use_support": "Supports T-par, phase-polynomial optimization and T-depth/T-count reductions."
+    },
+    {
+      "reference": 13,
+      "paper_line": 245,
+      "original": "13. M. Amy. Towards Large-scale Functional Verification of Universal Quantum Circuits. EPTCS 287, 2019. doi:10.4204/EPTCS.287.1",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Matthew Amy. Towards Large-scale Functional Verification of Universal Quantum Circuits. Proceedings QPL 2018, EPTCS 287, 1\u201321, 2019. DOI:10.4204/EPTCS.287.1; arXiv:1805.06908.",
+      "primary_urls": [
+        "https://arxiv.org/abs/1805.06908",
+        "https://doi.org/10.4204/EPTCS.287.1"
+      ],
+      "metadata_notes": "Add pages, QPL venue, optionally arXiv. QPL2018 and publication2019 both correct.",
+      "use_support": "Directly supports sum-over-paths verification; source does not validate this new C implementation."
+    },
+    {
+      "reference": 14,
+      "paper_line": 246,
+      "original": "14. L. Burgholzer, R. Wille. Advanced Equivalence Checking for Quantum Circuits. IEEE TCAD 2021. doi:10.1109/TCAD.2020.3032630",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Lukas Burgholzer and Robert Wille. Advanced Equivalence Checking for Quantum Circuits. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 40(9), 1810\u20131824, 2021. DOI:10.1109/TCAD.2020.3032630; arXiv:2004.08420.",
+      "primary_urls": [
+        "https://arxiv.org/abs/2004.08420",
+        "https://research.jku.at/en/publications/advanced-equivalence-checking-for-quantum-circuits/"
+      ],
+      "metadata_notes": "Add volume, issue and pages. DOI year2020 vs issue2021 is normal.",
+      "use_support": "Supports QCEC-related checking methodology; separately cite software version actually used, not just methodology."
+    },
+    {
+      "reference": 15,
+      "paper_line": 247,
+      "original": "15. A. Biere, K. Fazekas, M. Fleury, M. Heisinger. CaDiCaL, Kissat, Paracooba, Plingeling and Treengeling Entering the SAT Competition 2020. B-2020-1, 50-53.",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Armin Biere, Katalin Fazekas, Mathias Fleury, and Maximillian Heisinger. CaDiCaL, Kissat, Paracooba, Plingeling and Treengeling Entering the SAT Competition 2020. In SAT Competition 2020\u2014Solver and Benchmark Descriptions, University of Helsinki Department of Computer Science Report Series B, B-2020-1, 50\u201353, 2020.",
+      "primary_urls": [
+        "https://fmv.jku.at/kissat/"
+      ],
+      "metadata_notes": "Author project page explicitly confirms authors and50\u201353. Add proceedings/report title and publisher.",
+      "use_support": "Correct foundational Kissat citation. Supplement with exact4.0.4 release URL/hash; this2020 paper does not itself identify4.0.4."
+    },
+    {
+      "reference": 16,
+      "paper_line": 248,
+      "original": "16. N. Wetzler, M. J. H. Heule, W. A. Hunt Jr. DRAT-trim. SAT 2014, LNCS 8561, 422-429. doi:10.1007/978-3-319-09284-3_31",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Nathan Wetzler, Marijn J. H. Heule, and Warren A. Hunt Jr. DRAT-trim: Efficient Checking and Trimming Using Expressive Clausal Proofs. Theory and Applications of Satisfiability Testing\u2014SAT 2014, LNCS 8561, 422\u2013429, 2014. DOI:10.1007/978-3-319-09284-3_31.",
+      "primary_urls": [
+        "https://www.cs.utexas.edu/~marijn/drat-trim/",
+        "https://link.springer.com/chapter/10.1007/978-3-319-09284-3_31"
+      ],
+      "metadata_notes": "Draft title is shortened to tool name; complete it. Other fields match.",
+      "use_support": "Directly supports proof checking/trimming, not correctness of a specific replay script."
+    },
+    {
+      "reference": 17,
+      "paper_line": 249,
+      "original": "17. A. Mishchenko, M. Perkowski. Fast Heuristic Minimization of Exclusive-Sums-of-Products. RM 2001.",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Alan Mishchenko and Marek Perkowski. Fast Heuristic Minimization of Exclusive-Sums-of-Products. Workshop on Applications of the Reed-Muller Expansion in Circuit Design (RM 2001), 242\u2013250, August 2001.",
+      "primary_urls": [
+        "https://pdxscholar.library.pdx.edu/ece_fac/195/",
+        "https://people.eecs.berkeley.edu/~alanmi/publications/2001/rm01_heu.pdf"
+      ],
+      "metadata_notes": "Expand venue and pages. No DOI verified.",
+      "use_support": "EXORCISM-4 cube transformations directly relevant to ESOP/cube rewrites; does not establish exact implementation equivalence."
+    },
+    {
+      "reference": 18,
+      "paper_line": 250,
+      "original": "18. A. Kuehlmann et al. Robust Boolean reasoning for equivalence checking (SAT sweeping). IEEE TCAD 2002.",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Andreas Kuehlmann, Viresh Paruthi, Florian Krohm, and Malay K. Ganai. Robust Boolean reasoning for equivalence checking and functional property verification. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 21(12), 1377\u20131394, 2002. DOI:10.1109/TCAD.2002.804386.",
+      "primary_urls": [
+        "https://people.eecs.berkeley.edu/~alanmi/courses/2005_290A/papers/01097859.pdf",
+        "https://api.crossref.org/works/10.1109/TCAD.2002.804386"
+      ],
+      "metadata_notes": "Draft drops second half of title and appends SAT sweeping as if title; remove parenthetical from formal title, add authors/pages/DOI.",
+      "use_support": "Supports combined random simulation, SAT, BDDs and structural reasoning: credible precedent for guess-and-prove merging, not new verifier proof."
+    },
+    {
+      "reference": 19,
+      "paper_line": 251,
+      "original": "19. A. Bernasconi et al. XOR-AND-XOR Logic Forms for Autosymmetric Functions and Applications to Quantum Computing. IEEE TCAD 42(6), 1861-1872, 2023. doi:10.1109/TCAD.2022.3213214",
+      "status": "CONFIRMED",
+      "completeness": "ADEQUATE",
+      "corrected_citation": "Anna Bernasconi, Alessandro Berti, Valentina Ciriani, Gianna M. Del Corso, and Innocenzo Fulginiti. XOR-AND-XOR Logic Forms for Autosymmetric Functions and Applications to Quantum Computing. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 42(6), 1861\u20131872, 2023. DOI:10.1109/TCAD.2022.3213214.",
+      "primary_urls": [
+        "https://api.crossref.org/works/10.1109/TCAD.2022.3213214",
+        "https://air.unimi.it/handle/2434/946530"
+      ],
+      "metadata_notes": "Supplied metadata matches publisher deposit. Institution landing direct access403; primary indexed abstract available.",
+      "use_support": "Supports XORAX forms for autosymmetric functions; only an adjacent precedent for arbitrary cone/parity resynthesis."
+    },
+    {
+      "reference": 20,
+      "paper_line": 252,
+      "original": "20. D. Maslov, G. W. Dueck, D. M. Miller. Toffoli network synthesis with templates. IEEE TCAD 24(6), 2005. doi:10.1109/TCAD.2005.847911",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Dmitri Maslov, Gerhard W. Dueck, and D. Michael Miller. Toffoli network synthesis with templates. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 24(6), 807\u2013817, 2005. DOI:10.1109/TCAD.2005.847911.",
+      "primary_urls": [
+        "https://www.cs.unb.ca/~gdueck/reversible/TCADtoffoli.pdf",
+        "https://api.crossref.org/works/10.1109/TCAD.2005.847911"
+      ],
+      "metadata_notes": "Add pages. Author preprint has placeholder2004 header; publisher issue confirms2005.",
+      "use_support": "Supports template matching. Holy Water described as rule-set pruning is related, but this source alone does not establish that exact pruning procedure."
+    },
+    {
+      "reference": 21,
+      "paper_line": 253,
+      "original": "21. D. Grosse et al. Exact Multiple-Control Toffoli Network Synthesis With SAT Techniques. IEEE TCAD 28(5), 2009. doi:10.1109/TCAD.2009.2017215",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Daniel Gro\u00dfe, Robert Wille, Gerhard W. Dueck, and Rolf Drechsler. Exact Multiple-Control Toffoli Network Synthesis With SAT Techniques. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 28(5), 703\u2013715, 2009. DOI:10.1109/TCAD.2009.2017215.",
+      "primary_urls": [
+        "https://portal.fis.tum.de/en/publications/exact-multiple-control-toffoli-network-synthesis-with-sat-techniq-3/"
+      ],
+      "metadata_notes": "Add authors and pages.",
+      "use_support": "Exact SAT/SMT minimum-gate synthesis is relevant prior art; it is not the same objective/algorithm as A* quantum-cost window search."
+    },
+    {
+      "reference": 22,
+      "paper_line": 254,
+      "original": "22. M. Amy, D. Maslov, M. Mosca, M. Roetteler. A meet-in-the-middle algorithm for fast synthesis of depth-optimal quantum circuits. IEEE TCAD 32(6), 2013. doi:10.1109/TCAD.2013.2244643",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Matthew Amy, Dmitri Maslov, Michele Mosca, and Martin Roetteler. A meet-in-the-middle algorithm for fast synthesis of depth-optimal quantum circuits. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 32(6), 818\u2013830, 2013. DOI:10.1109/TCAD.2013.2244643; arXiv:1206.0758.",
+      "primary_urls": [
+        "https://arxiv.org/abs/1206.0758"
+      ],
+      "metadata_notes": "Add pages and optional arXiv.",
+      "use_support": "Supports MITM depth-optimal small-circuit synthesis; not proof of cost-optimal A* implementation."
+    },
+    {
+      "reference": 23,
+      "paper_line": 255,
+      "original": "23. P. E. Hart, N. J. Nilsson, B. Raphael. A Formal Basis for the Heuristic Determination of Minimum Cost Paths. IEEE Trans. Systems Science and Cybernetics 4(2), 1968. doi:10.1109/TSSC.1968.300136",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Peter E. Hart, Nils J. Nilsson, and Bertram Raphael. A Formal Basis for the Heuristic Determination of Minimum Cost Paths. IEEE Transactions on Systems Science and Cybernetics 4(2), 100\u2013107, 1968. DOI:10.1109/TSSC.1968.300136.",
+      "primary_urls": [
+        "https://api.crossref.org/works/10.1109/TSSC.1968.300136",
+        "https://ai.stanford.edu/~nilsson/publications.html"
+      ],
+      "metadata_notes": "Add pages. Metadata confirmed from publisher deposit; author publication listing indexed, direct open timed out.",
+      "use_support": "Foundational A* attribution appropriate. Admissibility of new search heuristic remains an implementation claim."
+    },
+    {
+      "reference": 24,
+      "paper_line": 256,
+      "original": "24. H. R. Lourenco, O. C. Martin, T. Stutzle. Iterated Local Search. Handbook of Metaheuristics, 2003. arXiv:math/0102188",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Helena R. Louren\u00e7o, Olivier C. Martin, and Thomas St\u00fctzle. Iterated Local Search. In Fred Glover and Gary A. Kochenberger (eds.), Handbook of Metaheuristics, International Series in Operations Research & Management Science57, 320\u2013353, 2003. DOI:10.1007/0-306-48056-5_11; arXiv:math/0102188.",
+      "primary_urls": [
+        "https://link.springer.com/book/10.1007/b101874",
+        "https://arxiv.org/abs/math/0102188"
+      ],
+      "metadata_notes": "Publisher contents confirms320\u2013353 and2003; arXiv prepublication journal field says321\u2013353 and2002. Use final publisher metadata and acknowledge discrepancy.",
+      "use_support": "Directly supports perturbation followed by local reoptimization; exact random commute schedule is implementation-specific."
+    },
+    {
+      "reference": 25,
+      "paper_line": 257,
+      "original": "25. A. Barenco et al. Elementary gates for quantum computation. Phys. Rev. A 52, 3457, 1995. arXiv:quant-ph/9503016",
+      "status": "CONFIRMED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "Adriano Barenco, Charles H. Bennett, Richard Cleve, David P. DiVincenzo, Norman Margolus, Peter Shor, Tycho Sleator, John A. Smolin, and Harald Weinfurter. Elementary gates for quantum computation. Physical Review A52(5), 3457\u20133467, 1995. DOI:10.1103/PhysRevA.52.3457; arXiv:quant-ph/9503016.",
+      "primary_urls": [
+        "https://arxiv.org/abs/quant-ph/9503016",
+        "https://api.crossref.org/works/10.1103/PhysRevA.52.3457"
+      ],
+      "metadata_notes": "Supplied citation correct; expand full range/DOI.",
+      "use_support": "Foundational controlled-root decompositions, appropriate for NCV gate identities. Does not imply arbitrary superposed controls can be simulated classically."
+    },
+    {
+      "reference": 26,
+      "paper_line": 258,
+      "original": "26. C. Gidney. Halving the cost of quantum addition. Quantum 2, 74, 2018. arXiv:1709.06648",
+      "status": "CONFIRMED",
+      "completeness": "ADEQUATE",
+      "corrected_citation": "Craig Gidney. Halving the cost of quantum addition. Quantum2,74,2018. DOI:10.22331/q-2018-06-18-74; arXiv:1709.06648.",
+      "primary_urls": [
+        "https://quantum-journal.org/papers/q-2018-06-18-74/",
+        "https://arxiv.org/abs/1709.06648"
+      ],
+      "metadata_notes": "Supplied metadata matches; add DOI.",
+      "use_support": "Directly supports temporary logical-AND with free measurement-based erase. Author acknowledges equivalent earlier Jones construction; avoid claims Gidney invented every underlying identity."
+    },
+    {
+      "reference": 27,
+      "paper_line": 259,
+      "original": "27. D. E. Goldberg, K. Deb. A Comparative Analysis of Selection Schemes Used in Genetic Algorithms. Foundations of Genetic Algorithms 1, 1991.",
+      "status": "CONFIRMED_METADATA_SUPPORT_LIMITED",
+      "completeness": "INCOMPLETE",
+      "corrected_citation": "David E. Goldberg and Kalyanmoy Deb. A Comparative Analysis of Selection Schemes Used in Genetic Algorithms. In Gregory J. E. Rawlins (ed.), Foundations of Genetic Algorithms1,69\u201393,Morgan Kaufmann,1991. DOI:10.1016/B978-0-08-050684-5.50008-2.",
+      "primary_urls": [
+        "https://api.crossref.org/works/10.1016/B978-0-08-050684-5.50008-2",
+        "https://www.sciencedirect.com/science/article/pii/B9780080506845500082"
+      ],
+      "metadata_notes": "Add pages, editor, publisher and DOI. Publisher direct open403; publisher indexed result and Crossref deposit confirm metadata.",
+      "use_support": "Broad tournament-selection antecedent. Full text unavailable in this pass; does not by itself identify tournament ranking plus verification regime."
+    }
+  ],
+  "recent_work_comparability": [
+    {
+      "work": "CP 2024, Figure 11",
+      "function": "decod24-enable",
+      "public_artifact": "cp2024-fig11-decod24-enable.qc18.real",
+      "screenshot": "cp2024-p20.png",
+      "wire_order": [
+        "a",
+        "b",
+        "E",
+        "c",
+        "d",
+        "e"
+      ],
+      "constants": "---000",
+      "garbage": "11----",
+      "cost": 18,
+      "gate_count": 6,
+      "contract_status": "MATCHED against fetched RevLib decod24-enable_125; independently checked by paper_proof with public revverify; exhaustive Python truth table also matches every output wire on all eight allowed inputs.",
+      "action": "Withdraw current QC19 claim and regenerate dependent aggregates. Preserve the QC19 candidate as unclaimed.",
+      "source": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CP.2024.16"
+    },
+    {
+      "work": "CP 2024 and Constraints 2026",
+      "function": "rd53",
+      "cost": 47,
+      "wire_count": 7,
+      "contract_status": "Different from currently claimed rd53_31113_8_10 (13 wires, QC45); no direct ranking without a common embedding.",
+      "source": "https://link.springer.com/article/10.1007/s10601-026-09399-0"
+    },
+    {
+      "work": "CP 2024 and Constraints 2026",
+      "function": "decod24-v1",
+      "cost": 11,
+      "wire_count": 4,
+      "contract_status": "Different from decod24-bdd_2946_4_2 (6 wires, QC11); no automatic tied rank.",
+      "source": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CP.2024.16"
+    },
+    {
+      "work": "Constraints 2026",
+      "scope": "49 RevLib functions, up to seven qubits and fifteen gates; positive-control MCT synthesis with fixed qubit count and specified required outputs.",
+      "contract_status": "Directly relevant quantum-cost literature. Check each selected row, controls, slack-wire convention and embedding.",
+      "source": "https://link.springer.com/article/10.1007/s10601-026-09399-0"
+    },
+    {
+      "work": "INFORMS Journal on Computing 2025",
+      "scope": "Direct MCT quantum-cost optimization; online 14 November 2024, print January-February 2025; public code and result artifacts.",
+      "artifact_commit": "13161c597cc25792315ef3d9c64effda4ef94c6e",
+      "contract_status": "Publisher identity and abstract verified; artifact tree captured. Full all-result overlap matching not completed in this reference pass.",
+      "source": "https://github.com/INFORMSJoC/2024.0562"
+    },
+    {
+      "work": "BDD2Seq",
+      "scope": "96 RevLib benchmarks; BDD variable ordering and Boolean-function resynthesis.",
+      "contract_status": "Published AAAI2026 (not2025). Table2 C17 line count changes from10 to9; full constants/garbage contracts are not tabulated for all results. Named-function QC is not automatically the same reversible permutation.",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/37054"
+    },
+    {
+      "work": "QuantumEvo",
+      "scope": "96 RevLib functions within148benchmarks; BDDvariable ordering with RevKit backend.",
+      "examples": {
+        "add6_92": 118,
+        "C7552_119": 202
+      },
+      "contract_status": "Tables give primary inputs/outputs, not total circuit lines/constants/garbage for all circuits. These numbers need common-contract checks before ranking against current499/440. Existence of recent RevLibQC literature is established.",
+      "source": "https://arxiv.org/abs/2609.05327"
+    },
+    {
+      "work": "Papakonstantinou2026",
+      "scope": "NCV decomposition, cancellation, bounded sliding windows, MINLP/local search.",
+      "contract_status": "Relevant technique prior art; experiments are MIG,SAYEM,URG,TSG,MKG. RevLib is background, not an identified same-embedding counterexample.",
+      "source": "https://www.mdpi.com/2624-960X/8/3/79"
+    }
+  ],
+  "limitations": [
+    "Parent must reconcile claim totals and per-row baseline identities before applying prose.",
+    "The 2026 Constraints publisher supplies online date, but no volume or page range; these are deliberately not invented.",
+    "The original mixed-polarity grouped reference is split into four, requiring citation renumbering if bracket numbers occur.",
+    "The exact gate-string lineage from the original finite-field construction to each Feynman file was not established; credit is to the family, and Amy to distribution/toolkit.",
+    "No private optimizer implementation or proprietary search detail is included."
+  ],
+  "atq_public_provenance": {
+    "archive": {
+      "repository": "google-deepmind/alphatensor_quantum",
+      "commit": "3def81a2a42666416a4a8041eea6e1bc98bc8e9f",
+      "path": "decompositions/multiplication_finite_fields_no_gadgets.npz",
+      "url": "https://raw.githubusercontent.com/google-deepmind/alphatensor_quantum/3def81a2a42666416a4a8041eea6e1bc98bc8e9f/decompositions/multiplication_finite_fields_no_gadgets.npz",
+      "sha256": "281de9162aeeacb9316d974e957e3a9810130f328749e2874e1981df7f16528b",
+      "bytes": 13185,
+      "role": "Confirmed seed archive: exact Git blob matches the recorded private provenance; downloadable public upstream bytes independently hashed.",
+      "git_blob": "ce820f4fa64aee0a535e130adeb56b5ab7b88753"
+    },
+    "seed_details_public_artifact_only": {
+      "gf7": "gf_2pow7_mult_comp1,104factors; released103T circuit adapts that decomposition.",
+      "tower_base_fields": "GF(2^3),GF(2^4),GF(2^5) comp1 factorization0:29,39,59T respectively."
+    },
+    "provenance_basis": "Private documentation records source archive Gitblob ce820f4fa64aee0a535e130adeb56b5ab7b88753; independently retrieved public archive has the identical Gitblob. Private source code is not part of the proposed public release.",
+    "license": "CC BY4.0 for the decomposition data; Apache2.0 for upstream software. These are not the journal article license."
+  },
+  "lee_urf4_evidence": {
+    "upstream_commit": "9eb5ee91902e1a0d410b821cb2cd53fac746bc78",
+    "retrieved_artifacts": [
+      {
+        "commit": "9eb5ee91902e1a0d410b821cb2cd53fac746bc78",
+        "path": "benchmark/URF4_out.real",
+        "local": "/workspace/scratch/revlib-paper-repair-20261023/references/lee-URF4_out.real",
+        "url": "https://raw.githubusercontent.com/ReversibleLogicCircuit/SizeReduction/9eb5ee91902e1a0d410b821cb2cd53fac746bc78/benchmark/URF4_out.real",
+        "sha256": "f9642a5f70244cfa158c0754c9d61e126bb435b9804fdafc6e90eace95c3401e",
+        "bytes": 165846
+      },
+      {
+        "commit": "9eb5ee91902e1a0d410b821cb2cd53fac746bc78",
+        "path": "benchmark/URF4_out(d3,10798).real",
+        "local": "/workspace/scratch/revlib-paper-repair-20261023/references/lee-URF4_out(d3,10798).real",
+        "url": "https://raw.githubusercontent.com/ReversibleLogicCircuit/SizeReduction/9eb5ee91902e1a0d410b821cb2cd53fac746bc78/benchmark/URF4_out%28d3%2C10798%29.real",
+        "sha256": "b3014b2d832d4a7c6cfdebb3d1737b2bca41a288d64bb9f0c540c1818e88773d",
+        "bytes": 159838
+      },
+      {
+        "commit": "9eb5ee91902e1a0d410b821cb2cd53fac746bc78",
+        "path": "benchmark/README.md",
+        "local": "/workspace/scratch/revlib-paper-repair-20261023/references/lee-README.md",
+        "url": "https://raw.githubusercontent.com/ReversibleLogicCircuit/SizeReduction/9eb5ee91902e1a0d410b821cb2cd53fac746bc78/benchmark/README.md",
+        "sha256": "c448f189496d30370f0a0589e03b5bb69b54e5655ab4fdb19c81f7fea0a76f4d",
+        "bytes": 4007
+      },
+      {
+        "commit": "9eb5ee91902e1a0d410b821cb2cd53fac746bc78",
+        "path": "LICENSE.md",
+        "local": "/workspace/scratch/revlib-paper-repair-20261023/references/lee-LICENSE.md",
+        "url": "https://raw.githubusercontent.com/ReversibleLogicCircuit/SizeReduction/9eb5ee91902e1a0d410b821cb2cd53fac746bc78/LICENSE.md",
+        "sha256": "58032a8173195237068ab02d429948bc3233d8e6858d1b9ddfdc47e3bbc3d847",
+        "bytes": 20844
+      }
+    ],
+    "public_revverify_recosts": {
+      "benchmark/URF4_out.real": 77622,
+      "benchmark/URF4_out(d3,10798).real": 71137
+    },
+    "upstream_readme_cost": {
+      "d2": 77616,
+      "d3": null
+    },
+    "missing_for_68933": [
+      "Exact input file bytes and hash, upstream repository version and path.",
+      "Any variable-order conversion and output permutation, with transformation version.",
+      "Cost receipt produced by the declared public cost model.",
+      "Concrete mismatch input/output witness after documented wire mapping, if retaining the different-function assertion."
+    ],
+    "recommendation": "Do not use the unexplained68933 as a numerical baseline or assert that it proves a function mismatch. Preserve historical note as unresolved if needed."
+  }
+}

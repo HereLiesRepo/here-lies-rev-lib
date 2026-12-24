@@ -1,0 +1,943 @@
+{
+ "schema": "hlrl-proof-identity-audit.v1",
+ "job": "RECOVER-REVLIB-PROOF-CACHE-IDENTITY-20261022",
+ "acceptance_item": "Reconcile current claimed records using their exact reference custody and new receipt identity; report rerun/unknown/failed counts, without erasing historical proofs.",
+ "measured_at": "2026-10-28",
+ "agent": "Claude-session-422034c0",
+ "source_commit": "a4b7e608e7be61f135438625fccf661ca7bf8180",
+ "command": "VERIFY_JOBS=4 VERIFY_SAT_TIMEOUT=3000 sh tools/verify_all.sh <revlib_ref> cadical <out.tsv>",
+ "references": {
+  "origin": "https://www.revlib.org/doc/real/reals.tgz plus 22 files from https://www.revlib.org/doc/real/<name>.real (absent from the archive)",
+  "reals_tgz_sha256": "a423cea1ea42e77d6e95acc185e1a08878185031940ac0925c6cbb08e9713d2e",
+  "custody": "135 of 135 reference SHA-256 values comparable with records/paper-evidence/current-182-disposition.tsv match; 0 differ"
+ },
+ "verifier_identity": "67049a5adb2939991e7c8d05e0eea42bdfac086c291034f122f61b0d41a62e72",
+ "solver": "cadical 1.7.3 (Ubuntu 24.04 package cadical 1.7.4-1), binary sha256 none",
+ "drat_trim": "none (not available in this container): SAT rows are UNSAT_EQUAL, the solver's exit code, not a checked certificate",
+ "counts": {
+  "claimed_rows": 130,
+  "equal_every_input": 100,
+  "unsat_equal": 23,
+  "failed": 0,
+  "undecided_timeout": 7,
+  "missing_candidate": 0,
+  "missing_reference": 0,
+  "rerun_decided": 123
+ },
+ "historical_proofs": "records/PROOFS.tsv is unchanged; the 7 undecided rows keep their historical proofs and stay unknown under the new identity until rerun",
+ "negative_control": "deleting the first gate of reference 4mod5-bdd_287.real and rerunning against the same OUT re-checked that row (FAILED:equivalent=NO) and reused the other 99 decided rows",
+ "next_microstep": "rerun the 7 UNDECIDED rows without a timeout, then rerun all 30 SAT rows with drat-trim for UNSAT_DRAT_VERIFIED",
+ "rows": [
+  {
+   "reference": "5xp1_194.real",
+   "file": "records/circuits/5xp1_194.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "f50f31229e04b02b1983432e7e7efc04623d951fbb5f936928356a5a2144078a"
+  },
+  {
+   "reference": "9symml_195.real",
+   "file": "records/circuits/9symml_195.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "692df4f523e02c985a6d41083933f499bf9b1f7939b4726199cf302fde1b571a"
+  },
+  {
+   "reference": "alu-bdd_288.real",
+   "file": "records/circuits/alu-bdd_288.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "264366d1af1b31612fca6e305d52cb35a005fc6a25e2d60a5e3e9afa57056436"
+  },
+  {
+   "reference": "arb8_323.real",
+   "file": "records/circuits/arb8_323.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "bd6c42c600a0014cb28397690824b03c1e3d79bf2753f97778021073c3440f02"
+  },
+  {
+   "reference": "avg16_324.real",
+   "file": "records/circuits/avg16_324.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "bc4548a575d21a487ea31e98a47a997795cde65b0452de4001eca8b17cd75405"
+  },
+  {
+   "reference": "avg8_325.real",
+   "file": "records/circuits/avg8_325.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "70af7c742bc410d23b95686b4c0bf8613b96bc4730fe1581bedb117011df4671"
+  },
+  {
+   "reference": "bubblesort_32_365.real",
+   "file": "records/circuits/bubblesort_32_365.real",
+   "check": "exact_sat_intended",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "6e8274b83229916b436943e9b7268b0df32e5a8ccae3726d4df136dd39c36130"
+  },
+  {
+   "reference": "bubblesort_32_437.real",
+   "file": "records/circuits/bubblesort_32_437.real",
+   "check": "exact_sat_intended",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "b8fa8b04e4523ee211f2751784b1c0d90d71d35fa97168580af4bac981ff1811"
+  },
+  {
+   "reference": "bubblesort_32_389.real",
+   "file": "records/circuits/bubblesort_32_389.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "4b4ef5a9501252bd53b906dbb2b785d9880905a9c1b70e96cdac741d0a4a6ab5"
+  },
+  {
+   "reference": "bubblesort_32_461.real",
+   "file": "records/circuits/bubblesort_32_461.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "e3618e9730204d7b0093353421df6f72e4627f7d1a2050552ff19010fcd4c78b"
+  },
+  {
+   "reference": "C17_204.real",
+   "file": "records/circuits/C17_204.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "deca5a0811cd8c7d048e15ddad7e87f30cf1870beef5006aaca52973a0046472"
+  },
+  {
+   "reference": "C7552_205.real",
+   "file": "records/circuits/C7552_205.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "b5322dba3ea63b061e4f3b67623f0252548d976a68a7b6829d1c6d28b923c484"
+  },
+  {
+   "reference": "cpu_control_unit_450.real",
+   "file": "records/circuits/cpu_control_unit_450.real",
+   "check": "exact_sat_intended",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "ff33f766a56eb7f59f3e3b61948920c78f38d40223ea6929e90b04bb39de1519"
+  },
+  {
+   "reference": "4mod5-bdd_287.real",
+   "file": "records/circuits/4mod5-bdd_287.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "fd32e06e8324b7186f1661dc8bfbb94fd4295518582e512a3c062c79a4486fff"
+  },
+  {
+   "reference": "decod24-bdd_294.real",
+   "file": "records/circuits/decod24-bdd_294.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "61160ba3b239dad85faf138d4f2b5b51dd28bd632bd8b6c20693e727cde627e9"
+  },
+  {
+   "reference": "alu_flat_16_384.real",
+   "file": "records/circuits/alu_flat_16_384.real",
+   "check": "exact_sat_intended",
+   "verdict": "UNDECIDED:124",
+   "obligation": "92fb2357c8525d0939a2ebcfb7de0008f68bd0cf7ac130e073d00e47564cfff5"
+  },
+  {
+   "reference": "alu_flat_16_456.real",
+   "file": "records/circuits/alu_flat_16_456.real",
+   "check": "exact_sat_intended",
+   "verdict": "UNDECIDED:124",
+   "obligation": "b5bed1f2b3fda6a71eb84dc7c94ee285c401c7fad12c16792e2f98a36c157bd8"
+  },
+  {
+   "reference": "hwb5_300.real",
+   "file": "records/circuits/hwb5_300.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "db4b7a784984933be2a9d9577e9e09d35ed064e400e4fcd66ad963b7d413fc0f"
+  },
+  {
+   "reference": "hwb5_53.real",
+   "file": "records/circuits/hwb5_53.from_hwb5-33-71.real",
+   "check": "exact",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "74344cf37cd60a7bd87268a43055405f207ecbce6e50b5a3e7929f1237d5fd18"
+  },
+  {
+   "reference": "hwb6_301.real",
+   "file": "records/circuits/hwb6_301.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "7d3f0acbeef5be26d9013f7e0dbb9b64666b0eb9294dc0fe1df4ba546dabb236"
+  },
+  {
+   "reference": "hwb7_59.real",
+   "file": "records/circuits/hwb7_59.real",
+   "check": "exact",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "b1b4814574fe08f4be779b7cd0dbafe7f813efd019345fde17ff1bc0d74a0a4d"
+  },
+  {
+   "reference": "hwb8_113.real",
+   "file": "records/circuits/hwb8_113.real",
+   "check": "exact",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "af0326b61f1d11333e109621cc5cbae8a3c73b58895db3cd67f570dffa6ebbb7"
+  },
+  {
+   "reference": "hwb9_119.real",
+   "file": "records/circuits/hwb9_119.from_hwb09-n9-gc4014-qc12293.real",
+   "check": "exact",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "46c26fdd601d0726fd113701c718338a0a2ea9529cee3dba8bbac4c11d538aa1"
+  },
+  {
+   "reference": "callif_16_342.real",
+   "file": "records/circuits/callif_16_342.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "2a435972b7610d4aeebc90fd4c068ef2d16b7dcf816965a086c47d4a7c9b0c7b"
+  },
+  {
+   "reference": "uncallif_32_343.real",
+   "file": "records/circuits/uncallif_32_343.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "9481105bc9927455fb8ca49dfaa09b9707b8f37390acd25a592a97fd919c9ae6"
+  },
+  {
+   "reference": "mult_stmts_16_464.real",
+   "file": "records/circuits/mult_stmts_16_464.real",
+   "check": "exact_sat",
+   "verdict": "UNDECIDED:124",
+   "obligation": "186b7f79a146921b5626047774e7c09e0df71831eb73e17f6281b8b5d3b05236"
+  },
+  {
+   "reference": "mult_stmts_32_393.real",
+   "file": "records/circuits/mult_stmts_32_393.real",
+   "check": "exact_sat",
+   "verdict": "UNDECIDED:124",
+   "obligation": "4f5d3079245d473ff397c71dc265d8e4183a7e3763ee63905a78fd139621bed9"
+  },
+  {
+   "reference": "nestedif_16_394.real",
+   "file": "records/circuits/nestedif_16_394.real",
+   "check": "exact_sat_intended",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "f5c2a7a6d5cf912963440c84ad7e1af29561e474d8ad3549c40725389175d64f"
+  },
+  {
+   "reference": "nestedif_16_466.real",
+   "file": "records/circuits/nestedif_16_466.real",
+   "check": "exact_sat_intended",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "25f57482d4fce95a19a7ccb34c18d55354c882d35e0c7b81aaaffa94dc0d7e98"
+  },
+  {
+   "reference": "nestedif_16_418.real",
+   "file": "records/circuits/nestedif_16_418.real",
+   "check": "exact_sat_intended",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "993d71688f0fd08f3c54b4b594b8f1c94ec08d7da7eea267e22738e19e47809c"
+  },
+  {
+   "reference": "nestedif_32_395.real",
+   "file": "records/circuits/nestedif_32_395.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "e7cb05f7f1688e6e79ecf8fee25f0d137a274fe3ff0a9777de04aeee0d79dac3"
+  },
+  {
+   "reference": "nestedif_32_467.real",
+   "file": "records/circuits/nestedif_32_467.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "3b221480ef06b9a38f6c4416149fb28b7796f9f6f7d8ad8d72184847b4601605"
+  },
+  {
+   "reference": "nestedif_32_419.real",
+   "file": "records/circuits/nestedif_32_419.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "ee9b915412aa51f2fca06a63b274e6ebf0da605e76a5a83ac4fab0b72904b117"
+  },
+  {
+   "reference": "sf_274.real",
+   "file": "records/circuits/sf_274.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "282ce7b644a1f89aa22776b4d7b9f86847b9612a0940d19d24d4d8d788a5f11b"
+  },
+  {
+   "reference": "simple_alu_32_387.real",
+   "file": "records/circuits/simple_alu_32_387.real",
+   "check": "exact_sat",
+   "verdict": "UNDECIDED:124",
+   "obligation": "cac31064f1122c037fac0186b5888dd68f2d8fdd2b1ac823b587b43fcff7f9a7"
+  },
+  {
+   "reference": "simple_alu_32_459.real",
+   "file": "records/circuits/simple_alu_32_459.real",
+   "check": "exact_sat",
+   "verdict": "UNDECIDED:124",
+   "obligation": "320127ce62560c50dd3ebee73a42903998c92959b2d09788834a43658cab16f3"
+  },
+  {
+   "reference": "simple_alu_16_386.real",
+   "file": "records/circuits/simple_alu_16_386.real",
+   "check": "exact_sat",
+   "verdict": "UNDECIDED:124",
+   "obligation": "58ed792e61841713e7e0f4ae19d56722138898dee9c1e455de88b40ae3780d11"
+  },
+  {
+   "reference": "cnt3-5_179.real",
+   "file": "records/circuits/cnt3-5_179.real",
+   "check": "exact",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "e844e9e94d5450b4d7756bdc336813701dd457d6d25d82098f522e3d00bd0852"
+  },
+  {
+   "reference": "urf1_278.real",
+   "file": "records/cc-by-nc-sa/urf1_278.real",
+   "check": "exact",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "63803ab075a2dbc1ea24f6a609f3a238a780609259717f0065bef9a9669cc2bc"
+  },
+  {
+   "reference": "urf2_277.real",
+   "file": "records/cc-by-nc-sa/urf2_277.real",
+   "check": "exact",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "66028bba666e814992876d1cab68543a3c6fc465763756190856ebcf51aa49d4"
+  },
+  {
+   "reference": "urf3_279.real",
+   "file": "records/cc-by-nc-sa/urf3_279.real",
+   "check": "exact",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "2f269c82ad51290c1073de2efd6cc22aafd4f6d0461274ec11e95f16164f84d2"
+  },
+  {
+   "reference": "urf5_280.real",
+   "file": "records/cc-by-nc-sa/urf5_280.real",
+   "check": "exact",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "28509a6e9fe386cc0aa9b3329b643c1f5d89ed7da1d75c47542c6228bda450c4"
+  },
+  {
+   "reference": "varops_32_471.real",
+   "file": "records/circuits/varops_32_471.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "a72466fb54d85d2e0080827dd2a9a58c985c171c177db79208c91ccf77f23cf6"
+  },
+  {
+   "reference": "varops_16_470.real",
+   "file": "records/circuits/varops_16_470.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "ac11d6592b3b0251a29954676581d18864e652b2c40cc33dde5e97928e09c5d2"
+  },
+  {
+   "reference": "add6_196.real",
+   "file": "records/circuits/add6_196.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "8d774af10b5b38fe7864fa45e302f6c062701ab8b1302010acc096bf5d8202df"
+  },
+  {
+   "reference": "adr4_197.real",
+   "file": "records/circuits/adr4_197.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "8c4475c953804997762f8a4e4e5ea257f64d11e2cc29c55f8ab3b30faedb426f"
+  },
+  {
+   "reference": "alu1_198.real",
+   "file": "records/circuits/alu1_198.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "202f4d842e201f51d973e18a05d0d3094172ed736d3dd9edb5cd1c06ca597df0"
+  },
+  {
+   "reference": "alu2_199.real",
+   "file": "records/circuits/alu2_199.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "f86bf69471ebcf52cc81678e062aa3ef914ac1c45db5ebcfb3a0b34cc484a03a"
+  },
+  {
+   "reference": "alu3_200.real",
+   "file": "records/circuits/alu3_200.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "89c147ebb47dd171555d7e1c7b9877e0c5dd54010d9fa522143bb608f569907b"
+  },
+  {
+   "reference": "alu4_201.real",
+   "file": "records/circuits/alu4_201.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "866f485122b5e4c07a19d9532e174227267c913263237bb7d54ec200e8fbcd1a"
+  },
+  {
+   "reference": "apex2_289.real",
+   "file": "records/circuits/apex2_289.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "0c4ce4b399219083ecdff732ce4a44554c173b4bf29e1f4d15404b5cc80206cb"
+  },
+  {
+   "reference": "apex4_202.real",
+   "file": "records/circuits/apex4_202.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "f09287f2535d0f99a51efe4bdaeaafeff2803a2c4a58cc5c7f97c848992d26eb"
+  },
+  {
+   "reference": "apex5_290.real",
+   "file": "records/circuits/apex5_290.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "30b3e796e9704aa08a4cdd3208bf4177edd8e1113e5fdc9398bfdef8f3b177da"
+  },
+  {
+   "reference": "apla_203.real",
+   "file": "records/circuits/apla_203.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "67b73ffb5e7703d209f79d5ed6caeaa648099c50e5bfb54635b45180f1a75bda"
+  },
+  {
+   "reference": "bw_291.real",
+   "file": "records/circuits/bw_291.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "b2b9394e5e4ad79ad3353eda325a07ffb3e18ef1c291223010601573f30719b2"
+  },
+  {
+   "reference": "clip_206.real",
+   "file": "records/circuits/clip_206.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "168a66a5af8850947197e4410b8c88c4a22866ee66eef5e522af96e24ab693d1"
+  },
+  {
+   "reference": "cm150a_210.real",
+   "file": "records/circuits/cm150a_210.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "8098b5bf5126cc12fc28191e87ae1b03d033885ec13990327a9a731ea63c2e10"
+  },
+  {
+   "reference": "cm151a_211.real",
+   "file": "records/circuits/cm151a_211.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "6c10a52809abd19a1f32e5ff3e8202f63ded0366e9b2da173f1bd81a34bf03fe"
+  },
+  {
+   "reference": "cm152a_212.real",
+   "file": "records/circuits/cm152a_212.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "f584e87be633b019385fe7615a13c9898abc211a34d46159a408796fc15800cb"
+  },
+  {
+   "reference": "cm163a_213.real",
+   "file": "records/circuits/cm163a_213.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "290a0bb90aa6304cfcd805a380e3adbeb670a49059ef61b7cf23dfe8f09f8430"
+  },
+  {
+   "reference": "cm42a_207.real",
+   "file": "records/circuits/cm42a_207.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "b5d90675c7550a4653db89dafedb3ce76da4e8fa8b59ecc402e4cde6ce19a5c2"
+  },
+  {
+   "reference": "cm82a_208.real",
+   "file": "records/circuits/cm82a_208.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "4cb71cfe2e1c5df6b3b7e8b60589f79acd3b8266048080fa3d49f20d19c5873b"
+  },
+  {
+   "reference": "cm85a_209.real",
+   "file": "records/circuits/cm85a_209.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "5a0e6126f5a261ae14fdde6ae56e2c71126ea6b039ffbbe9641e8bf2f7074e66"
+  },
+  {
+   "reference": "cmb_214.real",
+   "file": "records/circuits/cmb_214.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "1f822b1e11bf92b31002fffc04d6616bf90c117ee7d067612d65a50508ed745c"
+  },
+  {
+   "reference": "co14_215.real",
+   "file": "records/circuits/co14_215.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "767149442c56d13d9df4805f9f3a7348fbd4257c0565588bf947e1f3870dbed7"
+  },
+  {
+   "reference": "con1_216.real",
+   "file": "records/circuits/con1_216.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "0fb4c2e12002cf4c9822d805e901158ae52217ff6ab58351316a0316fb82fbd3"
+  },
+  {
+   "reference": "cordic_218.real",
+   "file": "records/circuits/cordic_218.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "61cfd0e908e8b1968d5b4b291d476cd54d7ee70e4739b16f263af2e2a38e91bd"
+  },
+  {
+   "reference": "cps_292.real",
+   "file": "records/circuits/cps_292.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "c8687a33b9d456e4e37d5c1e9716688138c7ade26d78119b83d257229c751506"
+  },
+  {
+   "reference": "cu_219.real",
+   "file": "records/circuits/cu_219.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "9ca15e739a1bc86d9adf1d2964d72e66eef7f00a6bf6ab7c426ba0ab77c0e1ec"
+  },
+  {
+   "reference": "dc1_221.real",
+   "file": "records/circuits/dc1_221.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "991a7cba353ff2dad0692fb42869a935c7aec7267176538ff476bed490f86007"
+  },
+  {
+   "reference": "dc2_222.real",
+   "file": "records/circuits/dc2_222.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "0b9c0c8e4bc7c7725d49a101376ad726c11eaec961901f0bd5c1ef07d4b3147d"
+  },
+  {
+   "reference": "decod_217.real",
+   "file": "records/circuits/decod_217.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "41947e14449005dd60158903f8739cb6cfc4a48aefc04543357d4b8ea0c5abcd"
+  },
+  {
+   "reference": "dist_223.real",
+   "file": "records/circuits/dist_223.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "b75ae53a05bd3927f2f4ef580c3171d2be77b4313334fb30e24edf1952de6ee4"
+  },
+  {
+   "reference": "dk17_224.real",
+   "file": "records/circuits/dk17_224.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "6139f3d157c9737087fbef880f99bad0aa0278754f83006040f3b710fcd128b0"
+  },
+  {
+   "reference": "dk27_225.real",
+   "file": "records/circuits/dk27_225.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "46e9cb8bd51fc693c9c57aeacf7bcf406d438fb14cb89de37e57597f70a078a8"
+  },
+  {
+   "reference": "e64-bdd_295.real",
+   "file": "records/circuits/e64-bdd_295.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "8fdb21c03c37dfc942479f1cd89f2d8355e515a95f2185003ae9dd19690c7113"
+  },
+  {
+   "reference": "ex1010_230.real",
+   "file": "records/circuits/ex1010_230.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "9f1180266403beb7947caa030acc91eeed0612af68be37b8438550cb110f377d"
+  },
+  {
+   "reference": "ex1_226.real",
+   "file": "records/circuits/ex1_226.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "827021ae89d5fd920ee6a915044152bccd0826655e05d7a2064b088c03f18450"
+  },
+  {
+   "reference": "ex2_227.real",
+   "file": "records/circuits/ex2_227.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "4766523cda9170d786336d5bc2c8b93c9bc88bc5395854531531c8034f354305"
+  },
+  {
+   "reference": "ex3_229.real",
+   "file": "records/circuits/ex3_229.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "880275e510e45f31935e4f86b9e3c1fae4506e9c2c55900c4329b82c3977fe41"
+  },
+  {
+   "reference": "ex5p_296.real",
+   "file": "records/circuits/ex5p_296.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "40f78227c3514cb6802886ac3fe95bb84a4b226aa05478d20bdecae8a4639002"
+  },
+  {
+   "reference": "example2_231.real",
+   "file": "records/circuits/example2_231.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "4125c09bfdf0b1138d1a0a6034431acc451e0a03c423667fa08ea9a4694d24c0"
+  },
+  {
+   "reference": "f2_232.real",
+   "file": "records/circuits/f2_232.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "83b44873b8e2e0901771ea39e73c6a83a9974684679244ae950658b794e129a2"
+  },
+  {
+   "reference": "f51m_233.real",
+   "file": "records/circuits/f51m_233.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "ca1280d93820efd53b1c69662bdb0a64341a390d1a6be7c6d280be2660479271"
+  },
+  {
+   "reference": "frg1_234.real",
+   "file": "records/circuits/frg1_234.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "92245ec362b1e687d6430f7b4b1c39de9eb1fb70f8be0b3b7eff51a4ca4b0a03"
+  },
+  {
+   "reference": "frg2_297.real",
+   "file": "records/circuits/frg2_297.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "2c4e509980b13a387324b98a50b322bbc2747f16504ba0e6f6e65b11562309e0"
+  },
+  {
+   "reference": "in0_235.real",
+   "file": "records/circuits/in0_235.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "4c73b6829c7b8168bfa910cb13c5d1c8175f4c6a9ed0ffe40a87663ba21c74a9"
+  },
+  {
+   "reference": "in2_236.real",
+   "file": "records/circuits/in2_236.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "f7aaa258f16e031a4c21f53df5baf249fda9aa67ab574cb8d5078d6efd47b602"
+  },
+  {
+   "reference": "inc_237.real",
+   "file": "records/circuits/inc_237.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "e25719c35038d36a4646679918a496238d8659151e72e983e42e5c5399caf83a"
+  },
+  {
+   "reference": "life_238.real",
+   "file": "records/circuits/life_238.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "08b9066b621208862f852d8f993ede78fc08515a54fcd9f0432da65a9da647cc"
+  },
+  {
+   "reference": "majority_239.real",
+   "file": "records/circuits/majority_239.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "98cd5316c4da7533698418703d9ecd42106d4cfd714efa9466015604debfcde3"
+  },
+  {
+   "reference": "max46_240.real",
+   "file": "records/circuits/max46_240.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "56772b2be1e84f56601cfc57bd27d37a9d4399cb8478541787b400864af77bdd"
+  },
+  {
+   "reference": "mini_alu_305.real",
+   "file": "records/circuits/mini_alu_305.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "fa020b7fde43e4ad4f93a5086cf33410949fc34958367a3269ec5df733c6ddf2"
+  },
+  {
+   "reference": "misex1_241.real",
+   "file": "records/circuits/misex1_241.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "07a427add0a90c3af0e9b8a60969beab59f31e1ac117c5a4bb9990fe65aaef21"
+  },
+  {
+   "reference": "misex3c_244.real",
+   "file": "records/circuits/misex3c_244.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "9eabc3c8137002df59c62bb0516f4662da252ffbb91d0cbb39b4c0d9c15d75d0"
+  },
+  {
+   "reference": "misex3_242.real",
+   "file": "records/circuits/misex3_242.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "394876883b9fd75bdaa631c5399095c5f943831821917e07e9b392495025b79b"
+  },
+  {
+   "reference": "mlp4_245.real",
+   "file": "records/circuits/mlp4_245.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "df5545adb02c96123948629dc3749f27082be10fa23f589c4a6b86466a9ced8b"
+  },
+  {
+   "reference": "mod5adder_306.real",
+   "file": "records/circuits/mod5adder_306.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "5132a9487423ba21389ac3f46c24940c734f5b5ab9899de7d7bfcfc5284884f7"
+  },
+  {
+   "reference": "mux_246.real",
+   "file": "records/circuits/mux_246.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "c9319d98b23197fb30a9a2100a5ffffc9e8473bce32d7ee1e0b2ca4bba18e07b"
+  },
+  {
+   "reference": "parity_247.real",
+   "file": "records/circuits/parity_247.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "e61f479a0830fc370f027f1753c333946948638fc75458f4827f44137e8e0182"
+  },
+  {
+   "reference": "pcler8_248.real",
+   "file": "records/circuits/pcler8_248.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "d05662d9a384dcfb59cc9b2e7431ac579e7aef2ab33430ae7101131f2f0a0899"
+  },
+  {
+   "reference": "pdc_307.real",
+   "file": "records/circuits/pdc_307.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "2f99dddd6ca4f1068dc71cab50cade1144c6dd0e618f5316f67f57707c567bce"
+  },
+  {
+   "reference": "pm1_249.real",
+   "file": "records/circuits/pm1_249.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "e8f7fd0afb9112b9f81851342c4906a642e24f0895cbf4375b010782b6ef5e1f"
+  },
+  {
+   "reference": "radd_250.real",
+   "file": "records/circuits/radd_250.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "c8cafe11d22ed5678aecd5fb629daf0f12356404292a0ed0d45fff7e41e6570e"
+  },
+  {
+   "reference": "rd53_311.real",
+   "file": "records/circuits/rd53_311.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "7ad6f756d2a4f4077ab2da107b4b496c6c39e41789f53af6a0763ac205021a50"
+  },
+  {
+   "reference": "rd73_312.real",
+   "file": "records/circuits/rd73_312.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "320af4cb4189e5243fa4005c9a6519dd17bdb781927a55c0d2bc557b7ca18661"
+  },
+  {
+   "reference": "rd84_253.real",
+   "file": "records/circuits/rd84_253.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "bf997b1ecfcf283951b109aebc41dfc31248c815ddd84fd7291ebb2921d01c09"
+  },
+  {
+   "reference": "rd84_313.real",
+   "file": "records/circuits/rd84_313.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "0613868ac1198a5917485f256336ba68fbce00d06a9701a0a584e7c1a3526f5f"
+  },
+  {
+   "reference": "root_255.real",
+   "file": "records/circuits/root_255.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "d4886ce6f8da85a6e885db39a0c28851d480a35dcef74996831f8739ceeef5bb"
+  },
+  {
+   "reference": "ryy6_256.real",
+   "file": "records/circuits/ryy6_256.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "bf2ac10ef3a07ffbd3100b16a70c5644e0821b3ebe7334751735448fa9da2dfb"
+  },
+  {
+   "reference": "sao2_257.real",
+   "file": "records/circuits/sao2_257.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "cacb1bbfe315cf4df94511fab90446c18fa1e97da2c4ba7e399cddbe9a2dc563"
+  },
+  {
+   "reference": "seq_314.real",
+   "file": "records/circuits/seq_314.real",
+   "check": "exact_sat",
+   "verdict": "UNSAT_EQUAL",
+   "obligation": "25735957861e4757f6bad8af38ecb53406b8119dd3cb578abfe04ccadc0ce20f"
+  },
+  {
+   "reference": "spla_315.real",
+   "file": "records/circuits/spla_315.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "91acd2e311589ca03cfba8731a4a2fd791c182e00ce9247e1fc82a07f2e1414c"
+  },
+  {
+   "reference": "sqn_258.real",
+   "file": "records/circuits/sqn_258.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "77fdc508c26945b13087331540b6926efdb91999662ad70c094d7007aaf9fdc0"
+  },
+  {
+   "reference": "sqr6_259.real",
+   "file": "records/circuits/sqr6_259.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "ab6bdf7d3a7ad6998c203f7c611f84c9db4cda41047dd985de3ef05d9ec9dcfa"
+  },
+  {
+   "reference": "sqrt8_260.real",
+   "file": "records/circuits/sqrt8_260.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "2aca06a7dcaa4fedd0b48488fd11a6d949b33ed638c2e38fb2c6de04999cc33e"
+  },
+  {
+   "reference": "squar5_261.real",
+   "file": "records/circuits/squar5_261.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "4ba408b6ba6055d2d39a0b2fbf7356b55c7f497332af49ea30cf3aa593d9e23a"
+  },
+  {
+   "reference": "sym10_262.real",
+   "file": "records/circuits/sym10_262.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "6dbc6d9e008f425fa27f1bfb8ee33166a85eb9bd6df3e0ec49fea0e2505c5b6f"
+  },
+  {
+   "reference": "sym6_316.real",
+   "file": "records/circuits/sym6_316.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "c36c94ad1286bf963001f97d360ed26cb53bba49cfcd2bdb9d9c4123e07ebf1b"
+  },
+  {
+   "reference": "sym6_145.real",
+   "file": "records/circuits/sym6_145.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "a7873b481b6a242a0fe94ceb67db417f1eff51590693c7097c87262103ba6bca"
+  },
+  {
+   "reference": "sym9_148.real",
+   "file": "records/circuits/sym9_148.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "c3804daff97681baeb80577712bc4d83b21cbf1dc24625ed5341623c8753bc9c"
+  },
+  {
+   "reference": "sym9_147.real",
+   "file": "records/circuits/sym9_147.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "adecf85ce36c287e0404d90b2a14cac6cf9ce3b179c36f54b3dbec457974c94c"
+  },
+  {
+   "reference": "sym9_317.real",
+   "file": "records/circuits/sym9_317.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "6b0e38d21bd1d3707f6f37b57085844047eef8f1c0caa1200e14b02410427214"
+  },
+  {
+   "reference": "table3_264.real",
+   "file": "records/circuits/table3_264.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "79aabc5277d37c9db02dcdf89003f0e0737d297636dede2b59a5ff514b30c549"
+  },
+  {
+   "reference": "tial_265.real",
+   "file": "records/circuits/tial_265.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "d9259f5c8f3b3419b35935a41b2c841cbd710cc7aca4320fa79e213eb72aade9"
+  },
+  {
+   "reference": "wim_266.real",
+   "file": "records/circuits/wim_266.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "8affb8ee52206af69c1d3b70f32ea9155f9d51a08a96da948d688c7318091dbe"
+  },
+  {
+   "reference": "x2_267.real",
+   "file": "records/circuits/x2_267.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "8d8d84b9267357d02c4874aa6a5d1c93c2098ad0a9a07400b4358dc15a82d6c1"
+  },
+  {
+   "reference": "xor5_254.real",
+   "file": "records/circuits/xor5_254.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "91882561d7559214d0c893ede2d4fc5a053f2efedf9fba3ed73b53878c72f341"
+  },
+  {
+   "reference": "z4ml_269.real",
+   "file": "records/circuits/z4ml_269.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "3695a7606d899a7b9017b880a7493e83fb98d3eb01c781afc95220c62936dc2d"
+  },
+  {
+   "reference": "z4_268.real",
+   "file": "records/circuits/z4_268.real",
+   "check": "exact_intended",
+   "verdict": "EQUAL_EVERY_INPUT",
+   "obligation": "16ec3b6c27c0b70c79b7121dec4844b1df79ade6d88fc8c23baf17e976951c1a"
+  }
+ ],
+ "undecided_note": "the 7 UNDECIDED rows hit the 3000 s per-proof timeout while 6 solver processes shared 4 cores; a timeout is never a pass"
+}

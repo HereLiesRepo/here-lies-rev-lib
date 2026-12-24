@@ -1,0 +1,87 @@
+{
+  "schema": "varops32-independent-source-review.v1",
+  "status": "PASS_FOR_PINNED_NEW_BINDING_AND_CANDIDATE_DISPROOF",
+  "reviewer": "/root/paper_consistency_gate",
+  "author_separate": true,
+  "at_utc": "2026-10-23T19:57:29.252827+00:00",
+  "method": "Independent read-only review of proofagent wrapper, primary source, included parser/Tseitin primitives, current pinned REAL structure, source-bound receipts and existing logs. No solvers, DRAT checks, encoders or circuit simulations rerun. Static CNF/model validation and hashing only.",
+  "identity": {
+    "encoder_source_sha256": "a03ad97559a2a9ee1f7829dd1c64a4ba2e238e4a0ca0426503ebbedcd3b0b79f",
+    "encoder_binary_sha256": "8d20ec049db2bcb8e80e4b5fb3efa28615d8be04ed5678ff550258cef359e136",
+    "public_verifier_source_sha256": "3acad2ed2d766091995bdf755174bda6a96152df0ccbaef5314ef4c1dd4aee5b",
+    "solver_sha256": "f428eddedf0c1bb2ccc327532e66cd076d2f6f40521d0d715f334d29aaf142a3",
+    "drat_trim_sha256": "b6974d090765ed6191d94fede7a082e58b5020c655865a27a2ad98214f6a3f74",
+    "primary_source_sha256": "1b72157c1db13e132fc8b3f4653a9298b86c3320b88677b9a3ae4327d0f1bc16",
+    "original_reference_sha256": "2c7a308d75d3168652a48c86f11a8570d9993c268e761852966f0fe1f98002cb",
+    "original_candidate_sha256": "17c53434d460be88afe467de76c1c16cdb88bdda5278bfa7d53bdbaa82ff8efe"
+  },
+  "reviewed_primary_source": {
+    "path": "/workspace/scratch/revlib-paper-repair-20261023/references/revlib-semantics/disputed-primary/varops_250.src",
+    "sha256": "1b72157c1db13e132fc8b3f4653a9298b86c3320b88677b9a3ae4327d0f1bc16",
+    "url": "https://www.revlib.org/doc/func/varops_250.src"
+  },
+  "semantic_checks": [
+    {
+      "source_lines": "source_miter.c:11-19",
+      "result": "Full adder sum=a XOR b XOR carry; carry=(a AND b) OR ((a XOR b) AND carry). Subtraction complements every b bit and initializes carry1, so fixed-width results implement addition/subtraction modulo2^w. Dropping final carry is intentional."
+    },
+    {
+      "source_lines": "source_miter.c:21-36",
+      "result": "The four statements preserve sequential dependence: x1=x+((a OR1) AND y); x2=x1-y; x3=x2+(y-2); output=x3 XOR(y+a), all modulo2^w with bit0 LSB. Constants1 and2, including width1 truncation of2, are correct."
+    },
+    {
+      "source_lines": "source_miter.c:45-65",
+      "result": "Widths1,2,3 use a separate complete unsigned-scalar truth table covering8,64,512 assignments. Each table output bit is fully constrained for every input by an implication clause; one disjunction requires any encoded/table difference. Existing UNSAT+verifiedDRAT supports source arithmetic. Mutant flips one output bit on allzero input; its logged SAT model has inputs1..9 false and satisfies every pinnedCNF clause."
+    },
+    {
+      "source_lines": "source_miter.c:67-85",
+      "result": "Circuit binding requires224 wires,224 input/output labels, no NCV gates, exactly96 free inputs followed by constant1 then127 constant0 wires. Labels xx.0..31,yy.0..31,a.0..31 required at positions0..95 on input and output. Miter compares exactly32 source x outputs with first32 final circuit wires, independent of garbage."
+    },
+    {
+      "source_lines": "replay/verifier/revverify.c:339-381",
+      "result": "Reviewed reused AND/XOR/OR Tseitin clauses and mv_circ gate update. mv_mutant forced0, so no deliberately omitted XOR clause. Included parser and circuit encoder are reused public machinery, not independent implementations."
+    }
+  ],
+  "pinned_input_structure": {
+    "reference_gates": 1305,
+    "candidate_gates": 93,
+    "gate_family": "All actual gates are properly arity-labelled MCT with distinct declared operands and at most64 controls.",
+    "validation": "Both exact REAL files have one complete BEGIN/END body, unique short224 variable names, exact224-wide input/output vectors, correct96 free+128 fixed constants, no NUL and no trailing gates. This bounds the review despite the inherited parser being permissive for arbitrary malformed files."
+  },
+  "artifact_validation": {
+    "summary": "/workspace/scratch/revlib-paper-repair-20261023/control/varops32-reviewed-artifacts.json",
+    "summary_sha256": "0dba60dbadb5be0368928d40efaedc1184a9f2328e1dba539543476c33bbb34b",
+    "checked": "All8 identity hashes match exact current wrapper/binary/included verifier/solver/checker/primarysource/reference/candidate bytes. Each individual receipt equals results.json entry. All5 CNF and all5 emitted proof-file hashes/lengths match; all14 stage log hashes match. Each CNF has exact declared clause count, valid variable ranges and terminated clauses. Existing4DRAT logs contain s VERIFIED with exit0; control1/2/3 and reference solver exits20. Mutant solver exits10 and its model was checked against every CNF clause.",
+    "mutant_caveat": "mutant3.drat is a solver-emitted file from a SAT run, not a verified UNSAT certificate; only its identity is recorded.",
+    "native": "Existing build receipt light normal1thread256MiB12.5s33MBexit0. Existing proof run normal1thread1024MiB nice15,142squeue,8.6swall66MB; no wall timeout."
+  },
+  "candidate_disproof": {
+    "input_scope": "All96 free inputs zero; fixed ancillary wire96 is1 and all other fixed wires0. This is not an all-zero224-wire input.",
+    "source_evaluation": "x0+0-0+(0-2) XOR(0+0) modulo2^32 =4294967294.",
+    "reference_x": 4294967294,
+    "candidate_x": 0,
+    "evidence": "Existing canonical-classification full input/output witness decoded LSB-first; reconstructed public-simulator stdout matches its confirmation hash. Exact original circuit hashes agree across disproof and source-proof receipts. Reference source equivalence is additionally backed by the verified UNSAT miter for every96-free-input assignment.",
+    "disproof_receipt": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-primary-disproof.json",
+    "disproof_sha256": "bc0cf5d98a491b9c7de4eb607b5603a6d59e577a1d7233f066713147104352e9"
+  },
+  "reviewed_artifact_hashes": {
+    "proof-search/independent-closure/varops32-source-sat/source_miter.c": "a03ad97559a2a9ee1f7829dd1c64a4ba2e238e4a0ca0426503ebbedcd3b0b79f",
+    "proof-search/independent-closure/varops32-source-sat/build.json": "2e9637b4e8035ec3c700179390ba5f72e535f4081a63ccf1e1df115726ffa13e",
+    "proof-search/independent-closure/varops32-source-sat/results.json": "2195b499eeee0ba32cf17034a38934624c2ef8d16073d1d641c0828b460b2f00",
+    "proof-search/independent-closure/varops32-source-sat/reference.receipt.json": "26c6749a3006e55de49f39fe603608cb845ea41e6e6408ad4f0ce1f2bdc14d47",
+    "proof-search/independent-closure/varops32-source-sat/native-gate.log": "b10284da14400ca3d01adca97fc678d82d05b6a0733de4b2fba1829baa50a3b8",
+    "proof-search/independent-closure/varops32-primary-disproof.json": "bc0cf5d98a491b9c7de4eb607b5603a6d59e577a1d7233f066713147104352e9",
+    "proof-search/independent-closure/canonical-classification.json": "27803130210ce79f4785aaaf4f0b6c7436f0c9f305831a2a0ccee2bbdcc82df8",
+    "proof-search/independent-closure/canonical-confirmation.json": "838b14f05c4f87c8d6efaafc8b1f65a3d697a69087a74cd89259cf47f9bd5fa7"
+  },
+  "limitations": [
+    "This is a newly disclosed32-bit positional/LSB-first source binding, proved against the original reference; not a historical-author-intent claim.",
+    "The wrapper hardcodes these four arithmetic statements; it is not a general SyReC parser.",
+    "Parser and circuit/Tseitin primitives are reused. Review independence is from the proofagent author, not a claim of an independent circuit encoder.",
+    "The inherited parser is not a fail-closed general-purpose parser for adversarial arbitrary inputs; admission here binds exact well-formed file hashes and structural checks.",
+    "The source proof compares only source x outputs; it does not assert preservation/restoration of y,a or all ancillary outputs.",
+    "This validates a candidate disproof and permits factual paper reporting. It does not repair this circuit or discharge the underlying52 functional repair obligations.",
+    "No product files or native scope changed. Exact artifact retention and source-bound reproduction remain integration obligations."
+  ],
+  "integration_recommendation": "Admit the reviewed source/receipt as evidence of the new explicit source binding and candidate disproof, with the stated shared-encoder and32-output scope. Keep candidate functional repair open; never label the entire portfolio repaired based on corrected paper claims."
+}

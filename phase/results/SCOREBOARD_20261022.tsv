@@ -1,0 +1,38 @@
+# Richard (Witchcraft(TM)) on the T-count suite, 2026-10-22, full unitary
+# pathverify = the proof; phaseverify = exhaustive up to 12 qubits, AGREES_ON_SAMPLE = 4 sampled
+# columns (evidence, not proof), TOO_WIDE = not attempted. Records against phase/PUBLISHED.tsv: 0. Complete: every circuit
+# in PUBLISHED.tsv plus fprenorm, qft_4, grover_5.
+circuit	qubits	T_orig	baseline_fold	first	parallax	ours	CNOT_ours	pathverify	phaseverify	secs	note
+adder_8	24	399	215	207	207	207	603	EQUAL	TOO_WIDE	3	
+barenco_tof_3	5	28	20	16	16	16	24	EQUAL	EQUAL	0	
+barenco_tof_4	7	56	28	24	24	24	48	EQUAL	EQUAL	1	
+barenco_tof_5	9	84	40	32	32	32	72	EQUAL	EQUAL	1	
+barenco_tof_10	19	224	100	72	72	72	192	EQUAL	AGREES_ON_SAMPLE	1	
+tof_3	5	21	15	15	15	15	18	EQUAL	EQUAL	0	
+tof_4	7	35	23	23	23	23	30	EQUAL	EQUAL	1	
+tof_5	9	49	31	31	31	31	42	EQUAL	EQUAL	0	
+tof_10	19	119	71	71	71	71	102	EQUAL	AGREES_ON_SAMPLE	1	
+csla_mux_3	15	70	64	43	42	42	720	EQUAL	AGREES_ON_SAMPLE	0	
+csum_mux_9	30	196	84	78	78	78	706	EQUAL	TOO_WIDE	12	
+cycle_17_3	35	4529	2717	1818	1821	1818	4119	EQUAL	TOO_WIDE	15	
+gf2^4_mult	12	112	68	50	50	50	575	EQUAL	EQUAL	6	best proven: 49 (CNOT 747), another Witchcraft setting, pathverify and phaseverify EQUAL; the row is the default run
+gf2^5_mult	15	175	115	87	84	84	1454	EQUAL	AGREES_ON_SAMPLE	46	
+gf2^6_mult	18	252	150	124	126	124	2557	EQUAL	AGREES_ON_SAMPLE	265	
+gf2^7_mult	21	343	217	186	184	184	3820	EQUAL	TOO_WIDE	1276	
+gf2^8_mult	24	448	264	224	226	224	18363	EQUAL	TOO_WIDE	-	rerun on a smaller budget (the full setting ran past 3000 s)
+ham15-low	17	161	113	94	94	94	262	EQUAL	AGREES_ON_SAMPLE	1	
+ham15-med	17	574	372	222	222	222	652	EQUAL	AGREES_ON_SAMPLE	1	
+ham15-high	20	2457	1565	980	980	980	2245	EQUAL	AGREES_ON_SAMPLE	4	
+hwb6	7	105	81	74	74	74	152	EQUAL	EQUAL	1	
+hwb8	12	5887	4351	3560	3563	3559	8557	EQUAL	NOT RUN (exhaustive check too slow)	-	rerun on a smaller budget (the full setting ran past 3000 s)
+mod_mult_55	9	49	35	26	20	20	150	EQUAL	EQUAL	0	
+mod_red_21	11	119	73	73	73	73	105	EQUAL	EQUAL	0	
+mod5_4	5	28	16	16	16	16	28	EQUAL	EQUAL	1	
+qcla_adder_10	36	238	162	141	141	141	649	EQUAL	TOO_WIDE	17	
+qcla_com_7	24	203	95	95	95	95	186	EQUAL	TOO_WIDE	3	
+qcla_mod_7	26	413	237	221	221	221	804	EQUAL	TOO_WIDE	6	
+rc_adder_6	14	77	47	47	47	47	93	EQUAL	AGREES_ON_SAMPLE	1	
+vbe_adder_3	10	70	24	24	24	24	70	EQUAL	EQUAL	1	
+fprenorm	10	112	94	94	94	94	121	EQUAL	EQUAL	1	
+qft_4	5	69	67	66	66	66	78	EQUAL	EQUAL	1	
+grover_5	9	336	216	166	166	166	288	EQUAL	EQUAL	2	

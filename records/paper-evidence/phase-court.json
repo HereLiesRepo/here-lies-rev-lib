@@ -1,0 +1,229 @@
+{
+  "schema": "revlib-phase-court-receipt.v1",
+  "source_repository": "https://github.com/HereLiesRepo/HereLiesRevLib",
+  "source_commit": "80747d3ffb1b3edec7e039d38635dfe39fe091ac",
+  "execution_date_utc": "2026-10-23",
+  "command": "make -j1 -f phase/Makefile.phase proof",
+  "isolation": "Fresh git archive of the delivered commit in an isolated scratch build directory. Product repository and candidate evidence tree were not modified. Integrator confirmed no duplicate court before execution.",
+  "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+  "compiler_flags": "-std=c11 -O2 -Wall -Wextra; phaseverify also -D_POSIX_C_SOURCE=200809L; UB control -std=c11 -O1 -fsanitize=undefined -fno-sanitize-recover=all -D_POSIX_C_SOURCE=200809L",
+  "resource_gate": {
+    "class": "light",
+    "priority": "normal",
+    "requested_threads": 1,
+    "make_jobs": 1,
+    "reservation_megabytes": 1024,
+    "virtual_memory_limit_bytes": 1073741824,
+    "reported_cpu_set": "0-4",
+    "queue_wait_seconds": 0.0,
+    "wall_seconds": 5.4,
+    "peak_rss_megabytes": 42,
+    "wall_timeout_seconds": null
+  },
+  "exit_code": 0,
+  "result": "PASS",
+  "delivered_parser_receipt": {
+    "job": "HLRL-PHASE-PARSER-STRUCTURE-REPAIR-20261023",
+    "attempt": "land-db2ace4a30b2ce85",
+    "outcome": "DELIVERED",
+    "commit": "80747d3ffb1b3edec7e039d38635dfe39fe091ac",
+    "receipt_sha256": "84430ba48fd3f971589bda8c494c21cd76e914748b539f526196d6f353451d5c",
+    "acceptance_clauses_passed": 5
+  },
+  "checks": {
+    "pathverify_selftests": "PASS",
+    "phaseverify_selftests": "PASS",
+    "shared_control_fixtures": "PASS",
+    "undefined_behavior_control": "PASS",
+    "parser_structural_controls": {
+      "result": "PASS",
+      "malformed_files_per_checker": 30,
+      "checkers": [
+        "pathverify",
+        "phaseverify"
+      ],
+      "negative_scope": [
+        "missing BEGIN or END; gates before/after body",
+        "nested or duplicate body markers; extra marker operands",
+        "duplicate/misplaced declarations and duplicate/unknown names",
+        "unsupported declaration/gate and trailing text",
+        "overlong names/lines and token overflow",
+        "NUL in header, body, after END at EOF, or comment"
+      ],
+      "positive_scope": [
+        "comments, commas, CRLF and final END without newline",
+        "empty .i/.o metadata",
+        "default comparison detects phase on a wire omitted from .i/.o",
+        "explicit --zero-ancillas mode permits that control on its restricted input subspace"
+      ]
+    },
+    "gf_records": [
+      {
+        "n": 7,
+        "arbitrary_wires": 21,
+        "T_count": 103,
+        "reference_path": "phase/records/gf2_7_mult.qc",
+        "reference_sha256": "e67ac1b4b5d249a89e20d57fdaff5f5b40192c9a5f31a76acccbbd938e91856c",
+        "candidate_path": "phase/records/gf2_7_mult.103t.qc",
+        "candidate_sha256": "6414615698ef661e6c2bc9f58cf9afa21b91f42ff22b75f4b42cfec36449d40e",
+        "pathverify_reference_equivalence": "EQUAL",
+        "first_T_deleted_control": "NOT_EQUAL",
+        "scope": "Default equivalence on every declared input/output wire; no --zero-ancillas option and no ignored outputs. Equality is up to one global phase."
+      },
+      {
+        "n": 8,
+        "arbitrary_wires": 24,
+        "T_count": 113,
+        "reference_path": "phase/records/gf2_8_mult.qc",
+        "reference_sha256": "dd76f74551df269b7b1274b405105d353d82ba67a75930c1dc35ca8c41c6a4a6",
+        "candidate_path": "phase/records/gf2_8_mult.113t.qc",
+        "candidate_sha256": "8d66cf31d4dca0cf60fe9fd39b88ccb3ed6c29b01d4528843b1e03a1bb78b866",
+        "pathverify_reference_equivalence": "EQUAL",
+        "first_T_deleted_control": "NOT_EQUAL",
+        "scope": "Default equivalence on every declared input/output wire; no --zero-ancillas option and no ignored outputs. Equality is up to one global phase."
+      },
+      {
+        "n": 9,
+        "arbitrary_wires": 27,
+        "T_count": 139,
+        "reference_path": "phase/records/gf2_9_mult.qc",
+        "reference_sha256": "259918a7b607a31d7273c020ecaf995604da596d16d211a4b0bf6b76ce5e65f2",
+        "candidate_path": "phase/records/gf2_9_mult.139t.qc",
+        "candidate_sha256": "de7d260f7b3c3adae0c64778dc69978dfed14416417ca2adf51c98605f83d338",
+        "pathverify_reference_equivalence": "EQUAL",
+        "first_T_deleted_control": "NOT_EQUAL",
+        "scope": "Default equivalence on every declared input/output wire; no --zero-ancillas option and no ignored outputs. Equality is up to one global phase."
+      },
+      {
+        "n": 10,
+        "arbitrary_wires": 30,
+        "T_count": 177,
+        "reference_path": "phase/records/gf2_10_mult.qc",
+        "reference_sha256": "b9831bb0a11e6658ac44f7ebed97198d4f8b88c9f421c09e0839aeb102df8ae6",
+        "candidate_path": "phase/records/gf2_10_mult.177t.qc",
+        "candidate_sha256": "161875bd40995221ae48b962afabae418cc1307071db0d6f7472141f90f53862",
+        "pathverify_reference_equivalence": "EQUAL",
+        "first_T_deleted_control": "NOT_EQUAL",
+        "scope": "Default equivalence on every declared input/output wire; no --zero-ancillas option and no ignored outputs. Equality is up to one global phase."
+      }
+    ]
+  },
+  "scope": "The four GF records are checked by pathverify on all3n arbitrary wires, modulo global phase. phaseverify checks separate shared fixtures and parser controls, not all four large GF records. Nonlinear-output fixture and its planted deletion are checked by pathverify and classical permutation checks. No Feynver, QCEC, upstream optimization or classical portfolio replay was repeated.",
+  "limitations": [
+    "This receipt establishes the stated phase court only; it is not a whole-paper or whole-portfolio PASS.",
+    "Both phase provers remain trusted C implementations; this is source-bound reproduction, not an independent verifier design.",
+    "The Makefile filters individual equality output; no fresh w^0 global-phase value is asserted by this receipt.",
+    "The original paper job and52 functional repair obligations are unaffected by this phase-only evidence refresh."
+  ],
+  "input_stability": "All prior control and GF reference/candidate hashes are unchanged from the preceding public phase receipt; only the delivered parser sources, parser court script and Makefile source binding change.",
+  "raw_log": "phase-court.log",
+  "raw_log_sha256": "2ab35d372ee279aa568f993a122f59c04f6694cbb82800a1f8802850175aa244",
+  "source_manifest": "phase-court-sources.sha256",
+  "source_manifest_sha256": "2d115500df275b0e3664bcd9b4b418f269b790a9071ad9c224de25ddf72a0cbd",
+  "binary_manifest": "phase-court-binaries.sha256",
+  "binary_manifest_sha256": "193445eeef8ad29aabe4f462b453a1a3d5399ae2b02b9d2dcfcb6460b0920c79",
+  "source_files": [
+    {
+      "path": "phase/Makefile.phase",
+      "sha256": "3b4f30d7c12126645982daaa8e31a3a061f69b1938392dabe4b298c6fe7bcab3"
+    },
+    {
+      "path": "phase/controls/allegedly_control.out.qc",
+      "sha256": "af5b3aceea7573b928b253c72c6ed1ad713f27d9f45534080d5d0d431da9690f"
+    },
+    {
+      "path": "phase/controls/allegedly_control.qc",
+      "sha256": "7654a85a3fe3665995353f2a8ec4d67fd3aac413ce7b0b9183d2d371bace6724"
+    },
+    {
+      "path": "phase/controls/nonlinear_output_control.out.qc",
+      "sha256": "fb6a2e88abe8d941724806da5a9aea9c76361f9111e3006333b4f5c96bc5d963"
+    },
+    {
+      "path": "phase/controls/nonlinear_output_control.qc",
+      "sha256": "7217aeb6c56dfa5a483a2cdd85ea948347ed192f94d8513da57f1fff473b4afb"
+    },
+    {
+      "path": "phase/controls/wide_inputs.qc",
+      "sha256": "8f770704a9eb9a46c850257d27b498b5cc43698760473a5fca71b93a05495ede"
+    },
+    {
+      "path": "phase/controls/zero_ancilla_guess_control.out.qc",
+      "sha256": "4c7a22df4c871ac65e8fbe8ab82627d91ce92935884b0c6a51301eba637968ea"
+    },
+    {
+      "path": "phase/controls/zero_ancilla_guess_control.qc",
+      "sha256": "50c195424f929e44514d406bc4ac38e49c1d46bea3430106eab2a05ffc14f8c8"
+    },
+    {
+      "path": "phase/records/RECORDS.tsv",
+      "sha256": "a510f6c76b893f6ab85416ee51122288ff65727e0a3e1218ccaaf9cb28f63c0d"
+    },
+    {
+      "path": "phase/records/gf2_10_mult.177t.qc",
+      "sha256": "161875bd40995221ae48b962afabae418cc1307071db0d6f7472141f90f53862"
+    },
+    {
+      "path": "phase/records/gf2_10_mult.qc",
+      "sha256": "b9831bb0a11e6658ac44f7ebed97198d4f8b88c9f421c09e0839aeb102df8ae6"
+    },
+    {
+      "path": "phase/records/gf2_7_mult.103t.qc",
+      "sha256": "6414615698ef661e6c2bc9f58cf9afa21b91f42ff22b75f4b42cfec36449d40e"
+    },
+    {
+      "path": "phase/records/gf2_7_mult.qc",
+      "sha256": "e67ac1b4b5d249a89e20d57fdaff5f5b40192c9a5f31a76acccbbd938e91856c"
+    },
+    {
+      "path": "phase/records/gf2_8_mult.113t.qc",
+      "sha256": "8d66cf31d4dca0cf60fe9fd39b88ccb3ed6c29b01d4528843b1e03a1bb78b866"
+    },
+    {
+      "path": "phase/records/gf2_8_mult.qc",
+      "sha256": "dd76f74551df269b7b1274b405105d353d82ba67a75930c1dc35ca8c41c6a4a6"
+    },
+    {
+      "path": "phase/records/gf2_9_mult.139t.qc",
+      "sha256": "de7d260f7b3c3adae0c64778dc69978dfed14416417ca2adf51c98605f83d338"
+    },
+    {
+      "path": "phase/records/gf2_9_mult.qc",
+      "sha256": "259918a7b607a31d7273c020ecaf995604da596d16d211a4b0bf6b76ce5e65f2"
+    },
+    {
+      "path": "verifier/pathverify.c",
+      "sha256": "cdeaf79867213cfb1589a1f184a26069bcf4baf08bc79c1130298369feff4b63"
+    },
+    {
+      "path": "verifier/phaseverify.c",
+      "sha256": "0f31a0ba97b5fef0fe482d2d64dcfcd46fa448c710f2fefc12dd892a3e97b332"
+    },
+    {
+      "path": "verifier/revverify.c",
+      "sha256": "3acad2ed2d766091995bdf755174bda6a96152df0ccbaef5314ef4c1dd4aee5b"
+    },
+    {
+      "path": "verifier/test_phase_parser.sh",
+      "sha256": "c1cd31147a5c53f57d4d8eeeda8df19d248d0d4be8924ff81e44860ad96fd2c2"
+    }
+  ],
+  "built_binaries": [
+    {
+      "path": "phase/.build/pathverify",
+      "sha256": "0af5233cf622c7713a3dfe0b5284bd2d5b388a8199ce31da1b492cfd822f8012"
+    },
+    {
+      "path": "phase/.build/phaseverify",
+      "sha256": "0a66991f2dca17fe5c8703bd63172bebf2fb3718defe62bb40bc756836c0ebce"
+    },
+    {
+      "path": "phase/.build/revverify",
+      "sha256": "4a45a6f60ce4149e73c3240cfaaf196660aaaab5d74487a777ce4845a1d2d3ea"
+    },
+    {
+      "path": "phase/.build/phaseverify_ub",
+      "sha256": "82befef17db16a52a1bb06bb8ee0539604910776cb4ea03a183892c8819e73b0"
+    }
+  ]
+}

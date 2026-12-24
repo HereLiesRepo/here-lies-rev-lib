@@ -1,12 +1,14 @@
 # HereLiesRevLib
 
-Every circuit in [RevLib](https://www.revlib.org) (Bremen), re-optimized under its own rules: same lines, same gate
-library (MCT, NCT, MCT+P, MCF, MCT+MCF, NCV), same quantum-cost table (RevKit). A circuit counts as beaten only when
-our rewrite **dominates** it: gates ≤ and quantum cost ≤, one strictly.
+Circuits from [RevLib](https://www.revlib.org) (Bremen), re-optimized under the documented comparison rules: same lines, same gate
+library (MCT, NCT, MCT+P, MCF, MCT+MCF, NCV), same quantum-cost table (RevKit). A record counts when its **quantum cost
+is strictly lower** than the published bar. Gate count is not part of that rule: 42 of the 130 records use more gates than
+the RevLib file they beat. (Until 2026-12-22 this paragraph said a win also needs no more gates; that is the rule of the
+historical tally below, not of the records.)
 
 **[RELEASE.nfo](RELEASE.nfo)**: the release notes, the State of the RevLib Address and the hour-by-hour clock (what the owner asked, what ran on its own).
 
-## Tally (`results/score.sh`, 2026-10-20; a snapshot from before tonight's 26 withdrawals, which it still counts)
+## Historical tally (`results/score.sh`, 2026-10-20; predates later withdrawals)
 
 | | circuits | beaten | exact | sampled |
 |---|---|---|---|---|
@@ -17,36 +19,58 @@ our rewrite **dominates** it: gates ≤ and quantum cost ≤, one strictly.
 - **sampled**: equal on 1,048,576 random assignments. Evidence, not proof; listed apart and never mixed in.
 - Six circuit files have no row in RevLib's table, so no library and no record: excluded.
 
-## Below the best published circuit: 183 records (records/)
+<!-- release-scope:start
+audited=182
+literal_compatible=86
+source_reconciled=44
+required_output_failures=52
+potentially_retainable=130
+completed=130
+pending=0
+publication=released
+release-scope:end -->
+## Current audited scope: 130 source-bound completed comparisons
 
-Against every published circuit we collected (RevLib, the reversiblebenchmarks.github.io best-known collection, and
-Lee et al. 2021), in RevLib's own cost table and RevLib's own gate library for that file, proven on every input. Full
-list and caveats: [records/README.md](records/README.md), generated from records/RECORDS.tsv. Highlights:
+> **Corrected release:** all 130 retained rows have complete source-bound proof obligations. The 52 failed candidates are withdrawn and remain preserved as circuit-repair obligations.
 
-| function | lines | best published | ours | how |
-|---|---|---|---|---|
-| cordic | 25 | 349,522 (RevLib) | **1,778** | rebuilt (23-input truth table) |
-| 9symml | 10 | 14,193 (RevLib) | **176** | rebuilt: Holy Water |
-| z4ml | 11 | 642 (RevLib) | **81** | rebuilt |
-| cm85a | 14 | 2,252 (RevLib) | **416** | rebuilt |
-| sqn | 10 | 2,122 (RevLib) | **328** | rebuilt |
-| sym9 | 10 | 2,077 (Maslov collection) | **176** | rebuilt: Holy Water |
-| sym6 | 7 | 224 (Maslov collection) | **90** | rebuilt |
-| add6 | 19 | 6,455 (RevLib) | **499** | rebuilt |
-| rd84 | 12 | 2,749 (RevLib) | **358** | rebuilt |
-| clip | 14 | 6,731 (RevLib) | **899** | rebuilt |
-| apex4 | 28 | 237,963 (RevLib) | **56,230** | rebuilt |
-| hwb7 | 7 | 1,847 (Maslov collection) | **1,539** | optimized |
-| hwb8 | 8 | 5,136 (Maslov collection) | **4,451** | optimized |
-| urf1 | 9 | 11,646 (Lee et al. 2021) | **10,979** | optimized |
-| urf2 | 8 | 4,538 (Lee et al. 2021) | **4,189** | optimized |
-| urf3 | 10 | 30,065 (Lee et al. 2021) | **28,671** | optimized |
+The specification audit covers all 182 rows that were previously claimed. It retains 86 literal-compatible and 44 source-reconciled rows as potential results, and withdraws 52 candidates with concrete required-output failures. The failed bytes, their earlier selected-mask acceptance, and the counterexamples remain in the repair ledger. [PAPER.md](PAPER.md) states each comparison contract and limitation; [records/README.md](records/README.md) is generated from the byte-bound disposition ledger.
 
-Every circuit here came out of **Witchcraft(TM)**, our own optimizer and compiler toolchain, built in-house with no
-outside libraries. Witchcraft is not in this repository and its recipe is not described here. What this repository does
-publish is everything you need to check us: every circuit, every proof, and a verifier small enough to read in one
-sitting. "Rebuilt" means Witchcraft generated the circuit from the function's truth table; "optimized" means it
-started from the published circuit. Runs continue; numbers only go down, except the 26 we took back (see records/README.md).
+The earlier 182-row and 45.2% aggregate claims are withdrawn. For the corrected 130-row scope, collected baseline cost falls from 2,727,773 to 1,609,456, a 41.0% reduction under the stated contracts and cost table. The repository still preserves the historical acceptance so that the corrected paper does not erase the underlying circuit-repair obligations.
+
+### Repaired since: 39 of the 52 withdrawn circuits
+
+<!-- repaired-scope:start
+repaired=39
+repaired-scope:end -->
+39 of the 52 withdrawn candidates have been replaced by new circuits that meet the requirement the old ones failed. They
+are in [records/repaired/](records/repaired/), listed in [records/REPAIRED.tsv](records/REPAIRED.tsv), with one proof row
+each in [records/REPAIRED_PROOFS.tsv](records/REPAIRED_PROOFS.tsv): RevLib's original against ours, ignoring a line only
+when the original's own `.garbage` string marks it. 38 are checked DRAT certificates and one (`cpu_pc_427`) is exhaustive.
+They are **not** added to the 130, which stays the audited scope of the paper. The other 13 have no complete proof and
+are not claimed. The withdrawn files stay in `records/circuits/` as they were. Headers and comments in the repaired files
+are RevLib's; the gates are ours.
+
+## Checking it yourself
+
+`make check` needs a C compiler and a shell: it recounts every claimed circuit, binds it to its proof row, and shows that
+each gate can fail. `make replay REVLIB=DIR SAT=SOLVER DRAT=DRAT_TRIM` proves every claimed row again from RevLib's own files.
+
+### Four GF multipliers against six current Feynman strategies
+
+On the same all-wire Clifford+T inputs, all six measured Feynman strategies (`-O2`, `-O3`, `-O4`, `-apf`, `-qpf`, `-ppf`) returned the same T counts: 217, 264, 351 and 410 for GF(2^7) through GF(2^10). The release circuits use 103, 113, 139 and 177 T gates, a 57.2% reduction in the four-circuit sum. Public path-sum and upstream Feynman-verifier receipts establish equality with global phase retained; first-T-deletion controls do not pass as equal.
+
+| n | ours | Feynman, each measured strategy | AlphaTensor-Quantum, no gadgets |
+|---:|---:|---:|---:|
+| 7 | **103** | 217 | 104 |
+| 8 | **113** | 264 | 123 |
+| 9 | **139** | 351 | 161 |
+| 10 | **177** | 410 | 196 |
+
+The exact build pin, compatibility patch, inputs, outputs, hashes, counts and portable replay commands are in [records/paper-evidence/feynman-current/](records/paper-evidence/feynman-current/). The separate [Feynman verifier bundle](records/paper-evidence/feynver/) preserves its four positive comparisons and the reported control outcomes.
+
+The optimized candidates were produced with **Witchcraft(TM)**, our private optimizer and compiler toolchain. Upstream seed decompositions and circuit sources are credited in the paper. Witchcraft is not in this repository and its recipe is not described here. What this repository does
+publish includes the circuits, verdict ledgers, verifier and replay commands. Historical verdicts are not retained proof certificates; current evidence and limitations are in [PAPER.md](PAPER.md) and [records/paper-evidence/](records/paper-evidence/). "Rebuilt" means Witchcraft generated the circuit from the function's truth table; "optimized" means it
+started from the published circuit. The claim list can shrink when verification or a literature comparison defeats a row; the current paper records 28 withdrawals, including the QC18 decoder in Jung et al. (CP 2024).
 
 Prior work we build on, credited (the papers are theirs; the selection, the engineering and the records are ours):
 Bernasconi, Berti, Ciriani, Del Corso & Fulginiti, IEEE TCAD 42(6), 2023 (doi:10.1109/TCAD.2022.3213214); Keren, Levin &
@@ -85,29 +109,25 @@ All named by the owner. All of them live in Witchcraft(TM). How they work is our
   AlphaTensor-Quantum's no-gadget 104, 123, 161 and 196, built from AlphaTensor-Quantum's own small-field decompositions (credit theirs), proven
   EQUAL ([phase/records/](phase/records/RECORDS.tsv)). Richard still has 0; a different spell did these.
 
-All 22 are named by the owner (the full list is in the paper).
+The paper lists 21 named techniques plus Witchcraft(TM), the toolchain; all names were chosen by the owner.
 
 ## What this is NOT (read before quoting it)
 
-RevLib's table is from around 2010–2012. Later papers beat many of its entries, so **beating RevLib's table is not a
-world record**. Checked so far: mini_alu qc 16 and the 4-bit exact quantum-cost minima (Szyprowski & Kerntopf,
-arXiv:1105.5831), urf1 16,619 and urf2 6,600 (arXiv:1004.1697). Ours: mini_alu 26, urf1 16,658, urf2 6,963. Those
-RevLib-start numbers are not records; starting from Lee et al.'s circuits instead, urf1/2/3/5 are (see above).
+RevLib collects realizations from multiple publication years. Later papers beat many listed circuits, so **beating a RevLib table entry does not establish a world record**. Szyprowski and Kerntopf (arXiv:1105.5831) report mini-alu QC16 and Modulo10Counter QC21 using optimized decompositions; matching their cost conventions requires care. Our QC26 and QC25 candidates are unclaimed. CP 2024 Figure 11 gives a same-embedding QC18 decoder, so our QC19 is also withdrawn. The current comparisons against collected equivalent files, including Lee-derived urf1/2/3/5, are scoped in [PAPER.md](PAPER.md); no exhaustive literature-ranking claim is made.
 
-## Proven optimal (complete exact search, `proofs/mitm_receipts.txt`)
+## Historical exact-search reports (`proofs/mitm_receipts.txt`)
 
-| circuit | library | RevLib qc | proven optimum |
+| circuit | library | RevLib qc | reported optimum |
 |---|---|---|---|
 | toffoli_double_4 | MCT | 10 | **7** |
 | rd32-v1_68 | MCT | 13 | **10** |
 | rd32-v1_69 | MCT+P | 9 | 9 (RevLib's is already optimal) |
 
-Each receipt prints states, cap, inserted, re-costed, duplicate and dropped states; OPTIMAL is printed only when no
-cheaper circuit can lie outside the range the search fully covered.
+The three retained lines report OPTIMAL and a searched cost bound. They do not contain the full state census or an independently replayable completeness certificate, so these are historical search reports, not independently established optimality proofs.
 
 ## RevLib best-per-function realizations we beat exactly
 
-Snapshot of `results/score.tsv` before tonight's withdrawals; the seven files withdrawn for the checker defect
+Snapshot of `results/score.tsv` before the later withdrawals; the seven files withdrawn for the checker defect
 (hwb7_302, hwb8_303, hwb9_304, cycle10_293, plus63mod4096_309, plus63mod8192_310, plus127mod8192_308) are removed.
 Some rows here beat RevLib's own circuit but are not records (4gt10, mod10, urf6, mini_alu); records/README.md is the record list.
 
@@ -153,3 +173,5 @@ Some rows here beat RevLib's own circuit but are not records (4gt10, mod10, urf6
 
 Tools: our optimizer (private). The checking is public: `verifier/revverify.c` and `tools/verify_all.sh` re-check every record.
 Credit: RevLib, R. Wille, D. Große, L. Teuber, G. W. Dueck, R. Drechsler (ISMVL 2008).
+
+Current paper consistency: `make -f Makefile.paper proof`. Third-party data and software notices are in [licenses/](licenses/); credits and precise verification limits are in [PAPER.md](PAPER.md).

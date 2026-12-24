@@ -1,0 +1,3710 @@
+{
+  "title": "Measured current Feynman strategies on four public GF full-unitary inputs",
+  "status": "PASS",
+  "upstream_author": "Matthew Amy",
+  "relational_analyses_credit": [
+    "Matthew Amy",
+    "Joseph Lunderville"
+  ],
+  "upstream_build": {
+    "upstream_commit": "d2c382a2ab43a40a87f12f4255645bbb55f704f8",
+    "upstream_repository": "https://github.com/meamy/feynman",
+    "source_archive_sha256": "fab5c07933272a10da0e42f90f3a09b0569c2e3a431f36280e4b260bbb21bf06",
+    "compatibility_patch": {
+      "upstream_commit": "d2c382a2ab43a40a87f12f4255645bbb55f704f8",
+      "change": "Add explicit import Control.Monad (liftM, msum), formerly re-exported by Control.Monad.State.Strict in older mtl. No algorithm expression changed.",
+      "file": "src/Feynman/Optimization/StateFold.hs",
+      "upstream_sha256": "ba3c181f145abbf9da2a2c682d8fdf6bab46c6812c89f099a333d078ae11564f",
+      "patched_sha256": "e996b705cc63c03107082562fa7a9713a6f69e5ce645d0123e7cc501dee3a576",
+      "patch_sha256": "3173891265a95832b2e78435dc308a8fad28d1cefb6f9dc501050c305d4aa442",
+      "reason": "Upstream StateFold.hs uses msum/liftM without explicit imports; GHC9.6.6 bundles mtl2.3.1, which no longer re-exports them. mtl2.2.2 constraint conflicts with bundled transformers0.6.1.0."
+    },
+    "compiler": "The Glorious Glasgow Haskell Compilation System, version 9.6.6",
+    "cabal": "cabal-install version 3.10.3.0\ncompiled using version 3.10.3.0 of the Cabal library",
+    "build_command": "cabal v2-build --jobs=1 exe:feynopt exe:feynver",
+    "binaries": {
+      "feynopt": "973309aea3906593c1786d3c42ccd8a0340ee32df0d97327bb2f6a0661fe1dc1",
+      "feynver": "0617ec3ff72dc989dbc31fb5cd04cf67f6edc33ead2415c7db50f696470171dc"
+    },
+    "dependencies": [
+      {
+        "name": "Feynman",
+        "version": "0.1.0.0"
+      },
+      {
+        "name": "QuickCheck",
+        "version": "2.14.3"
+      },
+      {
+        "name": "StateVar",
+        "version": "1.2.2"
+      },
+      {
+        "name": "adjunctions",
+        "version": "4.4.4"
+      },
+      {
+        "name": "alex",
+        "version": "3.5.4.2"
+      },
+      {
+        "name": "ansi-terminal",
+        "version": "1.0.2"
+      },
+      {
+        "name": "ansi-terminal-types",
+        "version": "0.11.5"
+      },
+      {
+        "name": "array",
+        "version": "0.5.6.0"
+      },
+      {
+        "name": "assoc",
+        "version": "1.1.1"
+      },
+      {
+        "name": "base",
+        "version": "4.18.2.1"
+      },
+      {
+        "name": "base-orphans",
+        "version": "0.9.4"
+      },
+      {
+        "name": "bifunctors",
+        "version": "5.6.3"
+      },
+      {
+        "name": "binary",
+        "version": "0.8.9.1"
+      },
+      {
+        "name": "boring",
+        "version": "0.2.2.1"
+      },
+      {
+        "name": "bv",
+        "version": "0.5"
+      },
+      {
+        "name": "bytestring",
+        "version": "0.11.5.3"
+      },
+      {
+        "name": "colour",
+        "version": "2.3.6"
+      },
+      {
+        "name": "comonad",
+        "version": "5.0.10"
+      },
+      {
+        "name": "containers",
+        "version": "0.6.7"
+      },
+      {
+        "name": "contravariant",
+        "version": "1.5.6"
+      },
+      {
+        "name": "dec",
+        "version": "0.0.6"
+      },
+      {
+        "name": "deepseq",
+        "version": "1.4.8.1"
+      },
+      {
+        "name": "directory",
+        "version": "1.3.8.5"
+      },
+      {
+        "name": "distributive",
+        "version": "0.6.3"
+      },
+      {
+        "name": "exceptions",
+        "version": "0.10.7"
+      },
+      {
+        "name": "fast-digits",
+        "version": "0.3.3.0"
+      },
+      {
+        "name": "filepath",
+        "version": "1.4.300.1"
+      },
+      {
+        "name": "fin",
+        "version": "0.3.2"
+      },
+      {
+        "name": "free",
+        "version": "5.2"
+      },
+      {
+        "name": "ghc-bignum",
+        "version": "1.3"
+      },
+      {
+        "name": "ghc-boot-th",
+        "version": "9.6.6"
+      },
+      {
+        "name": "ghc-prim",
+        "version": "0.10.0"
+      },
+      {
+        "name": "happy",
+        "version": "2.2"
+      },
+      {
+        "name": "happy-lib",
+        "version": "2.2"
+      },
+      {
+        "name": "hashable",
+        "version": "1.5.1.0"
+      },
+      {
+        "name": "indexed-traversable",
+        "version": "0.1.5"
+      },
+      {
+        "name": "integer-gmp",
+        "version": "1.1"
+      },
+      {
+        "name": "mtl",
+        "version": "2.3.1"
+      },
+      {
+        "name": "os-string",
+        "version": "2.0.11"
+      },
+      {
+        "name": "parsec",
+        "version": "3.1.16.1"
+      },
+      {
+        "name": "parsec3-numbers",
+        "version": "0.1.0"
+      },
+      {
+        "name": "pretty",
+        "version": "1.1.3.6"
+      },
+      {
+        "name": "profunctors",
+        "version": "5.6.3"
+      },
+      {
+        "name": "random",
+        "version": "1.2.1.2"
+      },
+      {
+        "name": "rts",
+        "version": "1.0.2"
+      },
+      {
+        "name": "semigroupoids",
+        "version": "6.0.2"
+      },
+      {
+        "name": "some",
+        "version": "1.1"
+      },
+      {
+        "name": "splitmix",
+        "version": "0.1.0.5"
+      },
+      {
+        "name": "stm",
+        "version": "2.5.1.0"
+      },
+      {
+        "name": "tagged",
+        "version": "0.8.11"
+      },
+      {
+        "name": "template-haskell",
+        "version": "2.20.0.0"
+      },
+      {
+        "name": "text",
+        "version": "2.0.2"
+      },
+      {
+        "name": "th-abstraction",
+        "version": "0.7.2.0"
+      },
+      {
+        "name": "time",
+        "version": "1.12.2"
+      },
+      {
+        "name": "transformers",
+        "version": "0.6.1.0"
+      },
+      {
+        "name": "transformers-base",
+        "version": "0.4.6.1"
+      },
+      {
+        "name": "transformers-compat",
+        "version": "0.8"
+      },
+      {
+        "name": "universe-base",
+        "version": "1.1.4"
+      },
+      {
+        "name": "unix",
+        "version": "2.8.4.0"
+      },
+      {
+        "name": "unordered-containers",
+        "version": "0.2.21"
+      },
+      {
+        "name": "vec",
+        "version": "0.5.1.1"
+      }
+    ],
+    "resource_scope": "Build in preserved Debian trixie-slim container with1CPU and2GiB hard limits; native gate reservation2304MiB. Native peakRSS measuresDockerclient, not fullcompilercontainer, so is not presented as compiler peakmemory."
+  },
+  "reference_circuit_source_commit": "d2c382a2ab43a40a87f12f4255645bbb55f704f8",
+  "input_preparation": "All declared wires listed in .i and .o, retaining the original gate sequences and order. No ancillas introduced. Original benchmark headers only declare a and b as inputs; this experiment explicitly compares the stronger arbitrary-a,b,c full-unitary domain.",
+  "input_preparation_manifest_sha256": "82311ec7e072f38955e27572464954d1de057899d50d84c6c894687dc26cc2ff",
+  "artifact_byte_policy": "Exact proofs used preserved raw outputs. Public copies remove # comment lines only, keeping all declarations and gate bytes identical. Both hashes are recorded.",
+  "candidate_construction_credit": "Field of Dreams and its recorded construction lineage produced these four GF candidates. Richard contributed zero published records. Richard Feynman did not author this software.",
+  "limits": {
+    "wall_timeout_seconds": null,
+    "address_space_mib": 2048,
+    "native_class": "heavy",
+    "threads_requested": 1,
+    "explanation": "Native gate provides real host backpressure. Resource receipts include queue wait separately; no synthesis-runtime competition is claimed."
+  },
+  "rows": [
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ],
+      "qubits": 21,
+      "gates": 553,
+      "counts": {
+        "H": 26,
+        "T*": 164,
+        "cnot": 300,
+        "T": 53,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 217,
+      "structural_precheck": "PASS",
+      "case": "gf7-O2",
+      "n": 7,
+      "mode": "O2",
+      "command": [
+        "feynopt",
+        "-O2",
+        "inputs/gf7-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf7-O2.qc",
+        "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+        "raw_sha256": "033742bafe0568c61f056683b4fed3e07d474347522c44ecddc8ab2d15588d2f",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 103,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=80.6s wall=0.1s peak_rss=12MB exit=0",
+      "manager_log_sha256": "5ef361b950c0d68079dce6ae9e20b6f921625bcc31e252fff01ec68888fd315b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "qubits": 24,
+      "gates": 709,
+      "counts": {
+        "H": 30,
+        "cnot": 405,
+        "T*": 196,
+        "T": 68,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 264,
+      "structural_precheck": "PASS",
+      "case": "gf8-O2",
+      "n": 8,
+      "mode": "O2",
+      "command": [
+        "feynopt",
+        "-O2",
+        "inputs/gf8-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf8-O2.qc",
+        "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+        "raw_sha256": "6ec2589640284c07b9a7b365fb2febe6d24be61c007cc9fc12af2a37180eca06",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 113,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=0.0s peak_rss=12MB exit=0",
+      "manager_log_sha256": "732ed9353034d370532682bc8fef1b2735e707f2451ffaacbcff2ff1ca23ec0d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "qubits": 27,
+      "gates": 889,
+      "counts": {
+        "H": 34,
+        "T": 104,
+        "cnot": 494,
+        "T*": 247,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 351,
+      "structural_precheck": "PASS",
+      "case": "gf9-O2",
+      "n": 9,
+      "mode": "O2",
+      "command": [
+        "feynopt",
+        "-O2",
+        "inputs/gf9-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf9-O2.qc",
+        "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+        "raw_sha256": "b1176a9eb48f21147ea2486e667f2f4cbdf2dadf70e7e594868e7a212182a2b4",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 139,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=0.0s peak_rss=13MB exit=0",
+      "manager_log_sha256": "e0ee5e86c6859583fed49f78c5fb012b3c068d5d76068ccf02cd0726df110b53",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "a9",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ],
+      "qubits": 30,
+      "gates": 1088,
+      "counts": {
+        "H": 38,
+        "S": 23,
+        "cnot": 609,
+        "T*": 304,
+        "T": 106,
+        "S*": 2,
+        "Z": 6
+      },
+      "t_count": 410,
+      "structural_precheck": "PASS",
+      "case": "gf10-O2",
+      "n": 10,
+      "mode": "O2",
+      "command": [
+        "feynopt",
+        "-O2",
+        "inputs/gf10-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf10-O2.qc",
+        "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+        "raw_sha256": "e59c6cdd5020b4962aef81f1f7664beb88291b9bd5fe713ef72492befc374dee",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 177,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=0.0s peak_rss=12MB exit=0",
+      "manager_log_sha256": "732ed9353034d370532682bc8fef1b2735e707f2451ffaacbcff2ff1ca23ec0d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ],
+      "qubits": 21,
+      "gates": 572,
+      "counts": {
+        "H": 26,
+        "S*": 2,
+        "cnot": 319,
+        "T*": 164,
+        "T": 53,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 217,
+      "structural_precheck": "PASS",
+      "case": "gf7-O3",
+      "n": 7,
+      "mode": "O3",
+      "command": [
+        "feynopt",
+        "-O3",
+        "inputs/gf7-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf7-O3.qc",
+        "sha256": "9bd466448405b92274b7117ad151994970228b94104a4388cd2165600a8ee6d7",
+        "raw_sha256": "45d588702b22effbac95ac795d408f32e2a080385abafcf1062a2eb41723013d",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 103,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=0.1s peak_rss=14MB exit=0",
+      "manager_log_sha256": "2355587f547b4141eb2e38ca25b0ce34d78e85df95cf12492de8e725999ffb08",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "qubits": 24,
+      "gates": 732,
+      "counts": {
+        "H": 30,
+        "T*": 196,
+        "cnot": 428,
+        "T": 68,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 264,
+      "structural_precheck": "PASS",
+      "case": "gf8-O3",
+      "n": 8,
+      "mode": "O3",
+      "command": [
+        "feynopt",
+        "-O3",
+        "inputs/gf8-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf8-O3.qc",
+        "sha256": "8320a41071244043edae0c0d043b62417bcd83bd1ba60c51f84bcb69cfaf77b5",
+        "raw_sha256": "98d88d6395500b1e966cefb0962fbeef6a67c8d58d6d57aa8ed3b22241266399",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 113,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=0.2s peak_rss=15MB exit=0",
+      "manager_log_sha256": "ddff5e3efc3794ed58553f7e58b5e7e58e34b5939be36a6a70a924daf1d35f7e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "qubits": 27,
+      "gates": 921,
+      "counts": {
+        "H": 34,
+        "cnot": 526,
+        "T*": 247,
+        "T": 104,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 351,
+      "structural_precheck": "PASS",
+      "case": "gf9-O3",
+      "n": 9,
+      "mode": "O3",
+      "command": [
+        "feynopt",
+        "-O3",
+        "inputs/gf9-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf9-O3.qc",
+        "sha256": "02d51f4dccadd6f2478e2cf8849aacc03f0a574dd93b92dfd0c03a514dc5be22",
+        "raw_sha256": "81d519f37bbdaccc745692c51246725ed59ee0a4f0ee9947c94b7f4974b563b2",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 139,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=0.3s peak_rss=15MB exit=0",
+      "manager_log_sha256": "1fb6612ba39261822880f1f0b99e56e74713b662b9e73e562b604cdc0002f1e4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "a9",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ],
+      "qubits": 30,
+      "gates": 1127,
+      "counts": {
+        "H": 38,
+        "T": 106,
+        "cnot": 648,
+        "T*": 304,
+        "S*": 2,
+        "Z": 6,
+        "S": 23
+      },
+      "t_count": 410,
+      "structural_precheck": "PASS",
+      "case": "gf10-O3",
+      "n": 10,
+      "mode": "O3",
+      "command": [
+        "feynopt",
+        "-O3",
+        "inputs/gf10-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf10-O3.qc",
+        "sha256": "ee392e75ed9ccdae02cd07bfdd371bba57bec937f5d7ce6a3198705eb6a5a861",
+        "raw_sha256": "b2b91c391656050e7358631a2c8272bf2bcf8860e7379ffa49610433281ba3e7",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 177,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=0.6s peak_rss=15MB exit=0",
+      "manager_log_sha256": "115d5b0e18c7f413cdc0d269848a717e910ef848f4533f9c28ee5ebbe3b5e39b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ],
+      "qubits": 21,
+      "gates": 593,
+      "counts": {
+        "H": 14,
+        "S": 3,
+        "cnot": 350,
+        "S*": 3,
+        "T": 54,
+        "T*": 163,
+        "Z": 6
+      },
+      "t_count": 217,
+      "structural_precheck": "PASS",
+      "case": "gf7-O4",
+      "n": 7,
+      "mode": "O4",
+      "command": [
+        "feynopt",
+        "-O4",
+        "inputs/gf7-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf7-O4.qc",
+        "sha256": "95292c6eb8270e35d79e018a53cdef63ceea712af8c66064068d617bfbc7f019",
+        "raw_sha256": "91f76d64133e62d2838f429ceb0cbd12ad75a0c1440cb67711ad6302210230aa",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 103,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=0.4s peak_rss=16MB exit=0",
+      "manager_log_sha256": "4768eb81adef9be6ed36dc94e08cb7ab27f9d55fdcfc03e686285ac8fc631a0b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "qubits": 24,
+      "gates": 807,
+      "counts": {
+        "cnot": 506,
+        "swap": 5,
+        "H": 16,
+        "S": 6,
+        "S*": 4,
+        "T": 68,
+        "T*": 196,
+        "Z": 6
+      },
+      "t_count": 264,
+      "structural_precheck": "PASS",
+      "case": "gf8-O4",
+      "n": 8,
+      "mode": "O4",
+      "command": [
+        "feynopt",
+        "-O4",
+        "inputs/gf8-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf8-O4.qc",
+        "sha256": "b50166d7c964abb0e6e721b502fe68d099e960e809c90a6bcc6e3939d266311c",
+        "raw_sha256": "fc4eadf03ee4710505faaec202eefff0bc293d20ed75d5728ee9c2b876134b04",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 113,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=1.3s peak_rss=16MB exit=0",
+      "manager_log_sha256": "9d4894b158784b04733579d1ed9e5dc8af5456e346a707f1e2fa6afd41155224",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "qubits": 27,
+      "gates": 970,
+      "counts": {
+        "H": 18,
+        "S": 3,
+        "cnot": 588,
+        "S*": 3,
+        "T*": 248,
+        "T": 103,
+        "Z": 7
+      },
+      "t_count": 351,
+      "structural_precheck": "PASS",
+      "case": "gf9-O4",
+      "n": 9,
+      "mode": "O4",
+      "command": [
+        "feynopt",
+        "-O4",
+        "inputs/gf9-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf9-O4.qc",
+        "sha256": "02a334a2f5c53a17417aeccdf0e4992792b29da7b04b5559abdeee35d06cbf6c",
+        "raw_sha256": "4cd08c89ad2e1ab2a1b2fd558ed3d10b414ed6c3871ff7de4c930a18ab89253b",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 139,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=1.7s peak_rss=16MB exit=0",
+      "manager_log_sha256": "ace874ae2e454efdb894b1568bb87797b2d0367cb6fc3acdd91cf7bf14f8af20",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "a9",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ],
+      "qubits": 30,
+      "gates": 1178,
+      "counts": {
+        "cnot": 711,
+        "swap": 2,
+        "H": 20,
+        "S": 23,
+        "S*": 4,
+        "T": 106,
+        "T*": 304,
+        "Z": 8
+      },
+      "t_count": 410,
+      "structural_precheck": "PASS",
+      "case": "gf10-O4",
+      "n": 10,
+      "mode": "O4",
+      "command": [
+        "feynopt",
+        "-O4",
+        "inputs/gf10-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf10-O4.qc",
+        "sha256": "2e415a03c4f3e78b6926baee6690ea986c29686e6552c5ff88b2895c700fa300",
+        "raw_sha256": "6700798020a481fea5db8004a9ba8f88b33778167e57df70fd42293fbf184cce",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 177,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=1.9s peak_rss=16MB exit=0",
+      "manager_log_sha256": "23e0536724139bbf102158dac7ce9787022d8281d82035d3f45fe13236666b58",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ],
+      "qubits": 21,
+      "gates": 553,
+      "counts": {
+        "H": 26,
+        "T*": 164,
+        "cnot": 300,
+        "T": 53,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 217,
+      "structural_precheck": "PASS",
+      "case": "gf7-apf",
+      "n": 7,
+      "mode": "apf",
+      "command": [
+        "feynopt",
+        "-apf",
+        "inputs/gf7-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf7-apf.qc",
+        "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+        "raw_sha256": "d2d40d4a33f4fa080ed35965d088ff6e85c85f24fd0146d71a189e98cea1829a",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 103,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=0.9s peak_rss=15MB exit=0",
+      "manager_log_sha256": "36732d97c1c59957dea234066a560a168d2c75d20ded81415474185e760424c7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "qubits": 24,
+      "gates": 709,
+      "counts": {
+        "H": 30,
+        "cnot": 405,
+        "T*": 196,
+        "T": 68,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 264,
+      "structural_precheck": "PASS",
+      "case": "gf8-apf",
+      "n": 8,
+      "mode": "apf",
+      "command": [
+        "feynopt",
+        "-apf",
+        "inputs/gf8-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf8-apf.qc",
+        "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+        "raw_sha256": "0bf3dce1ae8d62058c006f79d909f222d1e918ed676b89b3e4d9e06ec6f4c0cf",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 113,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=2.5s peak_rss=16MB exit=0",
+      "manager_log_sha256": "c18dbb6cfdc29bd801c062c3584de3a46cfd71395b7b4316814e0f4dc37abda4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "qubits": 27,
+      "gates": 889,
+      "counts": {
+        "H": 34,
+        "T": 104,
+        "cnot": 494,
+        "T*": 247,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 351,
+      "structural_precheck": "PASS",
+      "case": "gf9-apf",
+      "n": 9,
+      "mode": "apf",
+      "command": [
+        "feynopt",
+        "-apf",
+        "inputs/gf9-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf9-apf.qc",
+        "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+        "raw_sha256": "43f316b5bd0bbbabb1c46f90259f43ab96caa5ca282837a021dae426b481f98e",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 139,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=1.7s peak_rss=16MB exit=0",
+      "manager_log_sha256": "ace874ae2e454efdb894b1568bb87797b2d0367cb6fc3acdd91cf7bf14f8af20",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "a9",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ],
+      "qubits": 30,
+      "gates": 1088,
+      "counts": {
+        "H": 38,
+        "S": 23,
+        "cnot": 609,
+        "T*": 304,
+        "T": 106,
+        "S*": 2,
+        "Z": 6
+      },
+      "t_count": 410,
+      "structural_precheck": "PASS",
+      "case": "gf10-apf",
+      "n": 10,
+      "mode": "apf",
+      "command": [
+        "feynopt",
+        "-apf",
+        "inputs/gf10-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf10-apf.qc",
+        "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+        "raw_sha256": "0452083bdd1a98d48397dc8b30c5171a21c10521e0170cd8e00023b2e1cc11d3",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 177,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=3.3s peak_rss=17MB exit=0",
+      "manager_log_sha256": "cfcc61fe6ce958d18a5f7b1c726c1a59375f3daf1d8d03495e6ff508639e2fa4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ],
+      "qubits": 21,
+      "gates": 553,
+      "counts": {
+        "H": 26,
+        "T*": 164,
+        "cnot": 300,
+        "T": 53,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 217,
+      "structural_precheck": "PASS",
+      "case": "gf7-ppf",
+      "n": 7,
+      "mode": "ppf",
+      "command": [
+        "feynopt",
+        "-ppf",
+        "inputs/gf7-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf7-ppf.qc",
+        "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+        "raw_sha256": "36d9e322498d69257cf3cbf6b7178a77dffb018c5e49c9bbd2c154aad587fc05",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 103,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=0.4s peak_rss=16MB exit=0",
+      "manager_log_sha256": "4768eb81adef9be6ed36dc94e08cb7ab27f9d55fdcfc03e686285ac8fc631a0b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "qubits": 24,
+      "gates": 709,
+      "counts": {
+        "H": 30,
+        "cnot": 405,
+        "T*": 196,
+        "T": 68,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 264,
+      "structural_precheck": "PASS",
+      "case": "gf8-ppf",
+      "n": 8,
+      "mode": "ppf",
+      "command": [
+        "feynopt",
+        "-ppf",
+        "inputs/gf8-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf8-ppf.qc",
+        "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+        "raw_sha256": "75f2936ee74e23f340217884a9d54b952918861087c1e06524a7881e3ffdc894",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 113,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=1.3s peak_rss=17MB exit=0",
+      "manager_log_sha256": "7c7953d20e927fedde682b46efbf4aa71abf8e1f0bf465b9c9588ea7bd1a1993",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "qubits": 27,
+      "gates": 889,
+      "counts": {
+        "H": 34,
+        "T": 104,
+        "cnot": 494,
+        "T*": 247,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 351,
+      "structural_precheck": "PASS",
+      "case": "gf9-ppf",
+      "n": 9,
+      "mode": "ppf",
+      "command": [
+        "feynopt",
+        "-ppf",
+        "inputs/gf9-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf9-ppf.qc",
+        "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+        "raw_sha256": "b26f7ca3105138702991d7643050fab36b67fe31e1612a9cf04d1e1512227258",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 139,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=1.6s peak_rss=16MB exit=0",
+      "manager_log_sha256": "1e49fe1c3293fab7ad581b6e599925c67d25558fde9ac1fb1ddad5c02cb7bce9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "a9",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ],
+      "qubits": 30,
+      "gates": 1088,
+      "counts": {
+        "H": 38,
+        "S": 23,
+        "cnot": 609,
+        "T*": 304,
+        "T": 106,
+        "S*": 2,
+        "Z": 6
+      },
+      "t_count": 410,
+      "structural_precheck": "PASS",
+      "case": "gf10-ppf",
+      "n": 10,
+      "mode": "ppf",
+      "command": [
+        "feynopt",
+        "-ppf",
+        "inputs/gf10-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf10-ppf.qc",
+        "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+        "raw_sha256": "00b31a8a462eb6b9caf1b931c24d9eb72661756460963a6c2dfddee19142f07b",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 177,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=1.6s peak_rss=17MB exit=0",
+      "manager_log_sha256": "3fc66fe9cf5d193642edd94bdae0c166d2c70d83fb77de9fe2587c10994ccf76",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ],
+      "qubits": 21,
+      "gates": 553,
+      "counts": {
+        "H": 26,
+        "T*": 164,
+        "cnot": 300,
+        "T": 53,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 217,
+      "structural_precheck": "PASS",
+      "case": "gf7-qpf",
+      "n": 7,
+      "mode": "qpf",
+      "command": [
+        "feynopt",
+        "-qpf",
+        "inputs/gf7-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf7-qpf.qc",
+        "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+        "raw_sha256": "f30699667e33303e9a92d192cb729dd9880ac3ec05e270371c6d6e578e48748f",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 103,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=0.9s peak_rss=16MB exit=0",
+      "manager_log_sha256": "4490ac0b60baf922445a1741300bc94d678613a8cdf244c6343dcfb364abbce9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "qubits": 24,
+      "gates": 709,
+      "counts": {
+        "H": 30,
+        "cnot": 405,
+        "T*": 196,
+        "T": 68,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 264,
+      "structural_precheck": "PASS",
+      "case": "gf8-qpf",
+      "n": 8,
+      "mode": "qpf",
+      "command": [
+        "feynopt",
+        "-qpf",
+        "inputs/gf8-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf8-qpf.qc",
+        "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+        "raw_sha256": "b11a22dee920840f82575c8a1baa646ae0e58d1ac360189e350011fa1d636b4b",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 113,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=72.6s wall=1.4s peak_rss=17MB exit=0",
+      "manager_log_sha256": "988ae2594b9222f3f8bc10dd8b05c74358cdbf08a52d8cea871eadc5a88101f2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "qubits": 27,
+      "gates": 889,
+      "counts": {
+        "H": 34,
+        "T": 104,
+        "cnot": 494,
+        "T*": 247,
+        "S*": 2,
+        "Z": 6,
+        "S": 2
+      },
+      "t_count": 351,
+      "structural_precheck": "PASS",
+      "case": "gf9-qpf",
+      "n": 9,
+      "mode": "qpf",
+      "command": [
+        "feynopt",
+        "-qpf",
+        "inputs/gf9-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf9-qpf.qc",
+        "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+        "raw_sha256": "64703f6247c96880f28d35800803ccb2c0fecba85b06587d1fda38b029403bd1",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 139,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=1.0s peak_rss=16MB exit=0",
+      "manager_log_sha256": "458a586c02e380fbe61b4898df6b76777aa1b407303a1be098490a49e566f868",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "all_wires_arbitrary": true,
+      "wire_names": [
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "a9",
+        "b0",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ],
+      "qubits": 30,
+      "gates": 1088,
+      "counts": {
+        "H": 38,
+        "S": 23,
+        "cnot": 609,
+        "T*": 304,
+        "T": 106,
+        "S*": 2,
+        "Z": 6
+      },
+      "t_count": 410,
+      "structural_precheck": "PASS",
+      "case": "gf10-qpf",
+      "n": 10,
+      "mode": "qpf",
+      "command": [
+        "feynopt",
+        "-qpf",
+        "inputs/gf10-reference-all-wires.qc"
+      ],
+      "artifact": {
+        "path": "outputs/gf10-qpf.qc",
+        "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+        "raw_sha256": "3897b606874c434245500cca78bbdada94c287b5ad38453b827274d917764fb5",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "ours_t_count": 177,
+      "optimizer_exit": 0,
+      "native_manager_receipt": "manager-tools run: class=heavy priority=owner cpus=2-3 slot=1+1 queue_wait=0.0s wall=1.6s peak_rss=17MB exit=0",
+      "manager_log_sha256": "3fc66fe9cf5d193642edd94bdae0c166d2c70d83fb77de9fe2587c10994ccf76",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "proofs": {
+    "verifier_name": "pathverify",
+    "verifier_binary_sha256": "d91bfd0eb3f8f5edef5ac3054353108ec0c18e8f5e8b4d6e231b2d637231d65c",
+    "verifier_source_commit": "c5d4552223a4db92a7359354a29c4eb4607c3ccd",
+    "verifier_source_path": "verifier/pathverify.c",
+    "verifier_source_sha256": "3dfdd083c5e92d4beee14ec5539b57b8bd6738244d50c0b551a8ee0d5b48b5b1",
+    "admission": "Independent strict structural precheck passed all outputs before this verifier was used; source version has known malformed-input admission weaknesses irrelevant to these checked wellformed files. Root may separately replay with repaired parser without reoptimizing.",
+    "semantics": "all wires arbitrary; exact global phase w^0",
+    "checks": [
+      {
+        "case": "gf10-O2",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "57f949c2a94e63003ad95577b8ec1c6aa2ba27e5971d12f2373168b9af2630c5",
+        "input_artifact": {
+          "path": "inputs/gf10-reference-all-wires.qc",
+          "sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+          "raw_sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf10-O2.qc",
+          "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+          "raw_sha256": "e59c6cdd5020b4962aef81f1f7664beb88291b9bd5fe713ef72492befc374dee",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (76 path variables; elim 0, HH 38, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 407))"
+      },
+      {
+        "case": "gf10-O2",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "25e55bb01615e05bc0043c003611ba03e17ad1a6c7a0d99c7f3a578b6b596513",
+        "input_artifact": {
+          "path": "inputs/gf10-candidate-all-wires.qc",
+          "sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+          "raw_sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf10-O2.qc",
+          "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+          "raw_sha256": "e59c6cdd5020b4962aef81f1f7664beb88291b9bd5fe713ef72492befc374dee",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (58 path variables; elim 0, HH 29, omega 0 (of them nonlinear 0), nonlinear steps 7, peak monomials 2486))"
+      },
+      {
+        "case": "gf10-O3",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "57f949c2a94e63003ad95577b8ec1c6aa2ba27e5971d12f2373168b9af2630c5",
+        "input_artifact": {
+          "path": "inputs/gf10-reference-all-wires.qc",
+          "sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+          "raw_sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf10-O3.qc",
+          "sha256": "ee392e75ed9ccdae02cd07bfdd371bba57bec937f5d7ce6a3198705eb6a5a861",
+          "raw_sha256": "b2b91c391656050e7358631a2c8272bf2bcf8860e7379ffa49610433281ba3e7",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (76 path variables; elim 0, HH 38, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 407))"
+      },
+      {
+        "case": "gf10-O3",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "25e55bb01615e05bc0043c003611ba03e17ad1a6c7a0d99c7f3a578b6b596513",
+        "input_artifact": {
+          "path": "inputs/gf10-candidate-all-wires.qc",
+          "sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+          "raw_sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf10-O3.qc",
+          "sha256": "ee392e75ed9ccdae02cd07bfdd371bba57bec937f5d7ce6a3198705eb6a5a861",
+          "raw_sha256": "b2b91c391656050e7358631a2c8272bf2bcf8860e7379ffa49610433281ba3e7",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (58 path variables; elim 0, HH 29, omega 0 (of them nonlinear 0), nonlinear steps 7, peak monomials 2486))"
+      },
+      {
+        "case": "gf10-O4",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "4b80f76c1c127cc2c3f386fcd0147ce211f3ce0884b14786048fcfd67687204f",
+        "input_artifact": {
+          "path": "inputs/gf10-reference-all-wires.qc",
+          "sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+          "raw_sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf10-O4.qc",
+          "sha256": "2e415a03c4f3e78b6926baee6690ea986c29686e6552c5ff88b2895c700fa300",
+          "raw_sha256": "6700798020a481fea5db8004a9ba8f88b33778167e57df70fd42293fbf184cce",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (58 path variables; elim 0, HH 29, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 433))"
+      },
+      {
+        "case": "gf10-O4",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "78dd9167831de30706389bc86d4be6741a58995b727421389c22c141f7a093f8",
+        "input_artifact": {
+          "path": "inputs/gf10-candidate-all-wires.qc",
+          "sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+          "raw_sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf10-O4.qc",
+          "sha256": "2e415a03c4f3e78b6926baee6690ea986c29686e6552c5ff88b2895c700fa300",
+          "raw_sha256": "6700798020a481fea5db8004a9ba8f88b33778167e57df70fd42293fbf184cce",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 2486))"
+      },
+      {
+        "case": "gf10-apf",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "57f949c2a94e63003ad95577b8ec1c6aa2ba27e5971d12f2373168b9af2630c5",
+        "input_artifact": {
+          "path": "inputs/gf10-reference-all-wires.qc",
+          "sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+          "raw_sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf10-apf.qc",
+          "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+          "raw_sha256": "0452083bdd1a98d48397dc8b30c5171a21c10521e0170cd8e00023b2e1cc11d3",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (76 path variables; elim 0, HH 38, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 407))"
+      },
+      {
+        "case": "gf10-apf",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "25e55bb01615e05bc0043c003611ba03e17ad1a6c7a0d99c7f3a578b6b596513",
+        "input_artifact": {
+          "path": "inputs/gf10-candidate-all-wires.qc",
+          "sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+          "raw_sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf10-apf.qc",
+          "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+          "raw_sha256": "0452083bdd1a98d48397dc8b30c5171a21c10521e0170cd8e00023b2e1cc11d3",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (58 path variables; elim 0, HH 29, omega 0 (of them nonlinear 0), nonlinear steps 7, peak monomials 2486))"
+      },
+      {
+        "case": "gf10-ppf",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "57f949c2a94e63003ad95577b8ec1c6aa2ba27e5971d12f2373168b9af2630c5",
+        "input_artifact": {
+          "path": "inputs/gf10-reference-all-wires.qc",
+          "sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+          "raw_sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf10-ppf.qc",
+          "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+          "raw_sha256": "00b31a8a462eb6b9caf1b931c24d9eb72661756460963a6c2dfddee19142f07b",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (76 path variables; elim 0, HH 38, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 407))"
+      },
+      {
+        "case": "gf10-ppf",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "25e55bb01615e05bc0043c003611ba03e17ad1a6c7a0d99c7f3a578b6b596513",
+        "input_artifact": {
+          "path": "inputs/gf10-candidate-all-wires.qc",
+          "sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+          "raw_sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf10-ppf.qc",
+          "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+          "raw_sha256": "00b31a8a462eb6b9caf1b931c24d9eb72661756460963a6c2dfddee19142f07b",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (58 path variables; elim 0, HH 29, omega 0 (of them nonlinear 0), nonlinear steps 7, peak monomials 2486))"
+      },
+      {
+        "case": "gf10-qpf",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "57f949c2a94e63003ad95577b8ec1c6aa2ba27e5971d12f2373168b9af2630c5",
+        "input_artifact": {
+          "path": "inputs/gf10-reference-all-wires.qc",
+          "sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+          "raw_sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf10-qpf.qc",
+          "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+          "raw_sha256": "3897b606874c434245500cca78bbdada94c287b5ad38453b827274d917764fb5",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (76 path variables; elim 0, HH 38, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 407))"
+      },
+      {
+        "case": "gf10-qpf",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "bfbf95b1e23aec314e9b6f72fb2730cc3f73fba8a14ecf6f972138a405a1dd74",
+        "input_artifact": {
+          "path": "inputs/gf10-candidate-all-wires.qc",
+          "sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+          "raw_sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf10-qpf.qc",
+          "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+          "raw_sha256": "3897b606874c434245500cca78bbdada94c287b5ad38453b827274d917764fb5",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (58 path variables; elim 0, HH 29, omega 0 (of them nonlinear 0), nonlinear steps 7, peak monomials 2486))"
+      },
+      {
+        "case": "gf7-O2",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "fb41df2faf0ec0f09447fce002833f2cf577caae3b8abf6a540a407ce5f96653",
+        "input_artifact": {
+          "path": "inputs/gf7-reference-all-wires.qc",
+          "sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+          "raw_sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf7-O2.qc",
+          "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+          "raw_sha256": "033742bafe0568c61f056683b4fed3e07d474347522c44ecddc8ab2d15588d2f",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 292))"
+      },
+      {
+        "case": "gf7-O2",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "cabc157f59680fe03814fd4676c1cd2456d1ac5f943c4e097777cc0da1cb96a4",
+        "input_artifact": {
+          "path": "inputs/gf7-candidate-all-wires.qc",
+          "sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+          "raw_sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf7-O2.qc",
+          "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+          "raw_sha256": "033742bafe0568c61f056683b4fed3e07d474347522c44ecddc8ab2d15588d2f",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 500))"
+      },
+      {
+        "case": "gf7-O3",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "fb41df2faf0ec0f09447fce002833f2cf577caae3b8abf6a540a407ce5f96653",
+        "input_artifact": {
+          "path": "inputs/gf7-reference-all-wires.qc",
+          "sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+          "raw_sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf7-O3.qc",
+          "sha256": "9bd466448405b92274b7117ad151994970228b94104a4388cd2165600a8ee6d7",
+          "raw_sha256": "45d588702b22effbac95ac795d408f32e2a080385abafcf1062a2eb41723013d",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 292))"
+      },
+      {
+        "case": "gf7-O3",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "cabc157f59680fe03814fd4676c1cd2456d1ac5f943c4e097777cc0da1cb96a4",
+        "input_artifact": {
+          "path": "inputs/gf7-candidate-all-wires.qc",
+          "sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+          "raw_sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf7-O3.qc",
+          "sha256": "9bd466448405b92274b7117ad151994970228b94104a4388cd2165600a8ee6d7",
+          "raw_sha256": "45d588702b22effbac95ac795d408f32e2a080385abafcf1062a2eb41723013d",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 500))"
+      },
+      {
+        "case": "gf7-O4",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "6d455e2b408b2584cc78e3b141ddf71f60af64c3aa58463928cbd12ec9d08188",
+        "input_artifact": {
+          "path": "inputs/gf7-reference-all-wires.qc",
+          "sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+          "raw_sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf7-O4.qc",
+          "sha256": "95292c6eb8270e35d79e018a53cdef63ceea712af8c66064068d617bfbc7f019",
+          "raw_sha256": "91f76d64133e62d2838f429ceb0cbd12ad75a0c1440cb67711ad6302210230aa",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 292))"
+      },
+      {
+        "case": "gf7-O4",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "9bd614bd9c97eff33582227e9d2ce12027e56628976323a62fa723ae1c653e46",
+        "input_artifact": {
+          "path": "inputs/gf7-candidate-all-wires.qc",
+          "sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+          "raw_sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf7-O4.qc",
+          "sha256": "95292c6eb8270e35d79e018a53cdef63ceea712af8c66064068d617bfbc7f019",
+          "raw_sha256": "91f76d64133e62d2838f429ceb0cbd12ad75a0c1440cb67711ad6302210230aa",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (28 path variables; elim 0, HH 14, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 500))"
+      },
+      {
+        "case": "gf7-apf",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "fb41df2faf0ec0f09447fce002833f2cf577caae3b8abf6a540a407ce5f96653",
+        "input_artifact": {
+          "path": "inputs/gf7-reference-all-wires.qc",
+          "sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+          "raw_sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf7-apf.qc",
+          "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+          "raw_sha256": "d2d40d4a33f4fa080ed35965d088ff6e85c85f24fd0146d71a189e98cea1829a",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 292))"
+      },
+      {
+        "case": "gf7-apf",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "cabc157f59680fe03814fd4676c1cd2456d1ac5f943c4e097777cc0da1cb96a4",
+        "input_artifact": {
+          "path": "inputs/gf7-candidate-all-wires.qc",
+          "sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+          "raw_sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf7-apf.qc",
+          "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+          "raw_sha256": "d2d40d4a33f4fa080ed35965d088ff6e85c85f24fd0146d71a189e98cea1829a",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 500))"
+      },
+      {
+        "case": "gf7-ppf",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "fb41df2faf0ec0f09447fce002833f2cf577caae3b8abf6a540a407ce5f96653",
+        "input_artifact": {
+          "path": "inputs/gf7-reference-all-wires.qc",
+          "sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+          "raw_sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf7-ppf.qc",
+          "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+          "raw_sha256": "36d9e322498d69257cf3cbf6b7178a77dffb018c5e49c9bbd2c154aad587fc05",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 292))"
+      },
+      {
+        "case": "gf7-ppf",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "cabc157f59680fe03814fd4676c1cd2456d1ac5f943c4e097777cc0da1cb96a4",
+        "input_artifact": {
+          "path": "inputs/gf7-candidate-all-wires.qc",
+          "sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+          "raw_sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf7-ppf.qc",
+          "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+          "raw_sha256": "36d9e322498d69257cf3cbf6b7178a77dffb018c5e49c9bbd2c154aad587fc05",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 500))"
+      },
+      {
+        "case": "gf7-qpf",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "fb41df2faf0ec0f09447fce002833f2cf577caae3b8abf6a540a407ce5f96653",
+        "input_artifact": {
+          "path": "inputs/gf7-reference-all-wires.qc",
+          "sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+          "raw_sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf7-qpf.qc",
+          "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+          "raw_sha256": "f30699667e33303e9a92d192cb729dd9880ac3ec05e270371c6d6e578e48748f",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 292))"
+      },
+      {
+        "case": "gf7-qpf",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "cabc157f59680fe03814fd4676c1cd2456d1ac5f943c4e097777cc0da1cb96a4",
+        "input_artifact": {
+          "path": "inputs/gf7-candidate-all-wires.qc",
+          "sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+          "raw_sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf7-qpf.qc",
+          "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+          "raw_sha256": "f30699667e33303e9a92d192cb729dd9880ac3ec05e270371c6d6e578e48748f",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 500))"
+      },
+      {
+        "case": "gf8-O2",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "6cd26337eb84c907f571926481239cbb71328bb9ba06bfe687f8c9f7e6fd6ce1",
+        "input_artifact": {
+          "path": "inputs/gf8-reference-all-wires.qc",
+          "sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+          "raw_sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf8-O2.qc",
+          "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+          "raw_sha256": "6ec2589640284c07b9a7b365fb2febe6d24be61c007cc9fc12af2a37180eca06",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (60 path variables; elim 0, HH 30, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 356))"
+      },
+      {
+        "case": "gf8-O2",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "b5494f6e6b1399ca32a26ff970a29a022fb34a3b61cef12671a28c1f15102507",
+        "input_artifact": {
+          "path": "inputs/gf8-candidate-all-wires.qc",
+          "sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+          "raw_sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf8-O2.qc",
+          "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+          "raw_sha256": "6ec2589640284c07b9a7b365fb2febe6d24be61c007cc9fc12af2a37180eca06",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (86 path variables; elim 0, HH 43, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1292))"
+      },
+      {
+        "case": "gf8-O3",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "6cd26337eb84c907f571926481239cbb71328bb9ba06bfe687f8c9f7e6fd6ce1",
+        "input_artifact": {
+          "path": "inputs/gf8-reference-all-wires.qc",
+          "sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+          "raw_sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf8-O3.qc",
+          "sha256": "8320a41071244043edae0c0d043b62417bcd83bd1ba60c51f84bcb69cfaf77b5",
+          "raw_sha256": "98d88d6395500b1e966cefb0962fbeef6a67c8d58d6d57aa8ed3b22241266399",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (60 path variables; elim 0, HH 30, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 356))"
+      },
+      {
+        "case": "gf8-O3",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "636916f188308c852b33393e2f9207c726b53111aeb4435057926340c18b8093",
+        "input_artifact": {
+          "path": "inputs/gf8-candidate-all-wires.qc",
+          "sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+          "raw_sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf8-O3.qc",
+          "sha256": "8320a41071244043edae0c0d043b62417bcd83bd1ba60c51f84bcb69cfaf77b5",
+          "raw_sha256": "98d88d6395500b1e966cefb0962fbeef6a67c8d58d6d57aa8ed3b22241266399",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (86 path variables; elim 0, HH 43, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1292))"
+      },
+      {
+        "case": "gf8-O4",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "1bc75fcbcf883ac2c0ad355b1ed0c3ab646a60d8d3e89e2cd74b62a7ae877aaa",
+        "input_artifact": {
+          "path": "inputs/gf8-reference-all-wires.qc",
+          "sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+          "raw_sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf8-O4.qc",
+          "sha256": "b50166d7c964abb0e6e721b502fe68d099e960e809c90a6bcc6e3939d266311c",
+          "raw_sha256": "fc4eadf03ee4710505faaec202eefff0bc293d20ed75d5728ee9c2b876134b04",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (46 path variables; elim 0, HH 23, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 431))"
+      },
+      {
+        "case": "gf8-O4",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "cf23cbc26a114fa8ff40584344965aac2d7a549436dfe34ac928a7364441b373",
+        "input_artifact": {
+          "path": "inputs/gf8-candidate-all-wires.qc",
+          "sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+          "raw_sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf8-O4.qc",
+          "sha256": "b50166d7c964abb0e6e721b502fe68d099e960e809c90a6bcc6e3939d266311c",
+          "raw_sha256": "fc4eadf03ee4710505faaec202eefff0bc293d20ed75d5728ee9c2b876134b04",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (72 path variables; elim 0, HH 36, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1292))"
+      },
+      {
+        "case": "gf8-apf",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "6cd26337eb84c907f571926481239cbb71328bb9ba06bfe687f8c9f7e6fd6ce1",
+        "input_artifact": {
+          "path": "inputs/gf8-reference-all-wires.qc",
+          "sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+          "raw_sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf8-apf.qc",
+          "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+          "raw_sha256": "0bf3dce1ae8d62058c006f79d909f222d1e918ed676b89b3e4d9e06ec6f4c0cf",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (60 path variables; elim 0, HH 30, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 356))"
+      },
+      {
+        "case": "gf8-apf",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "636916f188308c852b33393e2f9207c726b53111aeb4435057926340c18b8093",
+        "input_artifact": {
+          "path": "inputs/gf8-candidate-all-wires.qc",
+          "sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+          "raw_sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf8-apf.qc",
+          "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+          "raw_sha256": "0bf3dce1ae8d62058c006f79d909f222d1e918ed676b89b3e4d9e06ec6f4c0cf",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (86 path variables; elim 0, HH 43, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1292))"
+      },
+      {
+        "case": "gf8-ppf",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "6cd26337eb84c907f571926481239cbb71328bb9ba06bfe687f8c9f7e6fd6ce1",
+        "input_artifact": {
+          "path": "inputs/gf8-reference-all-wires.qc",
+          "sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+          "raw_sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf8-ppf.qc",
+          "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+          "raw_sha256": "75f2936ee74e23f340217884a9d54b952918861087c1e06524a7881e3ffdc894",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (60 path variables; elim 0, HH 30, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 356))"
+      },
+      {
+        "case": "gf8-ppf",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "c0c4f52a19e9bd939ce9524a908054447c053f886e30f933bbcf7d587e299c7e",
+        "input_artifact": {
+          "path": "inputs/gf8-candidate-all-wires.qc",
+          "sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+          "raw_sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf8-ppf.qc",
+          "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+          "raw_sha256": "75f2936ee74e23f340217884a9d54b952918861087c1e06524a7881e3ffdc894",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (86 path variables; elim 0, HH 43, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1292))"
+      },
+      {
+        "case": "gf8-qpf",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "6cd26337eb84c907f571926481239cbb71328bb9ba06bfe687f8c9f7e6fd6ce1",
+        "input_artifact": {
+          "path": "inputs/gf8-reference-all-wires.qc",
+          "sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+          "raw_sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf8-qpf.qc",
+          "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+          "raw_sha256": "b11a22dee920840f82575c8a1baa646ae0e58d1ac360189e350011fa1d636b4b",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (60 path variables; elim 0, HH 30, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 356))"
+      },
+      {
+        "case": "gf8-qpf",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "636916f188308c852b33393e2f9207c726b53111aeb4435057926340c18b8093",
+        "input_artifact": {
+          "path": "inputs/gf8-candidate-all-wires.qc",
+          "sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+          "raw_sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf8-qpf.qc",
+          "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+          "raw_sha256": "b11a22dee920840f82575c8a1baa646ae0e58d1ac360189e350011fa1d636b4b",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (86 path variables; elim 0, HH 43, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1292))"
+      },
+      {
+        "case": "gf9-O2",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "c62ed77038cac3b5c5fcfaa79cdbf1aeb417c2c0734dbf530d4135235f40f74b",
+        "input_artifact": {
+          "path": "inputs/gf9-reference-all-wires.qc",
+          "sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+          "raw_sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf9-O2.qc",
+          "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+          "raw_sha256": "b1176a9eb48f21147ea2486e667f2f4cbdf2dadf70e7e594868e7a212182a2b4",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 301))"
+      },
+      {
+        "case": "gf9-O2",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "119711d8023a625745dbdef910c5f84beb7619fc5591ad0bf48075aa28861b6c",
+        "input_artifact": {
+          "path": "inputs/gf9-candidate-all-wires.qc",
+          "sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+          "raw_sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf9-O2.qc",
+          "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+          "raw_sha256": "b1176a9eb48f21147ea2486e667f2f4cbdf2dadf70e7e594868e7a212182a2b4",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (94 path variables; elim 0, HH 47, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1800))"
+      },
+      {
+        "case": "gf9-O3",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "c62ed77038cac3b5c5fcfaa79cdbf1aeb417c2c0734dbf530d4135235f40f74b",
+        "input_artifact": {
+          "path": "inputs/gf9-reference-all-wires.qc",
+          "sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+          "raw_sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf9-O3.qc",
+          "sha256": "02d51f4dccadd6f2478e2cf8849aacc03f0a574dd93b92dfd0c03a514dc5be22",
+          "raw_sha256": "81d519f37bbdaccc745692c51246725ed59ee0a4f0ee9947c94b7f4974b563b2",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 301))"
+      },
+      {
+        "case": "gf9-O3",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "119711d8023a625745dbdef910c5f84beb7619fc5591ad0bf48075aa28861b6c",
+        "input_artifact": {
+          "path": "inputs/gf9-candidate-all-wires.qc",
+          "sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+          "raw_sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf9-O3.qc",
+          "sha256": "02d51f4dccadd6f2478e2cf8849aacc03f0a574dd93b92dfd0c03a514dc5be22",
+          "raw_sha256": "81d519f37bbdaccc745692c51246725ed59ee0a4f0ee9947c94b7f4974b563b2",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (94 path variables; elim 0, HH 47, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1800))"
+      },
+      {
+        "case": "gf9-O4",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "0a890c786c8403b9bee70d1cde52a743574b3c1016f0fb4d1857548bb7f4c578",
+        "input_artifact": {
+          "path": "inputs/gf9-reference-all-wires.qc",
+          "sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+          "raw_sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf9-O4.qc",
+          "sha256": "02a334a2f5c53a17417aeccdf0e4992792b29da7b04b5559abdeee35d06cbf6c",
+          "raw_sha256": "4cd08c89ad2e1ab2a1b2fd558ed3d10b414ed6c3871ff7de4c930a18ab89253b",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 328))"
+      },
+      {
+        "case": "gf9-O4",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "d699259575872189adc664ba9e02261fba91983ea0f00b94408e2ed018e4be4c",
+        "input_artifact": {
+          "path": "inputs/gf9-candidate-all-wires.qc",
+          "sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+          "raw_sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf9-O4.qc",
+          "sha256": "02a334a2f5c53a17417aeccdf0e4992792b29da7b04b5559abdeee35d06cbf6c",
+          "raw_sha256": "4cd08c89ad2e1ab2a1b2fd558ed3d10b414ed6c3871ff7de4c930a18ab89253b",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (78 path variables; elim 0, HH 39, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1800))"
+      },
+      {
+        "case": "gf9-apf",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "c62ed77038cac3b5c5fcfaa79cdbf1aeb417c2c0734dbf530d4135235f40f74b",
+        "input_artifact": {
+          "path": "inputs/gf9-reference-all-wires.qc",
+          "sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+          "raw_sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf9-apf.qc",
+          "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+          "raw_sha256": "43f316b5bd0bbbabb1c46f90259f43ab96caa5ca282837a021dae426b481f98e",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 301))"
+      },
+      {
+        "case": "gf9-apf",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "119711d8023a625745dbdef910c5f84beb7619fc5591ad0bf48075aa28861b6c",
+        "input_artifact": {
+          "path": "inputs/gf9-candidate-all-wires.qc",
+          "sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+          "raw_sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf9-apf.qc",
+          "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+          "raw_sha256": "43f316b5bd0bbbabb1c46f90259f43ab96caa5ca282837a021dae426b481f98e",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (94 path variables; elim 0, HH 47, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1800))"
+      },
+      {
+        "case": "gf9-ppf",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "c62ed77038cac3b5c5fcfaa79cdbf1aeb417c2c0734dbf530d4135235f40f74b",
+        "input_artifact": {
+          "path": "inputs/gf9-reference-all-wires.qc",
+          "sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+          "raw_sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf9-ppf.qc",
+          "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+          "raw_sha256": "b26f7ca3105138702991d7643050fab36b67fe31e1612a9cf04d1e1512227258",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 301))"
+      },
+      {
+        "case": "gf9-ppf",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "119711d8023a625745dbdef910c5f84beb7619fc5591ad0bf48075aa28861b6c",
+        "input_artifact": {
+          "path": "inputs/gf9-candidate-all-wires.qc",
+          "sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+          "raw_sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf9-ppf.qc",
+          "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+          "raw_sha256": "b26f7ca3105138702991d7643050fab36b67fe31e1612a9cf04d1e1512227258",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (94 path variables; elim 0, HH 47, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1800))"
+      },
+      {
+        "case": "gf9-qpf",
+        "endpoint": "reference",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "c62ed77038cac3b5c5fcfaa79cdbf1aeb417c2c0734dbf530d4135235f40f74b",
+        "input_artifact": {
+          "path": "inputs/gf9-reference-all-wires.qc",
+          "sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+          "raw_sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf9-qpf.qc",
+          "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+          "raw_sha256": "64703f6247c96880f28d35800803ccb2c0fecba85b06587d1fda38b029403bd1",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 301))"
+      },
+      {
+        "case": "gf9-qpf",
+        "endpoint": "candidate",
+        "exit": 0,
+        "verdict": "EQUAL",
+        "log_sha256": "119711d8023a625745dbdef910c5f84beb7619fc5591ad0bf48075aa28861b6c",
+        "input_artifact": {
+          "path": "inputs/gf9-candidate-all-wires.qc",
+          "sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+          "raw_sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "output_artifact": {
+          "path": "outputs/gf9-qpf.qc",
+          "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+          "raw_sha256": "64703f6247c96880f28d35800803ccb2c0fecba85b06587d1fda38b029403bd1",
+          "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+        },
+        "verdict_detail": "EQUAL (B^-1 A reduces to a global phase w^0 times the identity (94 path variables; elim 0, HH 47, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1800))"
+      }
+    ]
+  },
+  "negative_controls": [
+    {
+      "case": "gf10-O2",
+      "n": 10,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 34,
+      "deleted_gate": "T* a9",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "5583bb4773d44d755181006181de146d5b504d34bfff08e39ad2bec436c68648",
+      "input_artifact": {
+        "path": "outputs/gf10-O2.qc",
+        "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+        "raw_sha256": "e59c6cdd5020b4962aef81f1f7664beb88291b9bd5fe713ef72492befc374dee",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf10-O2-first-T-deleted.qc",
+        "sha256": "6cddf38bb4856fa1879a164fb9ac70c6f13ed5da43deda20ccb43a1a05e4df83",
+        "raw_sha256": "dee2e9bc2c2af3e10a9e322dc4e27a7d16577951e4d8c2dcd3d797f7127b9e32",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf10-O3",
+      "n": 10,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 31,
+      "deleted_gate": "T c0",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "5583bb4773d44d755181006181de146d5b504d34bfff08e39ad2bec436c68648",
+      "input_artifact": {
+        "path": "outputs/gf10-O3.qc",
+        "sha256": "ee392e75ed9ccdae02cd07bfdd371bba57bec937f5d7ce6a3198705eb6a5a861",
+        "raw_sha256": "b2b91c391656050e7358631a2c8272bf2bcf8860e7379ffa49610433281ba3e7",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf10-O3-first-T-deleted.qc",
+        "sha256": "2c362ead564978ed82f2aa6b1c8cf1d43b6e641c54e93f19c53e12726026cade",
+        "raw_sha256": "a42cca020339f2809d5d1f4b220ea91da0df4f64efbcca34c8e20de5380bc1f6",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf10-O4",
+      "n": 10,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 70,
+      "deleted_gate": "T c0",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "5583bb4773d44d755181006181de146d5b504d34bfff08e39ad2bec436c68648",
+      "input_artifact": {
+        "path": "outputs/gf10-O4.qc",
+        "sha256": "2e415a03c4f3e78b6926baee6690ea986c29686e6552c5ff88b2895c700fa300",
+        "raw_sha256": "6700798020a481fea5db8004a9ba8f88b33778167e57df70fd42293fbf184cce",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf10-O4-first-T-deleted.qc",
+        "sha256": "e79a1de5711d3ceb131bb1011b74ddb3cb91176556a0a3ecb9ee405202cee09b",
+        "raw_sha256": "93a0ae7fdbad36dadc9c4682dc8deffed885c708c3cacd51890212a6dea9d023",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf10-apf",
+      "n": 10,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 34,
+      "deleted_gate": "T* a9",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "d94d1d2c336f77955bac3bd2dcf1b13d22539c60a990f3c2479dc9a46cf2b189",
+      "input_artifact": {
+        "path": "outputs/gf10-apf.qc",
+        "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+        "raw_sha256": "0452083bdd1a98d48397dc8b30c5171a21c10521e0170cd8e00023b2e1cc11d3",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf10-apf-first-T-deleted.qc",
+        "sha256": "6cddf38bb4856fa1879a164fb9ac70c6f13ed5da43deda20ccb43a1a05e4df83",
+        "raw_sha256": "b5f15f23b4d230a4372e040221fd2797a586e6e935df98b2891fa75b4d21afe7",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf10-ppf",
+      "n": 10,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 34,
+      "deleted_gate": "T* a9",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "5583bb4773d44d755181006181de146d5b504d34bfff08e39ad2bec436c68648",
+      "input_artifact": {
+        "path": "outputs/gf10-ppf.qc",
+        "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+        "raw_sha256": "00b31a8a462eb6b9caf1b931c24d9eb72661756460963a6c2dfddee19142f07b",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf10-ppf-first-T-deleted.qc",
+        "sha256": "6cddf38bb4856fa1879a164fb9ac70c6f13ed5da43deda20ccb43a1a05e4df83",
+        "raw_sha256": "2e3c69499a1076e8356fa231ebd2c9dced2b7ebb34895cd38119c46a8ad7e3ce",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf10-qpf",
+      "n": 10,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 34,
+      "deleted_gate": "T* a9",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "0cdeaa42288c67ee8034e476adfb18850cc8ef8f8d01bb78b23ae14eec16cdab",
+      "input_artifact": {
+        "path": "outputs/gf10-qpf.qc",
+        "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+        "raw_sha256": "3897b606874c434245500cca78bbdada94c287b5ad38453b827274d917764fb5",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf10-qpf-first-T-deleted.qc",
+        "sha256": "6cddf38bb4856fa1879a164fb9ac70c6f13ed5da43deda20ccb43a1a05e4df83",
+        "raw_sha256": "9f16654db29a8b698864a77f8c50320f2a13043d2b559d0c99257a31123a94f7",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf7-O2",
+      "n": 7,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 28,
+      "deleted_gate": "T* a6",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "6c703d51293feb878d7721257f96c9675a672437bfd2c8cf52dd862e88160837",
+      "input_artifact": {
+        "path": "outputs/gf7-O2.qc",
+        "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+        "raw_sha256": "033742bafe0568c61f056683b4fed3e07d474347522c44ecddc8ab2d15588d2f",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf7-O2-first-T-deleted.qc",
+        "sha256": "5adc6004964e9e3733f39e7b6af07dfcca6e690aaf922bafebe4b39f00977c8b",
+        "raw_sha256": "421d2b902dd60a334ad73f592809a35e56f8da7c1df0307f3cfc653358e65e3c",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 293))"
+    },
+    {
+      "case": "gf7-O3",
+      "n": 7,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 30,
+      "deleted_gate": "T* c0",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "5583bb4773d44d755181006181de146d5b504d34bfff08e39ad2bec436c68648",
+      "input_artifact": {
+        "path": "outputs/gf7-O3.qc",
+        "sha256": "9bd466448405b92274b7117ad151994970228b94104a4388cd2165600a8ee6d7",
+        "raw_sha256": "45d588702b22effbac95ac795d408f32e2a080385abafcf1062a2eb41723013d",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf7-O3-first-T-deleted.qc",
+        "sha256": "158678415757f3a1c4eaf142d561146fc9f3db33b5494870500634f319f944bb",
+        "raw_sha256": "6ee6a4c12cea9ccd7aa0c6e85aa4d7b1c4092d7521181afc201a139b40b47344",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf7-O4",
+      "n": 7,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 49,
+      "deleted_gate": "T c0",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "ae5b999d2cffc9e1aef8ce60bc6ee18f5d49ac65998c0b781b729cff632eea8f",
+      "input_artifact": {
+        "path": "outputs/gf7-O4.qc",
+        "sha256": "95292c6eb8270e35d79e018a53cdef63ceea712af8c66064068d617bfbc7f019",
+        "raw_sha256": "91f76d64133e62d2838f429ceb0cbd12ad75a0c1440cb67711ad6302210230aa",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf7-O4-first-T-deleted.qc",
+        "sha256": "ce7241955168a058eea1ffd2417f00eca38ba4b597146fa1b2c219836c6c4893",
+        "raw_sha256": "1b7d720d57b2f44a7b5666c03ead931c10c794ca5312d20a0dd36c2daac2066c",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 8192 + 4096 sqrt2, 2^h = 16384; 14 path variables left))"
+    },
+    {
+      "case": "gf7-apf",
+      "n": 7,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 28,
+      "deleted_gate": "T* a6",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "6c703d51293feb878d7721257f96c9675a672437bfd2c8cf52dd862e88160837",
+      "input_artifact": {
+        "path": "outputs/gf7-apf.qc",
+        "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+        "raw_sha256": "d2d40d4a33f4fa080ed35965d088ff6e85c85f24fd0146d71a189e98cea1829a",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf7-apf-first-T-deleted.qc",
+        "sha256": "5adc6004964e9e3733f39e7b6af07dfcca6e690aaf922bafebe4b39f00977c8b",
+        "raw_sha256": "27188dc4eaa44d847d583d061a0e5a21adb759d0023012b3f2f3db95c512cadb",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 293))"
+    },
+    {
+      "case": "gf7-ppf",
+      "n": 7,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 28,
+      "deleted_gate": "T* a6",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "90dc5151d4d1b8e03aeb2bb238996aac8529306c13a91bb4b59c4661e2dc4181",
+      "input_artifact": {
+        "path": "outputs/gf7-ppf.qc",
+        "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+        "raw_sha256": "36d9e322498d69257cf3cbf6b7178a77dffb018c5e49c9bbd2c154aad587fc05",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf7-ppf-first-T-deleted.qc",
+        "sha256": "5adc6004964e9e3733f39e7b6af07dfcca6e690aaf922bafebe4b39f00977c8b",
+        "raw_sha256": "90e89aaac293bf5f4d38011e4b2b3f7f263d4e378f08c19eed862249093c233a",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 293))"
+    },
+    {
+      "case": "gf7-qpf",
+      "n": 7,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 28,
+      "deleted_gate": "T* a6",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "6c703d51293feb878d7721257f96c9675a672437bfd2c8cf52dd862e88160837",
+      "input_artifact": {
+        "path": "outputs/gf7-qpf.qc",
+        "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+        "raw_sha256": "f30699667e33303e9a92d192cb729dd9880ac3ec05e270371c6d6e578e48748f",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf7-qpf-first-T-deleted.qc",
+        "sha256": "5adc6004964e9e3733f39e7b6af07dfcca6e690aaf922bafebe4b39f00977c8b",
+        "raw_sha256": "f26ece9130b5f562be9ebd335d2cef730f9c41644e4e6f970decda5c51305e40",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 293))"
+    },
+    {
+      "case": "gf8-O2",
+      "n": 8,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 30,
+      "deleted_gate": "T* a7",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "5583bb4773d44d755181006181de146d5b504d34bfff08e39ad2bec436c68648",
+      "input_artifact": {
+        "path": "outputs/gf8-O2.qc",
+        "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+        "raw_sha256": "6ec2589640284c07b9a7b365fb2febe6d24be61c007cc9fc12af2a37180eca06",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf8-O2-first-T-deleted.qc",
+        "sha256": "5db11ce8d744852189a3ed49bebadc6ef730224758ab8f84057e7092063506df",
+        "raw_sha256": "129f2cbad496c2066a4f90a5c3239a314549324b875cf31a18f1722b223088ec",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf8-O3",
+      "n": 8,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 29,
+      "deleted_gate": "T* c0",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "5583bb4773d44d755181006181de146d5b504d34bfff08e39ad2bec436c68648",
+      "input_artifact": {
+        "path": "outputs/gf8-O3.qc",
+        "sha256": "8320a41071244043edae0c0d043b62417bcd83bd1ba60c51f84bcb69cfaf77b5",
+        "raw_sha256": "98d88d6395500b1e966cefb0962fbeef6a67c8d58d6d57aa8ed3b22241266399",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf8-O3-first-T-deleted.qc",
+        "sha256": "c6a770c23823e6a890b0d6bb54be5a8438694894923d60f1662972a9f3f24bec",
+        "raw_sha256": "39fc5cfbef4b6015ea75c3b8a04dccebe9ef77a8180996b97164775e5989f997",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf8-O4",
+      "n": 8,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 72,
+      "deleted_gate": "T c0",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "d94d1d2c336f77955bac3bd2dcf1b13d22539c60a990f3c2479dc9a46cf2b189",
+      "input_artifact": {
+        "path": "outputs/gf8-O4.qc",
+        "sha256": "b50166d7c964abb0e6e721b502fe68d099e960e809c90a6bcc6e3939d266311c",
+        "raw_sha256": "fc4eadf03ee4710505faaec202eefff0bc293d20ed75d5728ee9c2b876134b04",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf8-O4-first-T-deleted.qc",
+        "sha256": "725d1a5ad31fd48942f7af5fd1bd14ffce070a2afffba698bdeb158aad45d297",
+        "raw_sha256": "f886f5125eff4c65db10d7987fc07384dcf58bf6f1f5e0ba324b439a89ea4ae4",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf8-apf",
+      "n": 8,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 30,
+      "deleted_gate": "T* a7",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "5583bb4773d44d755181006181de146d5b504d34bfff08e39ad2bec436c68648",
+      "input_artifact": {
+        "path": "outputs/gf8-apf.qc",
+        "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+        "raw_sha256": "0bf3dce1ae8d62058c006f79d909f222d1e918ed676b89b3e4d9e06ec6f4c0cf",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf8-apf-first-T-deleted.qc",
+        "sha256": "5db11ce8d744852189a3ed49bebadc6ef730224758ab8f84057e7092063506df",
+        "raw_sha256": "6c5c594a9caf081a0fd3e7a3a039aa4222d4d91b90587d83168bbc472b8c6e00",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf8-ppf",
+      "n": 8,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 30,
+      "deleted_gate": "T* a7",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "5583bb4773d44d755181006181de146d5b504d34bfff08e39ad2bec436c68648",
+      "input_artifact": {
+        "path": "outputs/gf8-ppf.qc",
+        "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+        "raw_sha256": "75f2936ee74e23f340217884a9d54b952918861087c1e06524a7881e3ffdc894",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf8-ppf-first-T-deleted.qc",
+        "sha256": "5db11ce8d744852189a3ed49bebadc6ef730224758ab8f84057e7092063506df",
+        "raw_sha256": "72a9f0c636bdd2b6642c3967ea6d4669d645ad31b38faf84bf2fe4f501cd8b17",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf8-qpf",
+      "n": 8,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 30,
+      "deleted_gate": "T* a7",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "5583bb4773d44d755181006181de146d5b504d34bfff08e39ad2bec436c68648",
+      "input_artifact": {
+        "path": "outputs/gf8-qpf.qc",
+        "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+        "raw_sha256": "b11a22dee920840f82575c8a1baa646ae0e58d1ac360189e350011fa1d636b4b",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf8-qpf-first-T-deleted.qc",
+        "sha256": "5db11ce8d744852189a3ed49bebadc6ef730224758ab8f84057e7092063506df",
+        "raw_sha256": "6f6a896350d6a7cb18d15c259d975e1cf31d31b351dfbde2c26756b462b8e1e1",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf9-O2",
+      "n": 9,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 30,
+      "deleted_gate": "T a8",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "a00dad493cd285de082848135a47e4d1b861037fc670b4d3d6be6c80fd3d8d61",
+      "input_artifact": {
+        "path": "outputs/gf9-O2.qc",
+        "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+        "raw_sha256": "b1176a9eb48f21147ea2486e667f2f4cbdf2dadf70e7e594868e7a212182a2b4",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf9-O2-first-T-deleted.qc",
+        "sha256": "c899afe6f87efa7e7a472a746d7ad2dbc525bf745b86e831900aacf11dcea471",
+        "raw_sha256": "d2c7f94c2b7215ce51dbec122ad7b540dd931cb0e00f154b0b1ff63c7500da96",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 302))"
+    },
+    {
+      "case": "gf9-O3",
+      "n": 9,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 31,
+      "deleted_gate": "T* c0",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "5583bb4773d44d755181006181de146d5b504d34bfff08e39ad2bec436c68648",
+      "input_artifact": {
+        "path": "outputs/gf9-O3.qc",
+        "sha256": "02d51f4dccadd6f2478e2cf8849aacc03f0a574dd93b92dfd0c03a514dc5be22",
+        "raw_sha256": "81d519f37bbdaccc745692c51246725ed59ee0a4f0ee9947c94b7f4974b563b2",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf9-O3-first-T-deleted.qc",
+        "sha256": "83f5a9f61fcea0b42d34c6ac1b04363ba2c6e79aef5c6b4d04070dcb0c86c8de",
+        "raw_sha256": "00cce32ea1b3be18a6665f9f5b38a299b507b1914126a785782dc645f3f8fd9f",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf9-O4",
+      "n": 9,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 57,
+      "deleted_gate": "T* c0",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "5583bb4773d44d755181006181de146d5b504d34bfff08e39ad2bec436c68648",
+      "input_artifact": {
+        "path": "outputs/gf9-O4.qc",
+        "sha256": "02a334a2f5c53a17417aeccdf0e4992792b29da7b04b5559abdeee35d06cbf6c",
+        "raw_sha256": "4cd08c89ad2e1ab2a1b2fd558ed3d10b414ed6c3871ff7de4c930a18ab89253b",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf9-O4-first-T-deleted.qc",
+        "sha256": "a72012bf7452d08d1e143f1c06d2e506439173a6827a5d512f06698123233f9a",
+        "raw_sha256": "e472677c3084eb9d0624ebdbec37c338f3cb01aedf64f0d78db21d9727012e47",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))"
+    },
+    {
+      "case": "gf9-apf",
+      "n": 9,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 30,
+      "deleted_gate": "T a8",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "a00dad493cd285de082848135a47e4d1b861037fc670b4d3d6be6c80fd3d8d61",
+      "input_artifact": {
+        "path": "outputs/gf9-apf.qc",
+        "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+        "raw_sha256": "43f316b5bd0bbbabb1c46f90259f43ab96caa5ca282837a021dae426b481f98e",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf9-apf-first-T-deleted.qc",
+        "sha256": "c899afe6f87efa7e7a472a746d7ad2dbc525bf745b86e831900aacf11dcea471",
+        "raw_sha256": "fc568441e7fbbf74ee187db921af10fb56f583c69b060242f749bc967cf8c32c",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 302))"
+    },
+    {
+      "case": "gf9-ppf",
+      "n": 9,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 30,
+      "deleted_gate": "T a8",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "a00dad493cd285de082848135a47e4d1b861037fc670b4d3d6be6c80fd3d8d61",
+      "input_artifact": {
+        "path": "outputs/gf9-ppf.qc",
+        "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+        "raw_sha256": "b26f7ca3105138702991d7643050fab36b67fe31e1612a9cf04d1e1512227258",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf9-ppf-first-T-deleted.qc",
+        "sha256": "c899afe6f87efa7e7a472a746d7ad2dbc525bf745b86e831900aacf11dcea471",
+        "raw_sha256": "9c6059ed406a2c4d59ed39bb777a64657705e4fe27d9c32f5b524b3053a32303",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 302))"
+    },
+    {
+      "case": "gf9-qpf",
+      "n": 9,
+      "mutation": "remove first T or T* gate",
+      "deleted_line": 30,
+      "deleted_gate": "T a8",
+      "exit": 1,
+      "verdict": "NOT_EQUAL",
+      "log_sha256": "a00dad493cd285de082848135a47e4d1b861037fc670b4d3d6be6c80fd3d8d61",
+      "input_artifact": {
+        "path": "outputs/gf9-qpf.qc",
+        "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+        "raw_sha256": "64703f6247c96880f28d35800803ccb2c0fecba85b06587d1fda38b029403bd1",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "output_artifact": {
+        "path": "controls/gf9-qpf-first-T-deleted.qc",
+        "sha256": "c899afe6f87efa7e7a472a746d7ad2dbc525bf745b86e831900aacf11dcea471",
+        "raw_sha256": "c984e78593c103a275138b4d428b63961a4bcf3a80b1498016876d0e5db7f6aa",
+        "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+      },
+      "verdict_detail": "NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 302))"
+    }
+  ],
+  "summary": {
+    "optimizer_calls": 24,
+    "optimizer_successes": 24,
+    "modes": [
+      "O2",
+      "O3",
+      "O4",
+      "apf",
+      "qpf",
+      "ppf"
+    ],
+    "feynman_t_counts_every_mode": [
+      217,
+      264,
+      351,
+      410
+    ],
+    "ours_t_counts": [
+      103,
+      113,
+      139,
+      177
+    ],
+    "summed_feynman": 1242,
+    "summed_ours": 532,
+    "summed_reduction_percent": 57.1658615136876,
+    "positive_comparisons": 48,
+    "positive_equal_w0": 48,
+    "negative_controls": 24,
+    "negative_rejected": 24
+  },
+  "limits_of_claim": [
+    "Pinned upstream commit with documented import-only build compatibility patch; not an unmodified build.",
+    "Six explicit strategies, not all pass combinations or an optimality claim.",
+    "Four selected GF circuits, not the entire Feynman suite or the historical33 Richard tests.",
+    "T and T-adjoint count only, with no remaining non-Clifford primitive that escapes that count.",
+    "Full-unitary same-wire comparison on arbitrary inputs, including exact global phase.",
+    "Public pathverify proof is separate from independent upstream feynver and QCEC checks; this receipt does not claim those checks passed.",
+    "Resource limits did not interrupt any optimization or proof; no wall cap was imposed."
+  ],
+  "manifest": [
+    {
+      "path": "inputs/gf7-reference-all-wires.qc",
+      "sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+      "raw_sha256": "f0bf6d32849850a4bc49a4695d21f23b97081f5111df48a5d34c798deb16e1f0",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "inputs/gf7-candidate-all-wires.qc",
+      "sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+      "raw_sha256": "37b579840b1eef6f708045e5e46ce8cd53a6eec5d8f6dbcf2558f465dd8e2343",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "inputs/gf8-reference-all-wires.qc",
+      "sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+      "raw_sha256": "b9d1d5274deb6099f2c6b6bccea3946501530ca2ad7819dd9fc3701760ee21cf",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "inputs/gf8-candidate-all-wires.qc",
+      "sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+      "raw_sha256": "1e5c207b0bb25c2c5f36c708c70f7b9e39879f008c620f5e1bb5732014c649ca",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "inputs/gf9-reference-all-wires.qc",
+      "sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+      "raw_sha256": "ec46c04d206fbdc2b03b3e60dc9c3b3e3f6f41a451edbcb461b05735ebc44e24",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "inputs/gf9-candidate-all-wires.qc",
+      "sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+      "raw_sha256": "cceeceab5e55b488381db8a24f91a341cb0bffe1d1a9714f79e83c8856d419e0",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "inputs/gf10-reference-all-wires.qc",
+      "sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+      "raw_sha256": "c89e8f829cac7900d890f1a321c87486173bc3513c050000fb182e1a225eb528",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "inputs/gf10-candidate-all-wires.qc",
+      "sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+      "raw_sha256": "ff84309ae8cea69d44d35b85e6f7f2cd725c488dbed3b94cdee5ca392cbfe33d",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf10-O2.qc",
+      "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+      "raw_sha256": "e59c6cdd5020b4962aef81f1f7664beb88291b9bd5fe713ef72492befc374dee",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf10-O3.qc",
+      "sha256": "ee392e75ed9ccdae02cd07bfdd371bba57bec937f5d7ce6a3198705eb6a5a861",
+      "raw_sha256": "b2b91c391656050e7358631a2c8272bf2bcf8860e7379ffa49610433281ba3e7",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf10-O4.qc",
+      "sha256": "2e415a03c4f3e78b6926baee6690ea986c29686e6552c5ff88b2895c700fa300",
+      "raw_sha256": "6700798020a481fea5db8004a9ba8f88b33778167e57df70fd42293fbf184cce",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf10-apf.qc",
+      "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+      "raw_sha256": "0452083bdd1a98d48397dc8b30c5171a21c10521e0170cd8e00023b2e1cc11d3",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf10-ppf.qc",
+      "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+      "raw_sha256": "00b31a8a462eb6b9caf1b931c24d9eb72661756460963a6c2dfddee19142f07b",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf10-qpf.qc",
+      "sha256": "bc6e0f32a7feceae62e70dcbbac51721dbf88bb9c25e847ddbf08d08237b420b",
+      "raw_sha256": "3897b606874c434245500cca78bbdada94c287b5ad38453b827274d917764fb5",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf7-O2.qc",
+      "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+      "raw_sha256": "033742bafe0568c61f056683b4fed3e07d474347522c44ecddc8ab2d15588d2f",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf7-O3.qc",
+      "sha256": "9bd466448405b92274b7117ad151994970228b94104a4388cd2165600a8ee6d7",
+      "raw_sha256": "45d588702b22effbac95ac795d408f32e2a080385abafcf1062a2eb41723013d",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf7-O4.qc",
+      "sha256": "95292c6eb8270e35d79e018a53cdef63ceea712af8c66064068d617bfbc7f019",
+      "raw_sha256": "91f76d64133e62d2838f429ceb0cbd12ad75a0c1440cb67711ad6302210230aa",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf7-apf.qc",
+      "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+      "raw_sha256": "d2d40d4a33f4fa080ed35965d088ff6e85c85f24fd0146d71a189e98cea1829a",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf7-ppf.qc",
+      "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+      "raw_sha256": "36d9e322498d69257cf3cbf6b7178a77dffb018c5e49c9bbd2c154aad587fc05",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf7-qpf.qc",
+      "sha256": "43858a74776b04e6ca00fdd1ddde54ffac2ecc073cc8a7360dff3f3778da1eee",
+      "raw_sha256": "f30699667e33303e9a92d192cb729dd9880ac3ec05e270371c6d6e578e48748f",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf8-O2.qc",
+      "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+      "raw_sha256": "6ec2589640284c07b9a7b365fb2febe6d24be61c007cc9fc12af2a37180eca06",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf8-O3.qc",
+      "sha256": "8320a41071244043edae0c0d043b62417bcd83bd1ba60c51f84bcb69cfaf77b5",
+      "raw_sha256": "98d88d6395500b1e966cefb0962fbeef6a67c8d58d6d57aa8ed3b22241266399",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf8-O4.qc",
+      "sha256": "b50166d7c964abb0e6e721b502fe68d099e960e809c90a6bcc6e3939d266311c",
+      "raw_sha256": "fc4eadf03ee4710505faaec202eefff0bc293d20ed75d5728ee9c2b876134b04",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf8-apf.qc",
+      "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+      "raw_sha256": "0bf3dce1ae8d62058c006f79d909f222d1e918ed676b89b3e4d9e06ec6f4c0cf",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf8-ppf.qc",
+      "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+      "raw_sha256": "75f2936ee74e23f340217884a9d54b952918861087c1e06524a7881e3ffdc894",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf8-qpf.qc",
+      "sha256": "74e52c0529b7de46e475dfd08b264d3a808d0fae93cb056db10c8c3d759cfb6e",
+      "raw_sha256": "b11a22dee920840f82575c8a1baa646ae0e58d1ac360189e350011fa1d636b4b",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf9-O2.qc",
+      "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+      "raw_sha256": "b1176a9eb48f21147ea2486e667f2f4cbdf2dadf70e7e594868e7a212182a2b4",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf9-O3.qc",
+      "sha256": "02d51f4dccadd6f2478e2cf8849aacc03f0a574dd93b92dfd0c03a514dc5be22",
+      "raw_sha256": "81d519f37bbdaccc745692c51246725ed59ee0a4f0ee9947c94b7f4974b563b2",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf9-O4.qc",
+      "sha256": "02a334a2f5c53a17417aeccdf0e4992792b29da7b04b5559abdeee35d06cbf6c",
+      "raw_sha256": "4cd08c89ad2e1ab2a1b2fd558ed3d10b414ed6c3871ff7de4c930a18ab89253b",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf9-apf.qc",
+      "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+      "raw_sha256": "43f316b5bd0bbbabb1c46f90259f43ab96caa5ca282837a021dae426b481f98e",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf9-ppf.qc",
+      "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+      "raw_sha256": "b26f7ca3105138702991d7643050fab36b67fe31e1612a9cf04d1e1512227258",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "outputs/gf9-qpf.qc",
+      "sha256": "3a48d4f7cfd8e9e068802b5cd6f533933d82eba3e8faeda3b233f98bbcf8e625",
+      "raw_sha256": "64703f6247c96880f28d35800803ccb2c0fecba85b06587d1fda38b029403bd1",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf10-O2-first-T-deleted.qc",
+      "sha256": "6cddf38bb4856fa1879a164fb9ac70c6f13ed5da43deda20ccb43a1a05e4df83",
+      "raw_sha256": "dee2e9bc2c2af3e10a9e322dc4e27a7d16577951e4d8c2dcd3d797f7127b9e32",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf10-O3-first-T-deleted.qc",
+      "sha256": "2c362ead564978ed82f2aa6b1c8cf1d43b6e641c54e93f19c53e12726026cade",
+      "raw_sha256": "a42cca020339f2809d5d1f4b220ea91da0df4f64efbcca34c8e20de5380bc1f6",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf10-O4-first-T-deleted.qc",
+      "sha256": "e79a1de5711d3ceb131bb1011b74ddb3cb91176556a0a3ecb9ee405202cee09b",
+      "raw_sha256": "93a0ae7fdbad36dadc9c4682dc8deffed885c708c3cacd51890212a6dea9d023",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf10-apf-first-T-deleted.qc",
+      "sha256": "6cddf38bb4856fa1879a164fb9ac70c6f13ed5da43deda20ccb43a1a05e4df83",
+      "raw_sha256": "b5f15f23b4d230a4372e040221fd2797a586e6e935df98b2891fa75b4d21afe7",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf10-ppf-first-T-deleted.qc",
+      "sha256": "6cddf38bb4856fa1879a164fb9ac70c6f13ed5da43deda20ccb43a1a05e4df83",
+      "raw_sha256": "2e3c69499a1076e8356fa231ebd2c9dced2b7ebb34895cd38119c46a8ad7e3ce",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf10-qpf-first-T-deleted.qc",
+      "sha256": "6cddf38bb4856fa1879a164fb9ac70c6f13ed5da43deda20ccb43a1a05e4df83",
+      "raw_sha256": "9f16654db29a8b698864a77f8c50320f2a13043d2b559d0c99257a31123a94f7",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf7-O2-first-T-deleted.qc",
+      "sha256": "5adc6004964e9e3733f39e7b6af07dfcca6e690aaf922bafebe4b39f00977c8b",
+      "raw_sha256": "421d2b902dd60a334ad73f592809a35e56f8da7c1df0307f3cfc653358e65e3c",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf7-O3-first-T-deleted.qc",
+      "sha256": "158678415757f3a1c4eaf142d561146fc9f3db33b5494870500634f319f944bb",
+      "raw_sha256": "6ee6a4c12cea9ccd7aa0c6e85aa4d7b1c4092d7521181afc201a139b40b47344",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf7-O4-first-T-deleted.qc",
+      "sha256": "ce7241955168a058eea1ffd2417f00eca38ba4b597146fa1b2c219836c6c4893",
+      "raw_sha256": "1b7d720d57b2f44a7b5666c03ead931c10c794ca5312d20a0dd36c2daac2066c",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf7-apf-first-T-deleted.qc",
+      "sha256": "5adc6004964e9e3733f39e7b6af07dfcca6e690aaf922bafebe4b39f00977c8b",
+      "raw_sha256": "27188dc4eaa44d847d583d061a0e5a21adb759d0023012b3f2f3db95c512cadb",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf7-ppf-first-T-deleted.qc",
+      "sha256": "5adc6004964e9e3733f39e7b6af07dfcca6e690aaf922bafebe4b39f00977c8b",
+      "raw_sha256": "90e89aaac293bf5f4d38011e4b2b3f7f263d4e378f08c19eed862249093c233a",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf7-qpf-first-T-deleted.qc",
+      "sha256": "5adc6004964e9e3733f39e7b6af07dfcca6e690aaf922bafebe4b39f00977c8b",
+      "raw_sha256": "f26ece9130b5f562be9ebd335d2cef730f9c41644e4e6f970decda5c51305e40",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf8-O2-first-T-deleted.qc",
+      "sha256": "5db11ce8d744852189a3ed49bebadc6ef730224758ab8f84057e7092063506df",
+      "raw_sha256": "129f2cbad496c2066a4f90a5c3239a314549324b875cf31a18f1722b223088ec",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf8-O3-first-T-deleted.qc",
+      "sha256": "c6a770c23823e6a890b0d6bb54be5a8438694894923d60f1662972a9f3f24bec",
+      "raw_sha256": "39fc5cfbef4b6015ea75c3b8a04dccebe9ef77a8180996b97164775e5989f997",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf8-O4-first-T-deleted.qc",
+      "sha256": "725d1a5ad31fd48942f7af5fd1bd14ffce070a2afffba698bdeb158aad45d297",
+      "raw_sha256": "f886f5125eff4c65db10d7987fc07384dcf58bf6f1f5e0ba324b439a89ea4ae4",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf8-apf-first-T-deleted.qc",
+      "sha256": "5db11ce8d744852189a3ed49bebadc6ef730224758ab8f84057e7092063506df",
+      "raw_sha256": "6c5c594a9caf081a0fd3e7a3a039aa4222d4d91b90587d83168bbc472b8c6e00",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf8-ppf-first-T-deleted.qc",
+      "sha256": "5db11ce8d744852189a3ed49bebadc6ef730224758ab8f84057e7092063506df",
+      "raw_sha256": "72a9f0c636bdd2b6642c3967ea6d4669d645ad31b38faf84bf2fe4f501cd8b17",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf8-qpf-first-T-deleted.qc",
+      "sha256": "5db11ce8d744852189a3ed49bebadc6ef730224758ab8f84057e7092063506df",
+      "raw_sha256": "6f6a896350d6a7cb18d15c259d975e1cf31d31b351dfbde2c26756b462b8e1e1",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf9-O2-first-T-deleted.qc",
+      "sha256": "c899afe6f87efa7e7a472a746d7ad2dbc525bf745b86e831900aacf11dcea471",
+      "raw_sha256": "d2c7f94c2b7215ce51dbec122ad7b540dd931cb0e00f154b0b1ff63c7500da96",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf9-O3-first-T-deleted.qc",
+      "sha256": "83f5a9f61fcea0b42d34c6ac1b04363ba2c6e79aef5c6b4d04070dcb0c86c8de",
+      "raw_sha256": "00cce32ea1b3be18a6665f9f5b38a299b507b1914126a785782dc645f3f8fd9f",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf9-O4-first-T-deleted.qc",
+      "sha256": "a72012bf7452d08d1e143f1c06d2e506439173a6827a5d512f06698123233f9a",
+      "raw_sha256": "e472677c3084eb9d0624ebdbec37c338f3cb01aedf64f0d78db21d9727012e47",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf9-apf-first-T-deleted.qc",
+      "sha256": "c899afe6f87efa7e7a472a746d7ad2dbc525bf745b86e831900aacf11dcea471",
+      "raw_sha256": "fc568441e7fbbf74ee187db921af10fb56f583c69b060242f749bc967cf8c32c",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf9-ppf-first-T-deleted.qc",
+      "sha256": "c899afe6f87efa7e7a472a746d7ad2dbc525bf745b86e831900aacf11dcea471",
+      "raw_sha256": "9c6059ed406a2c4d59ed39bb777a64657705e4fe27d9c32f5b524b3053a32303",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    },
+    {
+      "path": "controls/gf9-qpf-first-T-deleted.qc",
+      "sha256": "c899afe6f87efa7e7a472a746d7ad2dbc525bf745b86e831900aacf11dcea471",
+      "raw_sha256": "c984e78593c103a275138b4d428b63961a4bcf3a80b1498016876d0e5db7f6aa",
+      "normalization": "Removed comment lines only; declarations and gate bytes unchanged."
+    }
+  ],
+  "combined_log_sha256": "b6eda558d331360329aaa9d12d30d60a281ea6cdfbb631f5c25a37d9d1efc923",
+  "license": {
+    "path": "Feynman-LICENSE.md",
+    "sha256": "a31053aba02848d660852087a5c7e1963ded2b3f500269911008d138967cbd03",
+    "source_url": "https://raw.githubusercontent.com/meamy/feynman/d2c382a2ab43a40a87f12f4255645bbb55f704f8/LICENSE.md"
+  },
+  "portable_replay": {
+    "default_command": "sh replay.sh",
+    "proof_command": "sh replay.sh --verifier /absolute/path/to/pathverify",
+    "implementation": "POSIX shell and awk; sha256sum for SHA-256 checks; no Python required.",
+    "default_scope": "Verify bundled hashes, strict structure, arbitrary matching wire domain, and counts of all24 retained optimized outputs.",
+    "proof_scope": "Optionally replay48 EQUAL w^0 checks and24 NOT_EQUAL first-T-deletion controls. Commands use retained circuits and do not rerun Feynman.",
+    "source_of_expected_data": "output-counts.tsv and proof-cases.tsv are exact projections of this receipt, not a new measurement."
+  }
+}

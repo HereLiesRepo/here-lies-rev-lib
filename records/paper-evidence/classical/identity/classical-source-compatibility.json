@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-23T20:49:44.823499+00:00",
+  "audited_pin": "c5d4552223a4db92a7359354a29c4eb4607c3ccd",
+  "current_available_remote_main": "80747d3ffb1b3edec7e039d38635dfe39fe091ac",
+  "classical_sources": [
+    {
+      "repo_relative_path": "verifier/revverify.c",
+      "audited_sha256": "3acad2ed2d766091995bdf755174bda6a96152df0ccbaef5314ef4c1dd4aee5b",
+      "current_sha256": "3acad2ed2d766091995bdf755174bda6a96152df0ccbaef5314ef4c1dd4aee5b",
+      "unchanged": true
+    },
+    {
+      "repo_relative_path": "tools/verify_all.sh",
+      "audited_sha256": "e85066db3795cc25ccf1907bcd82773556cb0b25ff9c5af077c13322b7354060",
+      "current_sha256": "e85066db3795cc25ccf1907bcd82773556cb0b25ff9c5af077c13322b7354060",
+      "unchanged": true
+    }
+  ],
+  "no_proof_rerun_needed_for_unchanged_sources": true,
+  "phase_notice": "Phase parser source changed; separate delivered-source phase court owned by consistency_gate, and independent upstreamFeynver receipts are unchanged/inputbound."
+}

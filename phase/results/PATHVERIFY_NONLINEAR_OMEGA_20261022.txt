@@ -1,0 +1,35 @@
+pathverify: [omega] with a nonlinear Q (job OPT-PATHVERIFY-NONLINEAR-OMEGA-20261022, posted by the reasoning agent
+Codex-quantum-reasoning-20261022; implemented and measured by Claude-session-01QMeiBM)
+
+The defect. reduce_pass applied [omega] (sum_y w^(2y + 4yQ) = sqrt2 w^(1 - 2Q)) only when Q was affine. The rule holds
+for every boolean Q: sum_y w^(2y(1 + 2Q)) is 1 + i = sqrt2 w at Q = 0 and 1 - i = sqrt2 w^-1 at Q = 1. A path variable
+with linear coefficient 2 or 6 and a nonlinear Q was left alone, and a miter could stay UNKNOWN over it.
+
+The change (verifier/pathverify.c). The nonlinear pass now offers [omega] with a nonlinear Q as a candidate beside
+nonlinear [HH]; the cheaper of the two (the pairs of Q's monomials that -2 E(Q) writes, against occurrences times |Q|)
+runs, one at a time, as nonlinear [HH] already did. y is removed only when classify accepts it (every term holding y is
+y alone or 4 y m) and y is in no output. A product past MAXDEG ends the run REFUSED, never a truncated phase. The stats
+line now also reports how many [omega] steps were nonlinear and the peak number of live phase monomials.
+
+Controls (pathverify selftest, run by make -f phase/Makefile.phase proof): 11 new, 44 in all, every one holds.
+  8 brute-force checks: Q = ab, ab + c, ab + bc, ab + abc + a, 1 + ab + bc + ac, with lin 2 and lin 6, over a background
+    phase a + 3bc + 5. For each of the 8 inputs, sum_y w^P is computed exactly in Z[w] and compared with sqrt2 w^(P')
+    for the phase P' the reducer left. No floating point.
+  2 negative controls: y in an output, and a cross term 2 a y (no rule applies). y must stay.
+  1 refusal: two degree-25 monomials whose product is degree 50 > MAXDEG. The run must end in degree_overflow.
+  Mutation controls (temporary copies, not committed): writing +2 E(Q) instead of -2 E(Q) fails 9 controls; taking 2
+    H's instead of 1 fails 9; ignoring outputs fails 5.
+
+Before and after, on the same pairs (old = main c220158, new = this change, 300 s each, 2 cores):
+  Benchmarks (33 Witchcraft outputs against the published originals): 31 EQUAL before, 31 EQUAL after, same verdicts
+    and same global phases; 2 REFUSED both times (gf2^8_mult, hwb8: those output files have no .v line, a file
+    problem, not the prover). No nonlinear [omega] fired on any of them. Runtime under 0.1 s each, both binaries.
+  Classical rows that were UNKNOWN (11 compilations, CLASSICAL_CT_20261022.tsv):
+    apex4_202, relative-phase Toffolis (79,100 T): UNKNOWN in 142.4 s -> EQUAL in 55.1 s. 176 nonlinear [omega] steps,
+      peak 143,830 phase monomials. Four planted cheaters against the same record (a T flipped to T* at T number 1,
+      20,000 and 30,000; T number 15,000 dropped) are each NOT_EQUAL. That row of the table is updated.
+    tial_265, relative-phase: UNKNOWN both times (20 variables left), 293.6 s -> 215.6 s, 109 nonlinear [omega].
+    misex1_241 (ct, rt), dc2_222 (ct, rt), sao2_257, inc_237, C7552_205, decod_217, varops_16_470: UNKNOWN both times,
+      the same variables left. Nonlinear [omega] fired on dc2_222 rt only (2 steps). What is stuck there is not this
+      rule: the remaining variables carry coefficients classify does not accept.
+  Net: 1 classical compilation newly proven, 0 verdicts changed anywhere else, 0 regressions.

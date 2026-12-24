@@ -1,0 +1,151 @@
+=== n7_positive_zx ===
+{"n": 7, "kind": "positive", "method": "zx", "a": "experiment/n7_reference.qasm", "b": "experiment/n7_record.qasm", "configuration": {"application": {"alternating": "proportional", "construction": "proportional", "profile": "cost_function", "simulation": "proportional"}, "execution": {"method": "auto", "nthreads": 1, "parallel": false, "run_alternating_checker": false, "run_construction_checker": false, "run_hsf_checker": false, "run_simulation_checker": false, "run_zx_checker": true, "timeout": 30.0, "tolerance": 2.2737367544323206e-13}, "functionality": {"approximate_checking_threshold": 1e-08, "check_approximate_equivalence": false, "check_partial_equivalence": false, "trace_threshold": 1e-08}, "optimizations": {"backpropagate_output_permutation": false, "elide_permutations": true, "fuse_consecutive_single_qubit_gates": true, "reconstruct_swaps": true, "remove_diagonal_gates_before_measure": false, "reorder_operations": true, "transform_dynamic_circuit": false}, "parameterized": {"additional_instantiations": 0, "tolerance": 1e-12}, "simulation": {"fidelity_threshold": 1e-08, "max_sims": 16, "seed": 0, "state_type": "computational_basis"}}, "mqt_qcec": "3.11.0", "mqt_core": "3.11.0", "python": "3.12.14", "affinity": [0], "memory_limit_bytes": 2147483648, "ancillas": 0, "garbage": 0, "arbitrary_wires": 21, "start_utc": "2026-10-23T17:33:46Z"}
+{
+  "check_time": 0.154652827,
+  "checkers": [
+    {
+      "checker": "zx",
+      "equivalence": "probably_not_equivalent",
+      "runtime": 0.129552898
+    }
+  ],
+  "equivalence": "probably_not_equivalent",
+  "parameterized": {
+    "performed_instantiations": 0
+  },
+  "preprocessing_time": 0.007131806
+}
+manager-tools run: class=heavy priority=owner cpus=0-1 slot=0+1 queue_wait=0.0s wall=1.1s peak_rss=34MB exit=0
+
+=== n7_positive_dd ===
+{"n": 7, "kind": "positive", "method": "dd", "a": "experiment/n7_reference.qasm", "b": "experiment/n7_record.qasm", "configuration": {"application": {"alternating": "proportional", "construction": "proportional", "profile": "cost_function", "simulation": "proportional"}, "execution": {"method": "auto", "nthreads": 1, "parallel": false, "run_alternating_checker": true, "run_construction_checker": false, "run_hsf_checker": false, "run_simulation_checker": false, "run_zx_checker": false, "timeout": 599.0, "tolerance": 2.2737367544323206e-13}, "functionality": {"approximate_checking_threshold": 1e-08, "check_approximate_equivalence": false, "check_partial_equivalence": false, "trace_threshold": 1e-08}, "optimizations": {"backpropagate_output_permutation": false, "elide_permutations": true, "fuse_consecutive_single_qubit_gates": true, "reconstruct_swaps": true, "remove_diagonal_gates_before_measure": false, "reorder_operations": true, "transform_dynamic_circuit": false}, "parameterized": {"additional_instantiations": 0, "tolerance": 1e-12}, "simulation": {"fidelity_threshold": 1e-08, "max_sims": 16, "seed": 0, "state_type": "computational_basis"}}, "mqt_qcec": "3.11.0", "mqt_core": "3.11.0", "python": "3.12.14", "affinity": [0], "memory_limit_bytes": 2147483648, "ancillas": 0, "garbage": 0, "arbitrary_wires": 21, "start_utc": "2026-10-23T17:34:00Z"}
+manager-tools run: class=heavy priority=owner cpus=0-1 slot=0+1 queue_wait=0.0s wall=610.0s peak_rss=217MB exit=124
+
+=== n7_local_negative_dd ===
+{"n": 7, "kind": "local_negative", "method": "dd", "a": "experiment/n7_record.qasm", "b": "experiment/n7_record_dropT.qasm", "configuration": {"application": {"alternating": "proportional", "construction": "proportional", "profile": "cost_function", "simulation": "proportional"}, "execution": {"method": "auto", "nthreads": 1, "parallel": false, "run_alternating_checker": true, "run_construction_checker": false, "run_hsf_checker": false, "run_simulation_checker": false, "run_zx_checker": false, "timeout": 29.0, "tolerance": 2.2737367544323206e-13}, "functionality": {"approximate_checking_threshold": 1e-08, "check_approximate_equivalence": false, "check_partial_equivalence": false, "trace_threshold": 1e-08}, "optimizations": {"backpropagate_output_permutation": false, "elide_permutations": true, "fuse_consecutive_single_qubit_gates": true, "reconstruct_swaps": true, "remove_diagonal_gates_before_measure": false, "reorder_operations": true, "transform_dynamic_circuit": false}, "parameterized": {"additional_instantiations": 0, "tolerance": 1e-12}, "simulation": {"fidelity_threshold": 1e-08, "max_sims": 16, "seed": 0, "state_type": "computational_basis"}}, "mqt_qcec": "3.11.0", "mqt_core": "3.11.0", "python": "3.12.14", "affinity": [0], "memory_limit_bytes": 2147483648, "ancillas": 0, "garbage": 0, "arbitrary_wires": 21, "start_utc": "2026-10-23T17:44:50Z"}
+{
+  "check_time": 0.33021933,
+  "checkers": [
+    {
+      "checker": "decision_diagram_alternating",
+      "equivalence": "not_equivalent",
+      "runtime": 0.253430547
+    }
+  ],
+  "equivalence": "not_equivalent",
+  "parameterized": {
+    "performed_instantiations": 0
+  },
+  "preprocessing_time": 0.012140801
+}
+
+=== n8_positive_zx ===
+{"n": 8, "kind": "positive", "method": "zx", "a": "experiment/n8_reference.qasm", "b": "experiment/n8_record.qasm", "configuration": {"application": {"alternating": "proportional", "construction": "proportional", "profile": "cost_function", "simulation": "proportional"}, "execution": {"method": "auto", "nthreads": 1, "parallel": false, "run_alternating_checker": false, "run_construction_checker": false, "run_hsf_checker": false, "run_simulation_checker": false, "run_zx_checker": true, "timeout": 29.0, "tolerance": 2.2737367544323206e-13}, "functionality": {"approximate_checking_threshold": 1e-08, "check_approximate_equivalence": false, "check_partial_equivalence": false, "trace_threshold": 1e-08}, "optimizations": {"backpropagate_output_permutation": false, "elide_permutations": true, "fuse_consecutive_single_qubit_gates": true, "reconstruct_swaps": true, "remove_diagonal_gates_before_measure": false, "reorder_operations": true, "transform_dynamic_circuit": false}, "parameterized": {"additional_instantiations": 0, "tolerance": 1e-12}, "simulation": {"fidelity_threshold": 1e-08, "max_sims": 16, "seed": 0, "state_type": "computational_basis"}}, "mqt_qcec": "3.11.0", "mqt_core": "3.11.0", "python": "3.12.14", "affinity": [0], "memory_limit_bytes": 2147483648, "ancillas": 0, "garbage": 0, "arbitrary_wires": 24, "start_utc": "2026-10-23T17:45:04Z"}
+{
+  "check_time": 0.176279787,
+  "checkers": [
+    {
+      "checker": "zx",
+      "equivalence": "probably_not_equivalent",
+      "runtime": 0.170007224
+    }
+  ],
+  "equivalence": "probably_not_equivalent",
+  "parameterized": {
+    "performed_instantiations": 0
+  },
+  "preprocessing_time": 0.007154259
+}
+
+=== n8_local_negative_dd ===
+{"n": 8, "kind": "local_negative", "method": "dd", "a": "experiment/n8_record.qasm", "b": "experiment/n8_record_dropT.qasm", "configuration": {"application": {"alternating": "proportional", "construction": "proportional", "profile": "cost_function", "simulation": "proportional"}, "execution": {"method": "auto", "nthreads": 1, "parallel": false, "run_alternating_checker": true, "run_construction_checker": false, "run_hsf_checker": false, "run_simulation_checker": false, "run_zx_checker": false, "timeout": 29.0, "tolerance": 2.2737367544323206e-13}, "functionality": {"approximate_checking_threshold": 1e-08, "check_approximate_equivalence": false, "check_partial_equivalence": false, "trace_threshold": 1e-08}, "optimizations": {"backpropagate_output_permutation": false, "elide_permutations": true, "fuse_consecutive_single_qubit_gates": true, "reconstruct_swaps": true, "remove_diagonal_gates_before_measure": false, "reorder_operations": true, "transform_dynamic_circuit": false}, "parameterized": {"additional_instantiations": 0, "tolerance": 1e-12}, "simulation": {"fidelity_threshold": 1e-08, "max_sims": 16, "seed": 0, "state_type": "computational_basis"}}, "mqt_qcec": "3.11.0", "mqt_core": "3.11.0", "python": "3.12.14", "affinity": [0], "memory_limit_bytes": 2147483648, "ancillas": 0, "garbage": 0, "arbitrary_wires": 24, "start_utc": "2026-10-23T17:44:51Z"}
+{
+  "check_time": 0.024297461,
+  "checkers": [
+    {
+      "checker": "decision_diagram_alternating",
+      "equivalence": "not_equivalent",
+      "runtime": 0.016284593
+    }
+  ],
+  "equivalence": "not_equivalent",
+  "parameterized": {
+    "performed_instantiations": 0
+  },
+  "preprocessing_time": 0.023591384
+}
+
+=== n9_positive_zx ===
+{"n": 9, "kind": "positive", "method": "zx", "a": "experiment/n9_reference.qasm", "b": "experiment/n9_record.qasm", "configuration": {"application": {"alternating": "proportional", "construction": "proportional", "profile": "cost_function", "simulation": "proportional"}, "execution": {"method": "auto", "nthreads": 1, "parallel": false, "run_alternating_checker": false, "run_construction_checker": false, "run_hsf_checker": false, "run_simulation_checker": false, "run_zx_checker": true, "timeout": 29.0, "tolerance": 2.2737367544323206e-13}, "functionality": {"approximate_checking_threshold": 1e-08, "check_approximate_equivalence": false, "check_partial_equivalence": false, "trace_threshold": 1e-08}, "optimizations": {"backpropagate_output_permutation": false, "elide_permutations": true, "fuse_consecutive_single_qubit_gates": true, "reconstruct_swaps": true, "remove_diagonal_gates_before_measure": false, "reorder_operations": true, "transform_dynamic_circuit": false}, "parameterized": {"additional_instantiations": 0, "tolerance": 1e-12}, "simulation": {"fidelity_threshold": 1e-08, "max_sims": 16, "seed": 0, "state_type": "computational_basis"}}, "mqt_qcec": "3.11.0", "mqt_core": "3.11.0", "python": "3.12.14", "affinity": [0], "memory_limit_bytes": 2147483648, "ancillas": 0, "garbage": 0, "arbitrary_wires": 27, "start_utc": "2026-10-23T17:45:05Z"}
+{
+  "check_time": 0.51758055,
+  "checkers": [
+    {
+      "checker": "zx",
+      "equivalence": "probably_not_equivalent",
+      "runtime": 0.504069149
+    }
+  ],
+  "equivalence": "probably_not_equivalent",
+  "parameterized": {
+    "performed_instantiations": 0
+  },
+  "preprocessing_time": 0.019170307
+}
+
+=== n9_local_negative_dd ===
+{"n": 9, "kind": "local_negative", "method": "dd", "a": "experiment/n9_record.qasm", "b": "experiment/n9_record_dropT.qasm", "configuration": {"application": {"alternating": "proportional", "construction": "proportional", "profile": "cost_function", "simulation": "proportional"}, "execution": {"method": "auto", "nthreads": 1, "parallel": false, "run_alternating_checker": true, "run_construction_checker": false, "run_hsf_checker": false, "run_simulation_checker": false, "run_zx_checker": false, "timeout": 29.0, "tolerance": 2.2737367544323206e-13}, "functionality": {"approximate_checking_threshold": 1e-08, "check_approximate_equivalence": false, "check_partial_equivalence": false, "trace_threshold": 1e-08}, "optimizations": {"backpropagate_output_permutation": false, "elide_permutations": true, "fuse_consecutive_single_qubit_gates": true, "reconstruct_swaps": true, "remove_diagonal_gates_before_measure": false, "reorder_operations": true, "transform_dynamic_circuit": false}, "parameterized": {"additional_instantiations": 0, "tolerance": 1e-12}, "simulation": {"fidelity_threshold": 1e-08, "max_sims": 16, "seed": 0, "state_type": "computational_basis"}}, "mqt_qcec": "3.11.0", "mqt_core": "3.11.0", "python": "3.12.14", "affinity": [0], "memory_limit_bytes": 2147483648, "ancillas": 0, "garbage": 0, "arbitrary_wires": 27, "start_utc": "2026-10-23T17:44:53Z"}
+{
+  "check_time": 0.566638108,
+  "checkers": [
+    {
+      "checker": "decision_diagram_alternating",
+      "equivalence": "not_equivalent",
+      "runtime": 0.56370052
+    }
+  ],
+  "equivalence": "not_equivalent",
+  "parameterized": {
+    "performed_instantiations": 0
+  },
+  "preprocessing_time": 0.111660001
+}
+
+=== n10_positive_zx ===
+{"n": 10, "kind": "positive", "method": "zx", "a": "experiment/n10_reference.qasm", "b": "experiment/n10_record.qasm", "configuration": {"application": {"alternating": "proportional", "construction": "proportional", "profile": "cost_function", "simulation": "proportional"}, "execution": {"method": "auto", "nthreads": 1, "parallel": false, "run_alternating_checker": false, "run_construction_checker": false, "run_hsf_checker": false, "run_simulation_checker": false, "run_zx_checker": true, "timeout": 29.0, "tolerance": 2.2737367544323206e-13}, "functionality": {"approximate_checking_threshold": 1e-08, "check_approximate_equivalence": false, "check_partial_equivalence": false, "trace_threshold": 1e-08}, "optimizations": {"backpropagate_output_permutation": false, "elide_permutations": true, "fuse_consecutive_single_qubit_gates": true, "reconstruct_swaps": true, "remove_diagonal_gates_before_measure": false, "reorder_operations": true, "transform_dynamic_circuit": false}, "parameterized": {"additional_instantiations": 0, "tolerance": 1e-12}, "simulation": {"fidelity_threshold": 1e-08, "max_sims": 16, "seed": 0, "state_type": "computational_basis"}}, "mqt_qcec": "3.11.0", "mqt_core": "3.11.0", "python": "3.12.14", "affinity": [0], "memory_limit_bytes": 2147483648, "ancillas": 0, "garbage": 0, "arbitrary_wires": 30, "start_utc": "2026-10-23T17:45:06Z"}
+{
+  "check_time": 0.413231956,
+  "checkers": [
+    {
+      "checker": "zx",
+      "equivalence": "probably_not_equivalent",
+      "runtime": 0.394273905
+    }
+  ],
+  "equivalence": "probably_not_equivalent",
+  "parameterized": {
+    "performed_instantiations": 0
+  },
+  "preprocessing_time": 0.036058016
+}
+
+=== n10_positive_dd ===
+{"n": 10, "kind": "positive", "method": "dd", "a": "experiment/n10_reference.qasm", "b": "experiment/n10_record.qasm", "configuration": {"application": {"alternating": "proportional", "construction": "proportional", "profile": "cost_function", "simulation": "proportional"}, "execution": {"method": "auto", "nthreads": 1, "parallel": false, "run_alternating_checker": true, "run_construction_checker": false, "run_hsf_checker": false, "run_simulation_checker": false, "run_zx_checker": false, "timeout": 59.0, "tolerance": 2.2737367544323206e-13}, "functionality": {"approximate_checking_threshold": 1e-08, "check_approximate_equivalence": false, "check_partial_equivalence": false, "trace_threshold": 1e-08}, "optimizations": {"backpropagate_output_permutation": false, "elide_permutations": true, "fuse_consecutive_single_qubit_gates": true, "reconstruct_swaps": true, "remove_diagonal_gates_before_measure": false, "reorder_operations": true, "transform_dynamic_circuit": false}, "parameterized": {"additional_instantiations": 0, "tolerance": 1e-12}, "simulation": {"fidelity_threshold": 1e-08, "max_sims": 16, "seed": 0, "state_type": "computational_basis"}}, "mqt_qcec": "3.11.0", "mqt_core": "3.11.0", "python": "3.12.14", "affinity": [0], "memory_limit_bytes": 2147483648, "ancillas": 0, "garbage": 0, "arbitrary_wires": 30, "start_utc": "2026-10-23T17:45:07Z"}
+
+=== n10_local_negative_dd ===
+{"n": 10, "kind": "local_negative", "method": "dd", "a": "experiment/n10_record.qasm", "b": "experiment/n10_record_dropT.qasm", "configuration": {"application": {"alternating": "proportional", "construction": "proportional", "profile": "cost_function", "simulation": "proportional"}, "execution": {"method": "auto", "nthreads": 1, "parallel": false, "run_alternating_checker": true, "run_construction_checker": false, "run_hsf_checker": false, "run_simulation_checker": false, "run_zx_checker": false, "timeout": 29.0, "tolerance": 2.2737367544323206e-13}, "functionality": {"approximate_checking_threshold": 1e-08, "check_approximate_equivalence": false, "check_partial_equivalence": false, "trace_threshold": 1e-08}, "optimizations": {"backpropagate_output_permutation": false, "elide_permutations": true, "fuse_consecutive_single_qubit_gates": true, "reconstruct_swaps": true, "remove_diagonal_gates_before_measure": false, "reorder_operations": true, "transform_dynamic_circuit": false}, "parameterized": {"additional_instantiations": 0, "tolerance": 1e-12}, "simulation": {"fidelity_threshold": 1e-08, "max_sims": 16, "seed": 0, "state_type": "computational_basis"}}, "mqt_qcec": "3.11.0", "mqt_core": "3.11.0", "python": "3.12.14", "affinity": [0], "memory_limit_bytes": 2147483648, "ancillas": 0, "garbage": 0, "arbitrary_wires": 30, "start_utc": "2026-10-23T17:44:55Z"}
+{
+  "check_time": 9.275617142,
+  "checkers": [
+    {
+      "checker": "decision_diagram_alternating",
+      "equivalence": "not_equivalent",
+      "runtime": 9.260377644
+    }
+  ],
+  "equivalence": "not_equivalent",
+  "parameterized": {
+    "performed_instantiations": 0
+  },
+  "preprocessing_time": 0.02797787
+}

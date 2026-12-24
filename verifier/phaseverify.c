@@ -63,24 +63,68 @@ static void push(Circ *C, Gate g) {
     if (C->ng == C->cap) { C->cap = C->cap ? 2 * C->cap : 256; C->g = realloc(C->g, sizeof(Gate) * (size_t)C->cap); if (!C->g) die("out of memory"); }
     C->g[C->ng++] = g;
 }
+/* Read bytes before tokenizing: an embedded NUL must not hide circuit text.
+ * 1 = line, 0 = EOF; negative results are NUL, capacity, or I/O errors. */
+static int qc_readline(FILE *f, char *line, size_t capacity) {
+    size_t n = 0; int ch;
+    while ((ch = fgetc(f)) != EOF) {
+        if (ch == 0) return -1;
+        if (n == capacity - 1) return -2;
+        line[n++] = (char)ch;
+        if (ch == '\n') break;
+    }
+    if (ferror(f)) return -3;
+    line[n] = 0;
+    return n != 0;
+}
 static int parse(const char *path, Circ *C) {
     FILE *f = fopen(path, "r"); if (!f) { fprintf(stderr, "phaseverify: cannot open %s\n", path); return 0; }
     memset(C, 0, sizeof *C);
-    char line[1 << 16]; int body = 0, lno = 0;
-    while (fgets(line, sizeof line, f)) {
-        ++lno; char *h = strchr(line, '#'); if (h) *h = 0;
+    char line[1 << 16]; int stage = 0, has_o = 0, lno = 0;
+    const char *error = NULL; /* stage: declarations, body, complete; never ignore circuit text */
+    int read_status;
+    while ((read_status = qc_readline(f, line, sizeof line)) != 0) {
+        ++lno;
+        if (read_status < 0) { error = read_status == -1 ? "embedded NUL in circuit text" : read_status == -2 ? "line exceeds parser limit" : "input read failed"; goto malformed; }
+        char *h = strchr(line, '#'); if (h) *h = 0;
         static char *tok[MAXV + 2]; int nt = 0;
-        for (char *p = strtok(line, " \t\r\n,"); p && nt < MAXV + 2; p = strtok(NULL, " \t\r\n,")) tok[nt++] = p;
+        for (char *p = strtok(line, " \t\r\n,"); p; p = strtok(NULL, " \t\r\n,")) {
+            if (nt == MAXV + 2) { error = "too many tokens on one line"; goto malformed; }
+            tok[nt++] = p;
+        }
         if (nt > MAXA + 1 && tok[0][0] != '.') { fprintf(stderr, "phaseverify: %s:%d: gate wider than %d operands\n", path, lno, MAXA); fclose(f); return 0; }
         if (!nt) continue;
-        if (!strcmp(tok[0], ".v")) { for (int i = 1; i < nt; ++i) { if (C->n >= MAXV) die("too many qubits declared"); snprintf(C->name[C->n++], 32, "%s", tok[i]); } continue; }
-        if (!strcmp(tok[0], ".i")) { C->has_i = 1; for (int i = 1; i < nt; ++i) { int q = qubit(C, tok[i]);
-                if (q < 0) { fprintf(stderr, "phaseverify: %s:%d: .i names unknown qubit '%s'\n", path, lno, tok[i]); fclose(f); return 0; }
-                C->isin[q] = 1; if (q < 62) C->inmask |= (size_t)1 << q; } continue; }
-        if (tok[0][0] == '.') continue;                          /* .o and the rest: no effect on the unitary */
-        if (!strcmp(tok[0], "BEGIN")) { body = 1; continue; }
-        if (!strcmp(tok[0], "END")) { body = 0; continue; }
-        if (!body) continue;
+        if (!strcmp(tok[0], ".v")) {
+            if (stage || C->n || nt < 2) { error = "expected one nonempty .v declaration before BEGIN"; goto malformed; }
+            for (int i = 1; i < nt; ++i) {
+                if (C->n >= MAXV) { error = "too many qubits declared"; goto malformed; }
+                if (strlen(tok[i]) >= 32 || qubit(C, tok[i]) >= 0) { error = "duplicate or overlong qubit name"; goto malformed; }
+                strcpy(C->name[C->n++], tok[i]);
+            }
+            continue;
+        }
+        if (!strcmp(tok[0], ".i") || !strcmp(tok[0], ".o")) {
+            int input = !strcmp(tok[0], ".i"); unsigned char seen[MAXV] = { 0 };
+            if (stage || !C->n || (input ? C->has_i : has_o)) { error = "duplicate or misplaced input/output declaration"; goto malformed; }
+            if (input) C->has_i = 1; else has_o = 1;
+            for (int i = 1; i < nt; ++i) {
+                int q = qubit(C, tok[i]);
+                if (q < 0 || seen[q]) { error = "unknown or duplicate qubit in input/output declaration"; goto malformed; }
+                seen[q] = 1;
+                if (input) { C->isin[q] = 1; if (q < 62) C->inmask |= (size_t)1 << q; }
+            }
+            continue; /* .o is validated metadata; equivalence still compares every wire */
+        }
+        if (tok[0][0] == '.') { error = "unsupported declaration"; goto malformed; }
+        if (!strcmp(tok[0], "BEGIN")) {
+            if (nt != 1 || stage || !C->n) { error = "expected one BEGIN after declarations"; goto malformed; }
+            stage = 1; continue;
+        }
+        if (!strcmp(tok[0], "END")) {
+            if (nt != 1 || stage != 1) { error = "unexpected END"; goto malformed; }
+            stage = 2; continue;
+        }
+        if (stage != 1) { error = "gate or unknown text outside BEGIN/END"; goto malformed; }
         Gate g; memset(&g, 0, sizeof g); const char *k = tok[0];
         if (!strcmp(k, "H")) g.kind = G_H; else if (!strcmp(k, "X")) g.kind = G_X; else if (!strcmp(k, "Y")) g.kind = G_Y;
         else if (!strcmp(k, "Z") || !strcmp(k, "Zd")) g.kind = G_ZC;   /* Zd: Z dagger, the same operator */ else if (!strcmp(k, "S") || !strcmp(k, "P")) g.kind = G_S;
@@ -101,9 +145,12 @@ static int parse(const char *path, Circ *C) {
         if (g.kind == G_ZC && g.na == 1) g.kind = G_Z;
         push(C, g);
     }
+    if (ferror(f)) { error = "input read failed"; goto malformed; }
+    if (stage != 2) { error = "missing BEGIN or END"; goto malformed; }
     fclose(f);
-    if (!C->n) { fprintf(stderr, "phaseverify: %s: no .v line\n", path); return 0; }
     return 1;
+malformed:
+    fclose(f); fprintf(stderr, "phaseverify: %s:%d: %s\n", path, lno, error); return 0;
 }
 
 /* ---------------- simulator: one state vector, entries x / sqrt(2)^k ---------------- */

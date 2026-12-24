@@ -1,0 +1,110 @@
+{
+  "schema": "revlib-paper-history-coverage.v1",
+  "date": "2026-10-23",
+  "public_main": "c5d4552223a4db92a7359354a29c4eb4607c3ccd",
+  "repositories": {
+    "HereLiesRevLib": {
+      "local_ref_count": 120,
+      "advertised_remote_ref_count": 120,
+      "history_shallow": false,
+      "search_scope": "All refreshed local/remote refs via rev-list --objects --all; all public textual histories and private state_tournament plus proof/receipt-related paths; max2MB per blob",
+      "reachable_object_lines": 3478,
+      "searched_blobs": 682,
+      "searched_bytes": 12564127,
+      "ref_inventory_sha256": "4de6a842fb2e7c7be8e1ac1359030902211abf72cb9280bcab6a5f323d7719ab"
+    },
+    "witchcraft": {
+      "local_ref_count": 72,
+      "advertised_remote_ref_count": 72,
+      "history_shallow": false,
+      "search_scope": "All refreshed local/remote refs via rev-list --objects --all; all public textual histories and private state_tournament plus proof/receipt-related paths; max2MB per blob",
+      "reachable_object_lines": 4058,
+      "searched_blobs": 653,
+      "searched_bytes": 5402591,
+      "ref_inventory_sha256": "5730661f7db5424dfb98fe2a04851a784abd171a382cb0d0b66689380fdecf30"
+    }
+  },
+  "limits": [
+    "Searchcoversall192enumeratedlocalrefsandall192advertisedremoterefsincludingtwoextraadvertisedtipsfetchedexplicitly;bothreposnonshallow.",
+    "Contentsearchfocusesonallpublictextandprivatequantum/proofrelatedhistory;noarbitraryunrelatedprivatetextorsecretfilesread.",
+    "Noexactoldhistoricalreplayartifactfounddoesnotprovehistoricalrunneveroccurred.",
+    "No selected relevant historical text blob was omitted by the2MB bound: both repositories report skipped=[]; arbitrary unrelated private files and secret files were not inspected."
+  ],
+  "findings": [
+    {
+      "id": "S01",
+      "status": "FOUND",
+      "topic": "Historical dual-encoder checker receipts",
+      "details": "Public main ledgers/results_prove.txt blob680a29a545c6200e43acd1260f52f70920220075:866lines,258DRAT_VERIFIED+255DRAT2_VERIFIED. Private main tools/state_tournament/revlib_chase/ledgers/results_prove.txt blob33b77d2c6f01c2fb774d726dec556da71ffdbd69:987lines,260DRAT_VERIFIED+258DRAT2_VERIFIED. All35historicalversions searched. Union257paths hasbothencoderstatuses;77ofcurrent81SATbasenames represented, fourmissing. This corrects earlier public-main audit which examinedPROOFS.tsv and missedrawledgers.",
+      "evidence": [
+        "all-historical-proof-ledger-versions.json",
+        "historical-dual-log-summary.json"
+      ]
+    },
+    {
+      "id": "S02",
+      "status": "PARTIAL, NOT COMPLETE CURRENT CLAIM BINDING",
+      "topic": "Historical all81dualproof assertion",
+      "details": "Missing dual-positive basename logs forcallif_16_342,uncallif_32_343,nestedif2_32_397,simple_alu_32_387. Logs name historicalcandidatepaths but lackcandidate,reference,encoder,CNFandcertificatehashes. Even77basenameoverlaps do notprove identicalcurrentbytes orfixedgarbagesemantics.",
+      "evidence": [
+        "historical-dual-log-summary.json"
+      ]
+    },
+    {
+      "id": "S03",
+      "status": "NOT FOUND IN SEARCHED HISTORY",
+      "topic": "FullreplayTSVsha9c79c19fba18a776bb5cb54652450361858ce865b1f9d7ca79258395bcd0bcb8",
+      "details": "Allselectedpublic/privatehistoricaltextblobcontents SHA256checked, no match. Digeststring appears only inPAPER.md blob6cc4d7305990fba19e9e821abed54f6051559987. HistoricalPROOFS.tsvversions containUNSAT_EQUAL, not81certificatecheckedreleaseverdicts.",
+      "evidence": [
+        "HereLiesRevLib-history-search.json",
+        "witchcraft-history-search.json",
+        "all-historical-proof-ledger-versions.json"
+      ]
+    },
+    {
+      "id": "S04",
+      "status": "NO CERTIFICATE BLOBS FOUND",
+      "topic": "PortableDRAT/CNFcertificates",
+      "details": "Reachable-objectfilenameinventory finds noactual.drator.cnfproofcorpus. Private scripts/run_drat.sh explicitly deletesCNF/DRATaftercheck and appendsonlyverdict/time. Rawchecksarehistoricalevidencebutnoreplayablecertificateslocated.",
+      "evidence": [
+        "witchcraft-reachable-objects.tsv"
+      ]
+    },
+    {
+      "id": "S05",
+      "status": "FOUND, PROBABILISTIC ONLY",
+      "topic": "QCECrawreceipts",
+      "details": "Privateevidence/20261022/qcec/{q113,q139,q117_145_177,qdrop}.txt reports200simulations:gf8_11351.1s, gf9_139149.0s, older117/145and177variantsprobably_equivalent;dropTnot_equivalent. READMEexplicitly sayssimulationonly,driveruncommitted. Does notestablishn7exact149sorn8DDtimeout600sdescribedbylaterauditnote.",
+      "evidence": [
+        "witchcraft-history-search.json"
+      ]
+    },
+    {
+      "id": "S06",
+      "status": "NO DIRECT WITNESSES LOCATED; DELEGATED CROSS-CHECK",
+      "topic": "Fourdecoderandmod10optimality",
+      "details": "Numbersagentall-refsearchfoundnoactualwitnessesforfourdecodersormod10QC25minimality. PublicMITMreceiptscoverdifferentthreecircuits. Seeitsdedicatedreport; do notreclassifyhistoricaloptimalityassertionasindependentlyverified.",
+      "evidence": [
+        "../numbers-search/numeric-provenance-recovery.json"
+      ]
+    },
+    {
+      "id": "S07",
+      "status": "PROVENANCE LOCATED; NPZ NOT VENDORED",
+      "topic": "ATQseedarchive",
+      "details": "Privatephase/gfnREADMEae32eae0d8c68985eac2281d93151a33fb847dd3 andMakefilescitealphatensor_quantum@3def81a, decompositionNPZblobce820f4fa64aee0a535e130adeb56b5ab7b88753. NoNPZfileitselfinreachableobjectpaths. Fieldtower/gf256seed/gf7translationREADMEsaddprovenance.",
+      "evidence": [
+        "witchcraft-history-search.json"
+      ]
+    },
+    {
+      "id": "S08",
+      "status": "CONFIRMED NEW WITHDRAWAL",
+      "topic": "CP2024decoderQC18",
+      "details": "IndependentlyviewedFigure11, recounted6positiveMCTgatesQC18andverifiedall6outputswiresforall8freeinputsagainstcurrentRevLibsource. ExistingQC19recordisnotrecordagainstpublished2024circuit.",
+      "evidence": [
+        "decoder-cp2024-independent-receipt.json"
+      ]
+    }
+  ]
+}

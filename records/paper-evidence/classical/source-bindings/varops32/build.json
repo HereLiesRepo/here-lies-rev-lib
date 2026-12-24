@@ -1,0 +1,26 @@
+{
+  "build_command": [
+    "cc",
+    "-std=c11",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-o",
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/source_miter",
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/source_miter.c"
+  ],
+  "compiler_version": "cc (Debian 14.2.0-19) 14.2.0",
+  "source_sha256": "a03ad97559a2a9ee1f7829dd1c64a4ba2e238e4a0ca0426503ebbedcd3b0b79f",
+  "included_public_source_sha256": "3acad2ed2d766091995bdf755174bda6a96152df0ccbaef5314ef4c1dd4aee5b",
+  "binary_sha256": "8d20ec049db2bcb8e80e4b5fb3efa28615d8be04ed5678ff550258cef359e136",
+  "native_build": {
+    "class": "light",
+    "priority": "normal",
+    "threads": 1,
+    "mem_mb": 256,
+    "wall_seconds": 12.5,
+    "peak_rss_mb": 33,
+    "exit_code": 0
+  },
+  "note": "Final compile returned no warnings. Earlier pre-final compile warning artifact is not the tested source/binary. Build is source-bound; source syntax is hardcoded4statement direct translation, not general SyReC parser."
+}

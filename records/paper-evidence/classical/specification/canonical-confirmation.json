@@ -1,0 +1,645 @@
+{
+  "counterexamples_confirmed": 96,
+  "counterexample_results": [
+    {
+      "reference": "5xp1_194.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "3e56dc19ce24c6774f0d7af2b41c9921e5cbf1dcc1c6686d81f4a4fb570275f6"
+    },
+    {
+      "reference": "9symml_195.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "c6360944a3438422b022c0ff895df2df26228ccbb5702b7185755eb05ee72056"
+    },
+    {
+      "reference": "alu_16_334.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "accc5cb16ba5466a34fd585f178f1453aefa0fc3f63f948f1972a41f3e337313"
+    },
+    {
+      "reference": "alu_16_358.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "7551cf1a64cd0d9c2cd7e64a73366668fd63186d9db43e3b223d82189d79483d"
+    },
+    {
+      "reference": "alu_32_359.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "0a0364a6e48f1abd2543bd015d6805cc260fe78d334f8a0e61eacc66735bbcde"
+    },
+    {
+      "reference": "alu_32_431.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "da0876a40e9a185128e7e1207fa12c0e79b0e6c81f79c72605f99b8c7e22da3d"
+    },
+    {
+      "reference": "alu_318.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "94d2a7ea600a7a45ae3676de02cec660f73e6c0ffb0e525a824c220ca92b1d4a"
+    },
+    {
+      "reference": "bubblesort_32_365.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "8874c6e69dbc239e8eb29b47ffa28f2df1378457e2bd087cae45909f05a483fb"
+    },
+    {
+      "reference": "bubblesort_32_437.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "f0fb74d7a5e605299ce5732bf1a04e15ad53445904d0735650ce423ef795d876"
+    },
+    {
+      "reference": "bubblesort_16_388.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "af748e68db804b2f72e150851893879611c78252c623f9480df2b1b54ce22031"
+    },
+    {
+      "reference": "bubblesort_16_460.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "8b22059a5d0bfcf6d26ea797e974de9c5750ce5e6191b830a414e6f9967a3728"
+    },
+    {
+      "reference": "bubblesort_16_340.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "7de963387b1c89e78d307c21a724ecc1e521207e9ccabcf53ace691f76351cae"
+    },
+    {
+      "reference": "bubblesort_32_341.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "9347bef1c0506c1f9e5fd418dbb1a756fc58d87f12252b1bb51aa87f50b95be7"
+    },
+    {
+      "reference": "bubblesort_16_364.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "a73e2dd354997a70011778df2a5667f17126cb98b9ae9a44d7d8066fc7060585"
+    },
+    {
+      "reference": "bubblesort_16_436.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "a14f48baa36c80252f8cb8106cdaa1838db969940370fea03b5905fd43722dce"
+    },
+    {
+      "reference": "C17_204.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "83c7fec31ba7ac0e7a429a10efdcc03df491a574dbc7b182545de8b127f8c0bb"
+    },
+    {
+      "reference": "cpu_alu_16_376.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "1515996e3621f3fba4df4b811d23450280308cdb6e7ad4848e361f7ab5204058"
+    },
+    {
+      "reference": "cpu_alu_16bit_424.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "3aa8d18d9fe660448f82cb060d0de40a05632d54ba95c82218bbc77ad44dc921"
+    },
+    {
+      "reference": "cpu_alu_16bit_328.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "968489bc30436520ed1fcab6cae4421558aad048e670f8921d37b4a15da8dc31"
+    },
+    {
+      "reference": "cpu_alu_16bit_400.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "85fdef222a11fa2068e3ced78f0f501397a9a6b9791db8965dccbbb4f445738c"
+    },
+    {
+      "reference": "cpu_alu_32bit_353.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "c1f75e91d67a441a71307e0bb1db9d279c66a9a62e8d4be6da4d1ff2a8ec4a4d"
+    },
+    {
+      "reference": "cpu_alu_32bit_329.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "37e1cde7ba50321d0c9d7c859cb54935e9444d721379854d79b10010c0c4d1da"
+    },
+    {
+      "reference": "cpu_alu_32bit_401.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "8fb45722fb16dc0ea08ba123b4ca1ff933c9b6715b7deee69b8dd3f9812b390d"
+    },
+    {
+      "reference": "cpu_control_unit_330.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "f413c04aebd07aa0c9b4421442155161abb9421a634aded12a6b195df21f2257"
+    },
+    {
+      "reference": "cpu_control_unit_402.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "e36ddf74a8ce6c1c9c8fb9537edfa137f940921ba91edc155583f108456e814d"
+    },
+    {
+      "reference": "cpu_control_unit_426.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "c104842bb3625248e9c9662c0e387c2ae7c3f50d1a796ecfcf6e43c8836b4c53"
+    },
+    {
+      "reference": "cpu_pc_427.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "b8e1d43bdde62c5afbb4d4a191ef44dd6fc049003f2fbf61b2fadb68bf414e27"
+    },
+    {
+      "reference": "alu_flat_16_336.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "02cd9ff3fd7a27122b39fa9871664c4a2b9ac085398552f0cca7c81a7e058bda"
+    },
+    {
+      "reference": "alu_flat_16_408.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "e247252ecd36a6cb68b86e65e2a394ca91e0487e9d7a3a76f838944e3a804d59"
+    },
+    {
+      "reference": "alu_flat_16_360.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "67f85d4e4de553efa22e4ccd308ec4d68606ce5f30739c93bb8187b1cc97af88"
+    },
+    {
+      "reference": "alu_flat_16_432.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "dd3c80b3f2b157013511090d3987e161f21048c62027cf82004c5764726961bd"
+    },
+    {
+      "reference": "alu_flat_32_337.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "7e13eb856677ccc2745b61e74092fd8f8c6d94880338f55e2ad85dbe0b9367d0"
+    },
+    {
+      "reference": "alu_flat_32_409.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "94ca72d8ae178b0048b2a42757ba74b02d205f48014ca04ab62769cef4d31b5d"
+    },
+    {
+      "reference": "alu_flat_32_361.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "f830111dbe1f23f14472ec91cd61424ae54bb1337af1cce42ad614b37beef9a9"
+    },
+    {
+      "reference": "alu_flat_32_433.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "ea54cfa3c0dd9ab9570242d373ec16264020c4e15c6582051fb7a04cf340fead"
+    },
+    {
+      "reference": "lu_327.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "94c7520b21e9157b14ecaae6960a6356e6db657176f4025416c4f8782fb3be71"
+    },
+    {
+      "reference": "lu_326.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "574c6bbcc5976f9b5c65bce5b3d0477023af9a50347d82be4546921638b8c003"
+    },
+    {
+      "reference": "mult_stmts_16_344.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "6c47633de686c7d1b7b7f19bf17c1419ca8055df4a5e9368df068f6843643057"
+    },
+    {
+      "reference": "nestedif2_16_372.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "b15e2631af556bade0f262cc3e77658e06a436601d8bdedf242fc04be3ed1ce3"
+    },
+    {
+      "reference": "nestedif2_32_373.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "864f8f47ef5c894c0b3946223f4cca8195f572db74d652a089668859beeacf29"
+    },
+    {
+      "reference": "nestedif2_32_445.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "0bb5a5da9b49a447f65a5173967849318d1f3e2ccd8a6e8f5dd1baaff90d8f83"
+    },
+    {
+      "reference": "nestedif2_16_396.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "4ecd521b29de640d6981e1dbb31227576eec3251b43939291d9800e635a52343"
+    },
+    {
+      "reference": "nestedif2_16_468.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "f2f4b6e00de850febbc3c2b43af10e2ba61ee3f83ca07a1d2481f30d4d8759b3"
+    },
+    {
+      "reference": "nestedif2_16_420.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "8f584a307f0d94ff503ba2fed82a3d58d19a67f768883058c424f1505a7f57a0"
+    },
+    {
+      "reference": "nestedif2_32_397.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "9279db9a4984188ccac6aaad03f5c8724c4910a3e9f44a5fc706cbecc04f308f"
+    },
+    {
+      "reference": "nestedif2_32_469.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "ad7df7141458d8f3ca370017a94161ae13997dd3b7fcae70679026a166a5b590"
+    },
+    {
+      "reference": "nestedif_16_370.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "0163c24c466e7b8246a8dcf2a9bec09994e727dbea3d721442f86c0a27525240"
+    },
+    {
+      "reference": "nestedif_32_371.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "049067bbb7aba27c63871beaa6ee36d687756651d07b1381241cb083ad4170c2"
+    },
+    {
+      "reference": "simple_alu_16_338.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "4e3655aeabbfefa4e92173b2ba5e38448d702a238ae4e41fab97562419705239"
+    },
+    {
+      "reference": "simple_alu_16_410.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "95aa0390565efd0f9aceb9e73a39934321bda8e4a82be260610ab0ed1e333ad5"
+    },
+    {
+      "reference": "simple_alu_16_362.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "719aca61dab09ae38dd2f4cae58e4d56496b26481f18befdc724a33c9ecb2ab2"
+    },
+    {
+      "reference": "simple_alu_32_411.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "04a1a24038fc71868a69866013844b25f5618a5b9f4de14bd629cf78aaef7cdb"
+    },
+    {
+      "reference": "simple_321.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "7273b5d4fadc90e563559a9ccdd2b279d337a547a5d264ba887540151acfc249"
+    },
+    {
+      "reference": "simple_alu_32_435.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "729e54be720530a28ee1318082f5e427a785694f6a78f0f92a771e76bdf32a2f"
+    },
+    {
+      "reference": "simple_alu_320.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "37b4550550aea068c493a9129d73694a348c79fcadcd0840bfa18f48e8d16a6a"
+    },
+    {
+      "reference": "varops_16_350.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "73844d25181a3dd29f14f2262c840775d118767d4cd2d1d64748eee615cc611f"
+    },
+    {
+      "reference": "varops_32_351.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "fef8ba1c4359f1eef89623bbddd29e41656b1d9489d0a505ef064c5f9ab8b9d0"
+    },
+    {
+      "reference": "add6_196.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "d121da5cdceecb1e0e36def78ae6f7ee5b317f8a699bc2211e48650c6f859c5e"
+    },
+    {
+      "reference": "adr4_197.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "37d09b7c642338cdd7cfab56c000aafadf35905bf92525b02942e79f934a4775"
+    },
+    {
+      "reference": "alu1_198.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "daeabbe62b3811e804d7843a12ad8c11ff6f23886af2c93a3253e7a2dbbd0c7a"
+    },
+    {
+      "reference": "alu2_199.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "f02d4595b53430cdc5fbbd81be1aaf44d7725713029579c8a867526815f0f714"
+    },
+    {
+      "reference": "alu3_200.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "8a4dd361952a854ec2bc961175b4e52d6b0b4c024364ff04d39daf17e1e712b6"
+    },
+    {
+      "reference": "apex4_202.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "2f13e64f4a6c2f7f0347b78dca9520b67e5a46d7a7858c3850ff68f057dd3242"
+    },
+    {
+      "reference": "apla_203.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "e799be62c72a3e36e94aed462306e9248c3c879f020553a95a41c9afbe88b724"
+    },
+    {
+      "reference": "clip_206.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "dae1a9c9eeb5d0450c484d5da83e1cba6b85da29fa9a831fb917cccaa67b0325"
+    },
+    {
+      "reference": "cm150a_210.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "a037bad51b4086146e53be52da7a6c833afefcf11a7ae4f04dfd1e6f970aea34"
+    },
+    {
+      "reference": "cm82a_208.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "701fed47b77cba412b9226284699f6db97abaa9530d3bd8f86de72fbaca11351"
+    },
+    {
+      "reference": "cm85a_209.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "d37fcf8b2e23ded2813987678a3c1bfca8a746b365e56dba8e69b5c5c4887418"
+    },
+    {
+      "reference": "con1_216.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "a7a845ea8eb5a2c6978918aaf00019564c9ae387c7b6a6310376f235e82c0f9f"
+    },
+    {
+      "reference": "cu_219.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "9c3adef9be546c78b54f4e00c6959d68e1d5e18cb061ff187ee5d8d840c0c614"
+    },
+    {
+      "reference": "dist_223.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "74d9c87732915a84a2c52c5741b859808074ec1b9f909462f4aca2ab2eda5ecc"
+    },
+    {
+      "reference": "ex1010_230.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "c94fb1a37a8074e65650b279dd5d67d9475e354876d95d819a5fb35f48fe28ec"
+    },
+    {
+      "reference": "ex2_227.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "906e43f28d5d99f7b4490b8c3f88ce40aed2d72ede96754ec362837ece983ee6"
+    },
+    {
+      "reference": "example2_231.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "f02d4595b53430cdc5fbbd81be1aaf44d7725713029579c8a867526815f0f714"
+    },
+    {
+      "reference": "f2_232.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "c49796389dd70e19ec1b97dea77400a5d8ea84d440fe89e4075a77c47090f7bb"
+    },
+    {
+      "reference": "f51m_233.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "acbf4aa4d4fc67f3c2b0aefcd98a5e2a7317ce86edd8f62f43e6ccf93d1e17ed"
+    },
+    {
+      "reference": "in2_236.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "ef0916872e98a5d2cec4717e2cca054e040573c387255c7ba1a94f2fbb0c1c50"
+    },
+    {
+      "reference": "inc_237.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "1d86a4a94721475a3e455c5dfa119cf40142aa39bad3cfe219d1e9f0edd5e9bf"
+    },
+    {
+      "reference": "max46_240.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "74d455789b308a0e73f0ac9bbd58c6ba48ad06cf005c3ee4ef4240a0212d34a5"
+    },
+    {
+      "reference": "misex1_241.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "f9bfb71fddd275ded4089f423257dc9853559adaea0cff1618e4da0c35546ae0"
+    },
+    {
+      "reference": "mlp4_245.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "ac5db05e7b66578208ba8117fc46e4b8eebb85369448937416716e45324fca19"
+    },
+    {
+      "reference": "mux_246.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "678dbbe931e8b7bb0a818fc7aed22f6d08272003833cb5a1392554d0605c92e6"
+    },
+    {
+      "reference": "parity_247.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "9ba774d478595c5940f93984aaa31a1fd2aef551f160d6e01ed753d5f1681087"
+    },
+    {
+      "reference": "pcler8_248.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "13b58efd0f3defa58a2aa129f0b42e04fe1db9aa163ef821b04da5c2ea879665"
+    },
+    {
+      "reference": "radd_250.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "2f5184fe0844a81d926c7d38b985f8739ca0c7a15c7d02cf318931d2a11ac3aa"
+    },
+    {
+      "reference": "rd84_253.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "463744f87dfbc70d9a7d3b48394ee46177776a4aaddf045d1e9bc798099a7da6"
+    },
+    {
+      "reference": "root_255.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "95092076343b3d90627ef8eb532d7a15951bf3babec0a9a39e9994cad431dcc6"
+    },
+    {
+      "reference": "ryy6_256.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "eb554ec005d1330d57d5ad0f64b0078f29bef5c8560b039a05b1a6092570cdc2"
+    },
+    {
+      "reference": "sao2_257.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "1ede8c4c7f417def7ecc82a08e5d0f274e14ddb6e243aadd678191dc15436098"
+    },
+    {
+      "reference": "sqn_258.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "26e98334aee28407e153e4a5e6b416d17ecc812a80102c141171c175eac775de"
+    },
+    {
+      "reference": "sqr6_259.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "4407019f83d427e4bfaa8ec1442271a9db1384e1cc512fcb746a33e077e223b2"
+    },
+    {
+      "reference": "sqrt8_260.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "5f22b4e04361c44b59ed03dde06fa93dd9313c88d605672d70a4d30b7b3540b6"
+    },
+    {
+      "reference": "wim_266.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "eaf2d376a992e57b18cde4d2386d48088c5ba2e0ffe4a3025a9d0c7f609b0be5"
+    },
+    {
+      "reference": "x2_267.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "74aab8ed7c4dbf0fdc51ba0fea41e4f9628e1684c88738400975d4a478045ec3"
+    },
+    {
+      "reference": "z4ml_269.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "bb5a44830c2b7bdbfc1b8c28f507ccea49c1c239f6535048448f64f7266b5f26"
+    },
+    {
+      "reference": "z4_268.real",
+      "result": "COUNTEREXAMPLE_CONFIRMED",
+      "public_simulator_output_sha256": "bb5a44830c2b7bdbfc1b8c28f507ccea49c1c239f6535048448f64f7266b5f26"
+    }
+  ],
+  "new_exhaustive_results": [
+    {
+      "reference": "alu4_201.real",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-replay-verifier.bin",
+        "equiv",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-alu4_201.real",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-alu4_201.real"
+      ],
+      "returncode": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "seconds": 0.046253265005361754,
+      "verdict": "EQUAL_EVERY_INPUT"
+    },
+    {
+      "reference": "cm151a_211.real",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-replay-verifier.bin",
+        "equiv",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-cm151a_211.real",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-cm151a_211.real"
+      ],
+      "returncode": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "seconds": 0.009030606001033448,
+      "verdict": "EQUAL_EVERY_INPUT"
+    },
+    {
+      "reference": "cm163a_213.real",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-replay-verifier.bin",
+        "equiv",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-cm163a_213.real",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-cm163a_213.real"
+      ],
+      "returncode": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "seconds": 0.05111128000135068,
+      "verdict": "EQUAL_EVERY_INPUT"
+    },
+    {
+      "reference": "cmb_214.real",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-replay-verifier.bin",
+        "equiv",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-cmb_214.real",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-cmb_214.real"
+      ],
+      "returncode": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "seconds": 0.0213130470001488,
+      "verdict": "EQUAL_EVERY_INPUT"
+    },
+    {
+      "reference": "co14_215.real",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-replay-verifier.bin",
+        "equiv",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-co14_215.real",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-co14_215.real"
+      ],
+      "returncode": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "seconds": 0.0369927350038779,
+      "verdict": "EQUAL_EVERY_INPUT"
+    },
+    {
+      "reference": "cordic_218.real",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-replay-verifier.bin",
+        "equiv",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-cordic_218.real",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-cordic_218.real"
+      ],
+      "returncode": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "seconds": 9.417424562001543,
+      "verdict": "EQUAL_EVERY_INPUT"
+    },
+    {
+      "reference": "in0_235.real",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-replay-verifier.bin",
+        "equiv",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-in0_235.real",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-in0_235.real"
+      ],
+      "returncode": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "seconds": 0.06867703999887453,
+      "verdict": "EQUAL_EVERY_INPUT"
+    },
+    {
+      "reference": "misex3c_244.real",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-replay-verifier.bin",
+        "equiv",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-misex3c_244.real",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-misex3c_244.real"
+      ],
+      "returncode": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "seconds": 0.01487760100280866,
+      "verdict": "EQUAL_EVERY_INPUT"
+    },
+    {
+      "reference": "misex3_242.real",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-replay-verifier.bin",
+        "equiv",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-misex3_242.real",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-misex3_242.real"
+      ],
+      "returncode": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "seconds": 0.049671151995426044,
+      "verdict": "EQUAL_EVERY_INPUT"
+    },
+    {
+      "reference": "table3_264.real",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-replay-verifier.bin",
+        "equiv",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-table3_264.real",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-table3_264.real"
+      ],
+      "returncode": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "seconds": 0.12391837000177475,
+      "verdict": "EQUAL_EVERY_INPUT"
+    },
+    {
+      "reference": "tial_265.real",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-replay-verifier.bin",
+        "equiv",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/reference-tial_265.real",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-normalized/candidate-tial_265.real"
+      ],
+      "returncode": 0,
+      "stdout": "equivalent=yes\n",
+      "stderr": "",
+      "seconds": 0.8081529359988053,
+      "verdict": "EQUAL_EVERY_INPUT"
+    }
+  ],
+  "new_exhaustive_verdict_counts": {
+    "EQUAL_EVERY_INPUT": 11
+  },
+  "source_verifier_sha256": "3acad2ed2d766091995bdf755174bda6a96152df0ccbaef5314ef4c1dd4aee5b"
+}

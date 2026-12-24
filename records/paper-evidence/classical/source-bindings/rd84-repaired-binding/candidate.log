@@ -1,0 +1,2 @@
+EQUAL_EVERY_INPUT assignments=2^8 outputs=4 outputs_without_care=0
+exhaustive: inputs=8 assignments=2^8 batches=2^2 wires=12 gates=49 cubes=256; storage scales with parsed input, not truth-table size

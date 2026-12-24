@@ -1,0 +1,268 @@
+{
+  "upstream_commit": "d2c382a2ab43a40a87f12f4255645bbb55f704f8",
+  "upstream_repository": "https://github.com/meamy/feynman",
+  "source_archive_sha256": "fab5c07933272a10da0e42f90f3a09b0569c2e3a431f36280e4b260bbb21bf06",
+  "compatibility_patch": {
+    "upstream_commit": "d2c382a2ab43a40a87f12f4255645bbb55f704f8",
+    "change": "Add explicit import Control.Monad (liftM, msum), formerly re-exported by Control.Monad.State.Strict in older mtl. No algorithm expression changed.",
+    "file": "src/Feynman/Optimization/StateFold.hs",
+    "upstream_sha256": "ba3c181f145abbf9da2a2c682d8fdf6bab46c6812c89f099a333d078ae11564f",
+    "patched_sha256": "e996b705cc63c03107082562fa7a9713a6f69e5ce645d0123e7cc501dee3a576",
+    "patch_sha256": "3173891265a95832b2e78435dc308a8fad28d1cefb6f9dc501050c305d4aa442",
+    "reason": "Upstream StateFold.hs uses msum/liftM without explicit imports; GHC9.6.6 bundles mtl2.3.1, which no longer re-exports them. mtl2.2.2 constraint conflicts with bundled transformers0.6.1.0."
+  },
+  "compiler": "The Glorious Glasgow Haskell Compilation System, version 9.6.6",
+  "cabal": "cabal-install version 3.10.3.0\ncompiled using version 3.10.3.0 of the Cabal library",
+  "build_command": "cabal v2-build --jobs=1 exe:feynopt exe:feynver",
+  "binaries": {
+    "feynopt": "973309aea3906593c1786d3c42ccd8a0340ee32df0d97327bb2f6a0661fe1dc1",
+    "feynver": "0617ec3ff72dc989dbc31fb5cd04cf67f6edc33ead2415c7db50f696470171dc"
+  },
+  "dependencies": [
+    {
+      "name": "Feynman",
+      "version": "0.1.0.0"
+    },
+    {
+      "name": "QuickCheck",
+      "version": "2.14.3"
+    },
+    {
+      "name": "StateVar",
+      "version": "1.2.2"
+    },
+    {
+      "name": "adjunctions",
+      "version": "4.4.4"
+    },
+    {
+      "name": "alex",
+      "version": "3.5.4.2"
+    },
+    {
+      "name": "ansi-terminal",
+      "version": "1.0.2"
+    },
+    {
+      "name": "ansi-terminal-types",
+      "version": "0.11.5"
+    },
+    {
+      "name": "array",
+      "version": "0.5.6.0"
+    },
+    {
+      "name": "assoc",
+      "version": "1.1.1"
+    },
+    {
+      "name": "base",
+      "version": "4.18.2.1"
+    },
+    {
+      "name": "base-orphans",
+      "version": "0.9.4"
+    },
+    {
+      "name": "bifunctors",
+      "version": "5.6.3"
+    },
+    {
+      "name": "binary",
+      "version": "0.8.9.1"
+    },
+    {
+      "name": "boring",
+      "version": "0.2.2.1"
+    },
+    {
+      "name": "bv",
+      "version": "0.5"
+    },
+    {
+      "name": "bytestring",
+      "version": "0.11.5.3"
+    },
+    {
+      "name": "colour",
+      "version": "2.3.6"
+    },
+    {
+      "name": "comonad",
+      "version": "5.0.10"
+    },
+    {
+      "name": "containers",
+      "version": "0.6.7"
+    },
+    {
+      "name": "contravariant",
+      "version": "1.5.6"
+    },
+    {
+      "name": "dec",
+      "version": "0.0.6"
+    },
+    {
+      "name": "deepseq",
+      "version": "1.4.8.1"
+    },
+    {
+      "name": "directory",
+      "version": "1.3.8.5"
+    },
+    {
+      "name": "distributive",
+      "version": "0.6.3"
+    },
+    {
+      "name": "exceptions",
+      "version": "0.10.7"
+    },
+    {
+      "name": "fast-digits",
+      "version": "0.3.3.0"
+    },
+    {
+      "name": "filepath",
+      "version": "1.4.300.1"
+    },
+    {
+      "name": "fin",
+      "version": "0.3.2"
+    },
+    {
+      "name": "free",
+      "version": "5.2"
+    },
+    {
+      "name": "ghc-bignum",
+      "version": "1.3"
+    },
+    {
+      "name": "ghc-boot-th",
+      "version": "9.6.6"
+    },
+    {
+      "name": "ghc-prim",
+      "version": "0.10.0"
+    },
+    {
+      "name": "happy",
+      "version": "2.2"
+    },
+    {
+      "name": "happy-lib",
+      "version": "2.2"
+    },
+    {
+      "name": "hashable",
+      "version": "1.5.1.0"
+    },
+    {
+      "name": "indexed-traversable",
+      "version": "0.1.5"
+    },
+    {
+      "name": "integer-gmp",
+      "version": "1.1"
+    },
+    {
+      "name": "mtl",
+      "version": "2.3.1"
+    },
+    {
+      "name": "os-string",
+      "version": "2.0.11"
+    },
+    {
+      "name": "parsec",
+      "version": "3.1.16.1"
+    },
+    {
+      "name": "parsec3-numbers",
+      "version": "0.1.0"
+    },
+    {
+      "name": "pretty",
+      "version": "1.1.3.6"
+    },
+    {
+      "name": "profunctors",
+      "version": "5.6.3"
+    },
+    {
+      "name": "random",
+      "version": "1.2.1.2"
+    },
+    {
+      "name": "rts",
+      "version": "1.0.2"
+    },
+    {
+      "name": "semigroupoids",
+      "version": "6.0.2"
+    },
+    {
+      "name": "some",
+      "version": "1.1"
+    },
+    {
+      "name": "splitmix",
+      "version": "0.1.0.5"
+    },
+    {
+      "name": "stm",
+      "version": "2.5.1.0"
+    },
+    {
+      "name": "tagged",
+      "version": "0.8.11"
+    },
+    {
+      "name": "template-haskell",
+      "version": "2.20.0.0"
+    },
+    {
+      "name": "text",
+      "version": "2.0.2"
+    },
+    {
+      "name": "th-abstraction",
+      "version": "0.7.2.0"
+    },
+    {
+      "name": "time",
+      "version": "1.12.2"
+    },
+    {
+      "name": "transformers",
+      "version": "0.6.1.0"
+    },
+    {
+      "name": "transformers-base",
+      "version": "0.4.6.1"
+    },
+    {
+      "name": "transformers-compat",
+      "version": "0.8"
+    },
+    {
+      "name": "universe-base",
+      "version": "1.1.4"
+    },
+    {
+      "name": "unix",
+      "version": "2.8.4.0"
+    },
+    {
+      "name": "unordered-containers",
+      "version": "0.2.21"
+    },
+    {
+      "name": "vec",
+      "version": "0.5.1.1"
+    }
+  ],
+  "resource_scope": "Build in preserved Debian trixie-slim container with1CPU and2GiB hard limits; native gate reservation2304MiB. Native peakRSS measuresDockerclient, not fullcompilercontainer, so is not presented as compiler peakmemory."
+}

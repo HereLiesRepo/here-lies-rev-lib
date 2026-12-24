@@ -1,0 +1,36 @@
+{
+  "status": "PASS_FOR_EXPLICIT_F_AND_FD_CARE_DOMAIN_SCOPE",
+  "reviewer": "Codex-RevLib-Paper-20261023",
+  "author": "paper_consistency_gate (separate agent)",
+  "at_utc": "2026-10-23T19:27:16.875283+00:00",
+  "source_sha256": "4ed1d9a4c7a54e948cb49118f8c715e5cc370e5b3a913ec06fd918e898b2df29",
+  "test_sha256": "176ae0d63edd6a80fe78297099556cb10705642a7b09d8002742e901ebe9a68e",
+  "method": "Independent full source and court review; rehashed retained court/batch scripts, receipts and logs. Reused source-bound completed tests rather than rerunning unchanged proofs.",
+  "checks": [
+    "Default fd and explicit f are distinguished; fd DC union overrides ON per output; 0 and tilde contribute no cube; explicit f ignores output dash.",
+    "All named outputs checked on their original care domain independently of garbage flags. Actual per-output care masks participate in counterexample checks.",
+    "Full input enumeration uses 64-lane masks and arbitrary-width high counter; k=0 and shift boundaries guarded. All free circuit inputs mapped, constants and label uniqueness validated.",
+    "Gate truth tables independently enumerated by court for Toffoli, Fredkin, Peres and inverse. Parser refuses unknown headers/types, bad arity, NUL, duplicate markers and post-end text.",
+    "Care-only result distinguished from full-domain equality; completely unconstrained outputs explicitly counted."
+  ],
+  "evidence_counts": {
+    "EQUAL_EVERY_INPUT": 84,
+    "EQUAL_EVERY_CARE_INPUT": 4,
+    "DIFFERENT": 2
+  },
+  "negative_controls": 88,
+  "verified_artifact_hashes": {
+    "court.log": "1776ca6ee4692e8063c071fbd40766fd8dbfcd560b8cda160164f637c5a0f80f",
+    "primary-batch.log": "4844169315c87ec55cada81891a68b01566886ce89cc9a362595fd00b9334b08",
+    "run-court.sh": "1a3953b656e38d57326fe67a399625bc246aed1d0cde620f79aba7db8387795c",
+    "run-primary-batch.sh": "f2126d67ae4428008f98089e79659eadb56ef22b456f15e98ca894c64fb2f40c",
+    "batch-inputs.tsv": "fba8fd640a4624c90445ce7e7eacd979de4970a8e9c811625d51a35452b37bb5",
+    "primary-batch/receipts.tsv": "283576f0bd57e17a69c190d1566b496c0c9e69d33f4debb8ced54b100141fcc8"
+  },
+  "limits": [
+    "Unsupported PLA types/aliases fail closed; no claimed support beyond f/fd.",
+    "Primary provenance and any repaired label/header binding remain separate obligations.",
+    "Two rd84 original-binding counterexamples retained; they are not accepted positives.",
+    "This is a checker implementation review, not full paper certification or native delivery."
+  ]
+}

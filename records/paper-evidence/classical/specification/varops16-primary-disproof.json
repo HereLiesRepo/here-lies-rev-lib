@@ -1,0 +1,43 @@
+{
+  "reference": "varops_16_350.real",
+  "reference_sha256": "8f1b44d889c5d54e635112dbf567e818959c875a374fa6e73eebb390e6782f3e",
+  "candidate_sha256": "4b7c3831bbce36cc96d328547137a9773a336cd6ce9293a5b19cde0f932e174e",
+  "source_url": "https://www.revlib.org/doc/func/varops_250.src",
+  "source_sha256": "1b72157c1db13e132fc8b3f4653a9298b86c3320b88677b9a3ae4327d0f1bc16",
+  "source_input_values": {
+    "x": 0,
+    "y": 0,
+    "a": 0
+  },
+  "mapping_note": "Third REAL inputword is named z while source calls it a; all free inputs are0, so every input-word relabeling gives source x=y=a=0. Required outputx names match exactly. No speculative nonzero inputmapping used.",
+  "source_execution": [
+    "x += ((a | 1) & y) gives0",
+    "x -= y gives0",
+    "x += (y - 2) gives minus2 modulo2^16",
+    "x ^= (y + a) leaves65534"
+  ],
+  "source_expected_x": 65534,
+  "reference_x": 65534,
+  "candidate_x": 0,
+  "output_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "full_wire_input": "0000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000",
+  "verdict": "CANDIDATE_DISPROVED_AT_ALL_ZERO_INPUT",
+  "remaining_32bit": "32bitREAL renames outputx toxx aswell; direct source-label binding remains unresolved and is not silently inferred."
+}

@@ -1,0 +1,2 @@
+DIFFERENT pla_inputs=0000000000000000000 expected=0000000000 actual=1000000000 care=1111111111
+exhaustive: inputs=19 assignments=2^19 batches=2^13 wires=29 gates=406 cubes=137; storage scales with parsed input, not truth-table size

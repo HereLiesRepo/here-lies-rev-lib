@@ -1,0 +1,13 @@
+AlphaTensor-Quantum decomposition data
+
+Copyright 2024 DeepMind Technologies Limited.
+Source: google-deepmind/alphatensor_quantum, commit 3def81a2a42666416a4a8041eea6e1bc98bc8e9f.
+Artifact: decompositions/multiplication_finite_fields_no_gadgets.npz
+Source URL: https://github.com/google-deepmind/alphatensor_quantum/blob/3def81a2a42666416a4a8041eea6e1bc98bc8e9f/decompositions/multiplication_finite_fields_no_gadgets.npz
+SHA-256: 281de9162aeeacb9316d974e957e3a9810130f328749e2874e1981df7f16528b
+Git blob: ce820f4fa64aee0a535e130adeb56b5ab7b88753
+
+The upstream README licenses all nonsoftware materials under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode . Its software is separately Apache-2.0 licensed.
+Citation: Francisco J. R. Ruiz et al., Quantum circuit optimization with AlphaTensor, Nature Machine Intelligence 7, 374–385 (2025), https://doi.org/10.1038/s42256-025-01001-1 .
+
+Changes: the released multiplier circuits adapt the upstream no-gadget finite-field decompositions through phase-polynomial translation, finite-field composition and subsequent circuit synthesis/optimization. They are not unchanged upstream circuit files. This credit does not imply upstream endorsement. The optimizer implementation is not included.

@@ -1,0 +1,25 @@
+{
+  "mode": "kissat",
+  "started_utc": "2026-10-23T20:00:00.346423+00:00",
+  "seconds": 0.023010819000774063,
+  "command": [
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/solver-sources/kissat-8af8e56f174b778aef3aa45af9f739b2a5f492c2/build/kissat",
+    "-q",
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/tmp/verify_all.217499/m.129.cnf",
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/tmp/verify_all.217499/m.129.drat"
+  ],
+  "returncode": 20,
+  "timed_out": false,
+  "child_maxrss_kib": 6840,
+  "address_space_limit_bytes": 1073741824,
+  "binary_sha256": "f428eddedf0c1bb2ccc327532e66cd076d2f6f40521d0d715f334d29aaf142a3",
+  "cnf_sha256": "d71159b3cc4f523d7ccd2731adfe770b4e6565d540377ca7b8fe2bb0ca3b4edb",
+  "proof_sha256": "9bfd9876df8c3e7aa7152a74e5dce5724d25700f3f86093b3b19c12c6d5aab3f",
+  "proof_bytes": 72248,
+  "log_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+  "verification_log": "m.129.kissat.log",
+  "proof_retention": "This instrumented survivor replay retains CNF/DRAT files, hashes and logs.",
+  "helper_sha256": "d28a4fa1aeb6f7e0090e81bd7eec4e35f12bd4bb3c9a7c26710fb94d58cbcc70",
+  "wall_timeout_seconds": null,
+  "verifier_binary_sha256": "4a45a6f60ce4149e73c3240cfaaf196660aaaab5d74487a777ce4845a1d2d3ea"
+}

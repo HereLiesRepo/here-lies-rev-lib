@@ -1,0 +1,287 @@
+POSITIVE gf10-O2 vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (76 path variables; elim 0, HH 38, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 407))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf10-O2 vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (58 path variables; elim 0, HH 29, omega 0 (of them nonlinear 0), nonlinear steps 7, peak monomials 2486))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=3MB exit=0
+
+POSITIVE gf10-O3 vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (76 path variables; elim 0, HH 38, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 407))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf10-O3 vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (58 path variables; elim 0, HH 29, omega 0 (of them nonlinear 0), nonlinear steps 7, peak monomials 2486))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=3MB exit=0
+
+POSITIVE gf10-O4 vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (58 path variables; elim 0, HH 29, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 433))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf10-O4 vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 2486))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=3MB exit=0
+
+POSITIVE gf10-apf vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (76 path variables; elim 0, HH 38, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 407))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf10-apf vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (58 path variables; elim 0, HH 29, omega 0 (of them nonlinear 0), nonlinear steps 7, peak monomials 2486))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=3MB exit=0
+
+POSITIVE gf10-ppf vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (76 path variables; elim 0, HH 38, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 407))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf10-ppf vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (58 path variables; elim 0, HH 29, omega 0 (of them nonlinear 0), nonlinear steps 7, peak monomials 2486))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=3MB exit=0
+
+POSITIVE gf10-qpf vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (76 path variables; elim 0, HH 38, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 407))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf10-qpf vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (58 path variables; elim 0, HH 29, omega 0 (of them nonlinear 0), nonlinear steps 7, peak monomials 2486))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.1s peak_rss=3MB exit=0
+
+POSITIVE gf7-O2 vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 292))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf7-O2 vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 500))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf7-O3 vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 292))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf7-O3 vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 500))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf7-O4 vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 292))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf7-O4 vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (28 path variables; elim 0, HH 14, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 500))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf7-apf vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 292))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf7-apf vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 500))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf7-ppf vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 292))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf7-ppf vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 500))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf7-qpf vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 292))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf7-qpf vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (40 path variables; elim 0, HH 20, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 500))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf8-O2 vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (60 path variables; elim 0, HH 30, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 356))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf8-O2 vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (86 path variables; elim 0, HH 43, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1292))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.2s peak_rss=3MB exit=0
+
+POSITIVE gf8-O3 vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (60 path variables; elim 0, HH 30, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 356))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf8-O3 vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (86 path variables; elim 0, HH 43, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1292))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=3MB exit=0
+
+POSITIVE gf8-O4 vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (46 path variables; elim 0, HH 23, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 431))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf8-O4 vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (72 path variables; elim 0, HH 36, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1292))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=3MB exit=0
+
+POSITIVE gf8-apf vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (60 path variables; elim 0, HH 30, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 356))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf8-apf vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (86 path variables; elim 0, HH 43, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1292))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=3MB exit=0
+
+POSITIVE gf8-ppf vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (60 path variables; elim 0, HH 30, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 356))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf8-ppf vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (86 path variables; elim 0, HH 43, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1292))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.1s peak_rss=3MB exit=0
+
+POSITIVE gf8-qpf vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (60 path variables; elim 0, HH 30, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 356))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf8-qpf vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (86 path variables; elim 0, HH 43, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1292))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=3MB exit=0
+
+POSITIVE gf9-O2 vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 301))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf9-O2 vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (94 path variables; elim 0, HH 47, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1800))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.1s peak_rss=4MB exit=0
+
+POSITIVE gf9-O3 vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 301))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf9-O3 vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (94 path variables; elim 0, HH 47, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1800))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.1s peak_rss=4MB exit=0
+
+POSITIVE gf9-O4 vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 328))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf9-O4 vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (78 path variables; elim 0, HH 39, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1800))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.1s peak_rss=4MB exit=0
+
+POSITIVE gf9-apf vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 301))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf9-apf vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (94 path variables; elim 0, HH 47, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1800))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.1s peak_rss=4MB exit=0
+
+POSITIVE gf9-ppf vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 301))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf9-ppf vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (94 path variables; elim 0, HH 47, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1800))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.1s peak_rss=4MB exit=0
+
+POSITIVE gf9-qpf vs reference
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 301))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=0
+
+POSITIVE gf9-qpf vs candidate
+EQUAL (B^-1 A reduces to a global phase w^0 times the identity (94 path variables; elim 0, HH 47, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 1800))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.1s peak_rss=4MB exit=0
+
+NEGATIVE gf10-O2 first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf10-O3 first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf10-O4 first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf10-apf first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.1s peak_rss=1MB exit=1
+
+NEGATIVE gf10-ppf first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf10-qpf first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.3s peak_rss=1MB exit=1
+
+NEGATIVE gf7-O2 first T deleted
+NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 293))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf7-O3 first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf7-O4 first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 8192 + 4096 sqrt2, 2^h = 16384; 14 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf7-apf first T deleted
+NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 293))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf7-ppf first T deleted
+NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 293))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.1s peak_rss=1MB exit=1
+
+NEGATIVE gf7-qpf first T deleted
+NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (52 path variables; elim 0, HH 26, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 293))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf8-O2 first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf8-O3 first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf8-O4 first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.1s peak_rss=1MB exit=1
+
+NEGATIVE gf8-apf first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf8-ppf first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf8-qpf first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf9-O2 first T deleted
+NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 302))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf9-O3 first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf9-O4 first T deleted
+NOT_EQUAL (input 0: the diagonal entry of B^-1 A has modulus other than 1 (|sum|^2 = 2 + 1 sqrt2, 2^h = 4; 2 path variables left))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf9-apf first T deleted
+NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 302))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf9-ppf first T deleted
+NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 302))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1
+
+NEGATIVE gf9-qpf first T deleted
+NOT_EQUAL (B^-1 A reduces to a classical map that is not a scalar: a nonconstant phase remains (68 path variables; elim 0, HH 34, omega 0 (of them nonlinear 0), nonlinear steps 0, peak monomials 302))
+manager-tools run: class=light priority=owner cpus=0-4 slot=-1+0 queue_wait=0.0s wall=0.0s peak_rss=1MB exit=1

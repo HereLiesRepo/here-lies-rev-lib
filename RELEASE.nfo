@@ -48,12 +48,12 @@
 
                 x/////         R  E  V  L  I  B         \\\x
                  // [ A N A R C H Y   I S   A   M E T H O D ] \
-          =x==x====[   183 RECORDS   /   THEIR OWN COST TABLE   ]====x==x=
+          =x==x====[   130 RECORDS   /   THEIR OWN COST TABLE   ]====x==x=
 
-               * here lies the old record on 183 circuits *
+               * here lies the old record on 130 circuits *
                                 p r e s e n t s
           Reversible circuits vs. RevLib and everyone who beat RevLib
-          457 circuits  *  183 beats  *  every one proven
+          457 circuits  *  130 beats  *  every one proven
 
           "Bremen built RevLib in 2008. A whole university. Eighteen
           years of papers. Then this showed up from a guy in Lafayette,
@@ -66,7 +66,7 @@
 |: Release ....... HereLiesScarlet.RevLib.Circuits.v1                         :|
 |: Grader ........ RevLib's own quantum cost table, unmodified                :|
 |: Proof ......... every input where that fits, a SAT solver where not        :|
-|: Records ....... 183 RevLib circuits cheaper than anyone's                  :|
+|: Records ....... 130 RevLib circuits cheaper than anyone's                  :|
 |: Cracked by .... HereLiesScarlet (Michael David Brown), Lafayette           :|
 |: Robots ........ 7 agents (5 Claude, 2 Codex), 3 at once                    :|
 |: Runtime ....... 80 hours and counting                                      :|
@@ -88,8 +88,7 @@
 |: Two nights ago I opened a library from 2008. A German university made      :|
 |: it. Four hundred and fifty-seven circuits, a price on every one, and       :|
 |: professors beating the prices for papers. I didn't know what any circuit   :|
-|:    did. I still mostly don't. Then the numbers                             :|
-|: started going down.                                                        :|
+|: did. I still mostly don't. Then the numbers started going down.            :|
 |:                                                                            :|
 |: 9symml was 14,193. Now it's 176. cordic was 349,522. Now it's 1,778. I     :|
 |: looked up what a cordic is. It does trig. I did not take trig.             :|
@@ -109,16 +108,15 @@
 |: AlphaTensor-Quantum. For four field multipliers it needs 104, 123, 161     :|
 |: and 196 T gates, no gadgets. We need 103, 113, 139 and 177. We beat        :|
 |: Google DeepMind's robot. In fairness, their gadget versions are smaller.   :|
-|:    They get a car. We                                                      :|
-|: get a coupon for one. And a paper this year does the smallest in 96,       :|
-|: with helper wires. We use none.                                            :|
+|: They get a car. We get a coupon for one. And a paper this year does the    :|
+|: smallest in 96, with helper wires. We use none.                            :|
 |:                                                                            :|
 |: Our optimizer, Richard, named because it beat Feynman, took two of our     :|
 |: records overnight. We are thrilled for him. We are also changing the       :|
 |: locks.                                                                     :|
 |:                                                                            :|
 |: The cost table asks one question, and the answer went down. Then it went   :|
-|:    down again.                                                             :|
+|: down again.                                                                :|
 |: That's the address. Please don't ask me any follow-up questions.           :|
 +-x--x--x---------------------------<//\//>---------------------------x--x--x-+
 
@@ -163,6 +161,19 @@
 |: size, and we can't obtain the file. Gone.                                  :|
 |:                                                                            :|
 |: arb8, earlier. We beat a file RevLib doesn't serve. We gave it back.       :|
+|:                                                                            :|
+|: Then the specification audit. We went back through all 182 rows still      :|
+|: standing. On 52 of them the garbage mask we picked had hidden outputs      :|
+|: the circuit really has to produce, and each comes with a counterexample.   :|
+|: So 52 rows are withdrawn, and they stay in the repair ledger. The other    :|
+|: 130 are checked against their source files. 183 was our count at its       :|
+|: peak, before any of this. It is not the count now.                         :|
+|:                                                                            :|
+|: Since then 39 of the 52 came back. New circuits, not new excuses. Each     :|
+|: one is proved against RevLib's original with every required output         :|
+|: compared, and each one is still cheaper. They sit apart, in                :|
+|: records/repaired, and are not in the 130. The other 13 are still in the    :|
+|: shop.                                                                      :|
 |:                                                                            :|
 |: Reviewer 2 has withdrawn zero papers. I want a plaque.                     :|
 +-x--x--x--------------------------------------------------------------x--x--x-+
@@ -237,8 +248,7 @@ x-X-x  x-X-x  x-X-x  x-X-x  x-X-x      @##
 |:   rows lost to Jung and Choi, PLOS ONE 2021.                               :|
 |: - Credit: the hwb7 to hwb9 bars on the Maslov page, attributed to          :|
 |:   Zakablukov, arXiv:1507.04309 (attribution not yet checked by us).        :|
-|:      AlphaTensor-Quantum,                                                  :|
-|:   arXiv:2402.14396, the column without gadgets.                            :|
+|:   AlphaTensor-Quantum, arXiv:2402.14396, the column without gadgets.       :|
 +-x--x--x---------------------------<//\//>---------------------------x--x--x-+
 
 <-=\x/=-=-/x/-=-=\x\=-=-/x/-=-=/x\=*=-/x\-=-=\x/=-=-\x\-=-=\x\=*=-\x/-=-=/x/=*=>

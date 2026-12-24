@@ -1,0 +1,45 @@
+# Published T-counts for the T-count benchmark suite (Clifford+T, no ancilla-adding gadgets unless stated).
+# KvdW = Kissinger & van de Wetering, "Reducing the number of non-Clifford gates in quantum circuits", Phys. Rev. A 102,
+#   022406 (2020), arXiv:1903.10477, Table 1 (columns: n, T original, best previous ancilla-free, method, PyZX, PyZX+TODD).
+# ATQ = Ruiz et al., "Quantum circuit optimization with AlphaTensor" (AlphaTensor-Quantum), arXiv:2402.14396, Table 2,
+#   column "AlphaTensor-Quantum, no gadgets" and its "best prior" column; * = proven optimal decomposition of the given
+#   tensor (Z3); ATQ split some circuits into sub-circuits first (marked split), so those rows are not like-for-like.
+# VMPV_af = Vandaele, Martiel, Perdrix & Vuillot, "Lower T-count with faster algorithms", Quantum 9, 1860 (2025),
+#   arXiv:2407.08695, Table 2 (internal Hadamards not gadgetized, no ancilla): the best of its PHAGE, TOHPE, FastTODD and
+#   TODD columns, read from the journal PDF on 2026-10-22; '-' = circuit not in that table.
+# ATQ re-read 2026-10-22: its best-prior column gives ham15-med 156 (162 published) and ham15-high 787 (1010 published,
+#   ref. [16] there), the smaller numbers being the paper's own Appendix B baselines.
+# Numbers were read from each paper's text on 2026-10-22 (fetched pages); re-check each against the PDF before any claim.
+# file	n	T_orig_KvdW	best_prev_KvdW	method_KvdW	PyZX	PyZX_TODD	ATQ_best_prior	ATQ_nogadget	note	VMPV_af
+adder_8	24	399	213	RMm	173	167	129	139	ATQ split	170
+barenco_tof_3	5	28	16	Tpar	16	16	13	13*		-
+barenco_tof_4	7	56	28	Tpar	28	28	24	23		-
+barenco_tof_5	9	84	40	Tpar	40	40	34	33		40
+barenco_tof_10	19	224	100	Tpar	100	100	84	83		100
+tof_3	5	21	15	Tpar	15	15	13	13*	ATQ "NC Toff3"	-
+tof_4	7	35	23	Tpar	23	23	19	19*	ATQ "NC Toff4"	-
+tof_5	9	49	31	Tpar	31	31	25	25	ATQ "NC Toff5"	-
+tof_10	19	119	71	Tpar	71	71	55	55	ATQ "NC Toff10"	71
+csla_mux_3	15	70	58	RMr	62	45	40	39		49
+csum_mux_9	30	196	76	RMr	84	72	72	71		-
+cycle_17_3	35	4739	1944	RMm	1797	1797	-	-		-
+gf2^4_mult	12	112	56	TODD	68	52	47	39		-
+gf2^5_mult	15	175	90	TODD	115	86	84	59		-
+gf2^6_mult	18	252	132	TODD	150	122	118	77		-
+gf2^7_mult	21	343	185	TODD	217	173	167	104		-
+gf2^8_mult	24	448	216	TODD	264	214	214	123		-
+gf2^9_mult	27	-	-	-	-	-	295	161	not in KvdW Table 1	-
+gf2^10_mult	30	-	-	-	-	-	350	196	not in KvdW Table 1	-
+ham15-low	17	161	97	Tpar	97	97	75	73		94
+ham15-med	17	574	230	Tpar	212	212	156	156	ATQ split	-
+ham15-high	20	2457	1019	Tpar	1019	1013	787	773	ATQ split	1019
+hwb6	7	105	75	Tpar	75	72	51	51		-
+hwb8	12	5887	3531	RMm&r	3517	3501	-	-		3487
+mod_mult_55	9	49	28	TODD	35	20	17	17*		28
+mod_red_21	11	119	73	Tpar	73	73	55	51		-
+mod5_4	5	28	16	Tpar	8	7	7	7*		-
+qcla_adder_10	36	589	162	Tpar	162	158	116	135	ATQ split	-
+qcla_com_7	24	203	94	RMm	95	91	59	59		-
+qcla_mod_7	26	413	235	NRSCM	237	216	165	199	ATQ split; KvdW marks 235 as a corrected prior error	-
+rc_adder_6	14	77	47	RMm&r	47	47	37	37		-
+vbe_adder_3	10	70	24	Tpar	24	24	20	19*		-

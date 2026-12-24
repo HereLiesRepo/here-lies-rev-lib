@@ -1,0 +1,26 @@
+{
+  "index": 82,
+  "command": [
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/solver-sources/drat-trim-2e3b2dc0ecf938addbd779d42877b6ed69d9a985/drat-trim",
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/tmp/verify_all.217499/m.82.cnf",
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/tmp/verify_all.217499/m.82.drat"
+  ],
+  "identity": {
+    "binary_sha256": "b6974d090765ed6191d94fede7a082e58b5020c655865a27a2ad98214f6a3f74",
+    "cnf_sha256": "3a33e786bf0400087d00053e53748ca96548887159213962e71d3ef263c79e01",
+    "proof_sha256": "26744ec88618e8d2eba63d27821e93120dccc2db06952c1fe1baf3b2e3ecbbb4"
+  },
+  "original_receipt_path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/literal-survivors-58/receipts/m.82.drat.json",
+  "original_receipt_sha256": "7c301fc7a1b2d01f24ec78b33d2c6a9fc64298ea9c0bfedd503bb503232fde6d",
+  "original_check_status": "MEMOUT_AT_1GiB",
+  "returncode": 0,
+  "seconds": 797.6210027150009,
+  "address_space_limit_bytes": 4294967296,
+  "wall_timeout_seconds": null,
+  "log_sha256": "1e71226c1c3a672b96187e55bec044428d2cbb9b0880747a1a5fa3fb8765cea2",
+  "verdict": "UNSAT_DRAT_VERIFIED",
+  "proof_reused_without_regeneration": true,
+  "runner_sha256": "737f0cd8ed08e6c5a6e386c5ccc9cc9fda419c03e470ee15e29e8a6d0a850bbb",
+  "cumulative_child_peak_rss_kib": 2349148,
+  "finished_utc": "2026-10-23T21:03:59.255280+00:00"
+}

@@ -1,0 +1,72 @@
+{
+  "name": "reference",
+  "identity": {
+    "encoder_source_sha256": "a03ad97559a2a9ee1f7829dd1c64a4ba2e238e4a0ca0426503ebbedcd3b0b79f",
+    "encoder_binary_sha256": "8d20ec049db2bcb8e80e4b5fb3efa28615d8be04ed5678ff550258cef359e136",
+    "public_verifier_source_sha256": "3acad2ed2d766091995bdf755174bda6a96152df0ccbaef5314ef4c1dd4aee5b",
+    "solver_sha256": "f428eddedf0c1bb2ccc327532e66cd076d2f6f40521d0d715f334d29aaf142a3",
+    "drat_trim_sha256": "b6974d090765ed6191d94fede7a082e58b5020c655865a27a2ad98214f6a3f74",
+    "primary_source_sha256": "1b72157c1db13e132fc8b3f4653a9298b86c3320b88677b9a3ae4327d0f1bc16",
+    "original_reference_sha256": "2c7a308d75d3168652a48c86f11a8570d9993c268e761852966f0fe1f98002cb",
+    "original_candidate_sha256": "17c53434d460be88afe467de76c1c16cdb88bdda5278bfa7d53bdbaa82ff8efe"
+  },
+  "expected_solver_returncode": 20,
+  "stages": [
+    {
+      "stage": "miter",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/source_miter",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/fresh-references/varops_32_351.real",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/reference.cnf",
+        "circuit"
+      ],
+      "returncode": 0,
+      "seconds": 0.009437843000341672,
+      "address_space_cap_bytes": 1073741824,
+      "wall_timeout_seconds": null,
+      "log_sha256": "44a7f7cc63a830ca2ac51b800559d1bcf4d4bb65479c629fcc77ad6093c6a1aa",
+      "log": "reference.miter.log"
+    },
+    {
+      "stage": "kissat",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/solver-sources/kissat-8af8e56f174b778aef3aa45af9f739b2a5f492c2/build/kissat",
+        "-q",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/reference.cnf",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/reference.drat"
+      ],
+      "returncode": 20,
+      "seconds": 3.8007494900011807,
+      "address_space_cap_bytes": 1073741824,
+      "wall_timeout_seconds": null,
+      "log_sha256": "bde6e1eede96772c07c8ce29fd18088863815bd043aa59a06f11f5838cf8a162",
+      "log": "reference.kissat.log"
+    },
+    {
+      "stage": "drat",
+      "command": [
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/solver-sources/drat-trim-2e3b2dc0ecf938addbd779d42877b6ed69d9a985/drat-trim",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/reference.cnf",
+        "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/reference.drat"
+      ],
+      "returncode": 0,
+      "seconds": 1.174903279003047,
+      "address_space_cap_bytes": 1073741824,
+      "wall_timeout_seconds": null,
+      "log_sha256": "f29aab6b8d52f4a9f73ea18e7094ab913c7336c31cbe926462566d3d4b97f51a",
+      "log": "reference.drat.log"
+    }
+  ],
+  "expectation_met": true,
+  "verdict": "UNSAT_DRAT_VERIFIED",
+  "cnf": {
+    "path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/reference.cnf",
+    "sha256": "d48b81a5a28492340f250cdab7c710e78c272cd496af1ea59aa9c8e675c013a2",
+    "bytes": 155375
+  },
+  "drat_proof": {
+    "path": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/reference.drat",
+    "sha256": "329482cccd678c6d81076bbd07264cbfcf0e00bd3378f829a3048b9893871041",
+    "bytes": 2761731
+  }
+}

@@ -1,0 +1,4 @@
+      2 DRAT_FAILED
+     32 EQUAL_EVERY_INPUT
+     24 UNSAT_DRAT_VERIFIED
+manager-tools run: class=heavy priority=owner cpus=0-1 slot=0+1 queue_wait=17.6s wall=3710.5s peak_rss=886MB exit=0

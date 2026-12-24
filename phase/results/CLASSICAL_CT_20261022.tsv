@@ -1,0 +1,222 @@
+# The claimed classical records compiled to Clifford+T by Witchcraft(TM), every compilation and every cut proven against the
+# record's own gates (pathverify; '(phaseverify)' = proven exhaustively where pathverify could not decide). T_toffoli: 7-T
+# Toffolis; T_rtof: relative-phase Toffolis on borrowed lines (Maslov 2016); T_ours: Witchcraft's cut. UNKNOWN or REFUSED = the
+# provers could not decide in the time given (not a failure of the circuit); NOT RUN = out of time this session.
+# 213 claimed rows: 175 compilations proven (5 on 2026-10-22 by nonlinear output wires, 26 more that evening by the SAT
+# miter route or operand narrowing: 'UNSAT_EQUAL (SAT miter, DRAT-checked)' = revverify's miter of the record against its
+# transliteration and of the transliteration against the Toffoli compilation, both UNSAT by kissat, both proofs VERIFIED by
+# drat-trim; see CLASSICAL_CT_PROOF_ROUTES_20261022.txt), 126 cut and proven (their T: 306,978 as Toffolis -> 136,568).
+function	file	lines	gates	T_toffoli	proof_toffoli	T_rtof	proof_rtof	T_ours	CNOT_ours	proof_ours_vs_record	secs
+4greaterthan5	4gt5_77	5	4	28	EQUAL	22	EQUAL	16	21	EQUAL	0
+Check4modulo5	4mod5-bdd_287	7	5	7	EQUAL	7	EQUAL	7	10	EQUAL	0
+SampleFunction	sf_274	5	5	35	EQUAL	29	EQUAL	21	27	EQUAL	1
+ex1	ex1_226	6	5	0	EQUAL	0	EQUAL	0	5	EQUAL	0
+xor5	xor5_254	6	5	0	EQUAL	0	EQUAL	0	5	EQUAL	0
+1-bitAdder/rd32	rd32_271	5	6	7	EQUAL	7	EQUAL	7	11	EQUAL	0
+4greaterthan10	4gt10-v1_81	5	6	42	EQUAL	36	EQUAL	27	77	EQUAL	0
+4greaterthan12	4gt12-v0_86	6	7	77	EQUAL	65	EQUAL	36	82	EQUAL	1
+Decod24	decod24-bdd_294	6	7	7	EQUAL	7	EQUAL	7	12	EQUAL	0
+Decod24withenable	decod24-enable_125	6	7	21	EQUAL	21	EQUAL	19	22	EQUAL	0
+ALUbyGuptaetal.	alu-bdd_288	7	8	35	EQUAL	29	EQUAL	21	28	EQUAL	0
+4greaterthan4	4gt4-v0_72	6	9	77	EQUAL	65	EQUAL	43	57	EQUAL	0
+ex3	ex3_229	6	9	126	EQUAL	102	EQUAL	66	87	EQUAL	1
+majority	majority_239	7	10	168	EQUAL	132	EQUAL	88	112	EQUAL	0
+ex2	ex2_227	7	11	140	EQUAL	110	EQUAL	74	96	EQUAL	0
+C17	C17_204	7	12	133	EQUAL	97	EQUAL	57	145	EQUAL	0
+cm82a	cm82a_208	8	13	42	EQUAL	36	EQUAL	27	78	EQUAL	0
+sym9	sym9_147	12	13	133	EQUAL	133	EQUAL	101	330	EQUAL	473
+Arbiter(with8clients)	arb8_323	24	15	595	EQUAL	379	EQUAL	222	323	EQUAL	1
+sym6	sym6_316	14	15	140	EQUAL	98	EQUAL	60	139	EQUAL	0
+sym6	sym6_145	7	15	168	EQUAL	132	EQUAL	84	115	EQUAL	0
+4greaterthan4	4gt4-v0_73	6	16	98	EQUAL	80	EQUAL	52	77	EQUAL	1
+parity	parity_247	17	16	0	EQUAL	0	EQUAL	0	16	EQUAL	0
+mini-alu	mini_alu_305	10	17	70	EQUAL	64	EQUAL	44	63	EQUAL	0
+rd53	rd53_311	13	17	56	EQUAL	50	EQUAL	32	88	EQUAL	0
+cycle10_2	cycle10_2_110	12	18	2422	EQUAL	1582	EQUAL	957	1280	EQUAL	1
+f2	f2_232	8	18	280	EQUAL	220	EQUAL	144	188	EQUAL	0
+cmb	cmb_214	20	19	1512	EQUAL	936	EQUAL	508	721	EQUAL	2
+TernaryCounter	cnt3-5_179	16	20	70	EQUAL	70	EQUAL	60	70	EQUAL	0
+cm152a	cm152a_212	12	20	161	EQUAL	125	EQUAL	83	197	EQUAL	0
+z4	z4_268	11	20	133	EQUAL	103	EQUAL	72	136	EQUAL	0
+z4ml	z4ml_269	11	20	133	EQUAL	103	EQUAL	72	136	EQUAL	1
+radd	radd_250	13	22	308	EQUAL	224	EQUAL	149	256	EQUAL	0
+HammingCode(over7variables)	ham7_106	7	24	42	EQUAL	42	EQUAL	29	80	EQUAL	0
+con1	con1_216	9	24	294	EQUAL	210	EQUAL	126	291	EQUAL	0
+dk27	dk27_225	18	24	392	EQUAL	266	EQUAL	148	282	EQUAL	1
+adr4	adr4_197	13	25	308	EQUAL	224	EQUAL	149	242	EQUAL	0
+9symml	9symml_195	10	26	336	EQUAL	228	EQUAL	140	235	EQUAL	0
+sym9	sym9_148	10	26	336	EQUAL	228	EQUAL	140	235	EQUAL	0
+sym9	sym9_317	27	26	336	EQUAL	228	EQUAL	140	235	EQUAL	1
+wim	wim_266	11	27	238	EQUAL	190	EQUAL	115	261	EQUAL	0
+cm151a	cm151a_211	28	28	1736	EQUAL	1112	EQUAL	624	1510	EQUAL	1
+HiddenWeightedBit(over5variables)	hwb5_53.from_hwb5-33-71	5	29	77	EQUAL	77	EQUAL	52	164	EQUAL	0
+rd73	rd73_312	25	29	28	EQUAL	28	EQUAL	27	80	EQUAL	0
+HammingCode(over7variables)	ham7_299	21	30	49	EQUAL	43	EQUAL	33	59	EQUAL	0
+pcler8	pcler8_248	21	30	616	EQUAL	418	EQUAL	256	434	EQUAL	1
+CPUprogramcounter	cpu_pc_427	93	31	70	EQUAL	70	EQUAL	60	81	EQUAL	0
+plus63mod4096	plus63mod4096_309	23	32	70	EQUAL	70	EQUAL	68	178	EQUAL	1
+plus63mod8192	plus63mod8192_310	25	34	77	EQUAL	77	EQUAL	75	190	EQUAL	0
+cm85a	cm85a_209	14	35	868	EQUAL	550	EQUAL	314	437	EQUAL	1
+alu1	alu1_198	20	36	273	EQUAL	225	EQUAL	116	524	EQUAL	0
+plus127mod8192	plus127mod8192_308	25	36	77	EQUAL	77	EQUAL	75	192	EQUAL	1
+dc1	dc1_221	11	38	273	EQUAL(phaseverify)	231	EQUAL(phaseverify)	135	338	EQUAL	213
+sqn	sqn_258	10	38	651	EQUAL	471	EQUAL	288	520	EQUAL	0
+cm42a	cm42a_207	14	39	343	EQUAL	247	EQUAL	156	251	EQUAL	0
+pm1	pm1_249	14	39	343	EQUAL	247	EQUAL	156	251	EQUAL	1
+cu	cu_219	25	40	805	EQUAL	547	EQUAL	330	485	EQUAL	0
+cm163a	cm163a_213	29	42	686	EQUAL	470	EQUAL	276	527	EQUAL	1
+rd84	rd84_313	34	42	147	EQUAL	117	EQUAL	73	226	EQUAL	0
+HiddenWeightedBit(over6variables)	hwb6_56.from_hwb6_47_107	6	43	112	EQUAL	106	EQUAL	76	113	EQUAL	0
+ryy6	ryy6_256	17	43	9660	EQUAL	5970	EQUAL	3326	4731	EQUAL	8
+Variousoperations	varops_16_350	112	44	91	EQUAL	91	EQUAL	89	216	EQUAL	6
+x2	x2_267	17	44	952	EQUAL	628	EQUAL	352	621	EQUAL	1
+add6	add6_196	19	45	1022	EQUAL	692	EQUAL	429	664	EQUAL	1
+cordic	cordic_218	25	45	3976	EQUAL	2410	EQUAL	1292	2074	EQUAL	268
+cycle17_3	cycle17_3_112	20	47	13545	EQUAL	8319	EQUAL	4642	6433	EQUAL	51
+mux	mux_246	22	48	903	EQUAL	609	EQUAL	370	604	EQUAL	1
+sqrt8	sqrt8_260	12	48	1029	EQUAL	705	EQUAL	406	891	EQUAL	0
+rd84	rd84_253	12	49	672	EQUAL	468	EQUAL	282	394	EQUAL	1
+cm150a	cm150a_210	22	50	903	EQUAL	609	EQUAL	370	596	EQUAL	1
+dk17	dk17_224	21	50	1932	EQUAL	1236	EQUAL	705	1004	EQUAL	0
+squar5	squar5_261	13	50	441	EQUAL(phaseverify)	357	EQUAL(phaseverify)	227	433	EQUAL (pathverify; phaseverify exhaustive)	549
+co14	co14_215	15	52	3640	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	2248	EQUAL (pathverify, 2026-10-22)	-	-	NOT RUN	43
+cycle10_2	cycle10_293	39	57	175	EQUAL	169	EQUAL	119	324	EQUAL	0
+mod5adder	mod5adder_306	32	57	406	EQUAL	322	EQUAL	212	293	EQUAL	1
+misex1	misex1_241	15	65	721	EQUAL (nonlinear outputs, 2026-10-22)	529	EQUAL (nonlinear outputs, 2026-10-22)	347	516	EQUAL	0
+dc2	dc2_222	15	74	2485	EQUAL (nonlinear outputs, 2026-10-22)	1687	EQUAL (nonlinear outputs, 2026-10-22)	1051	1681	EQUAL	0
+clip	clip_206	14	75	1869	EQUAL	1209	EQUAL	696	1239	EQUAL	1
+life	life_238	10	79	3899	EQUAL	2645	EQUAL	1647	2179	EQUAL	3
+sqr6	sqr6_259	18	79	1274	EQUAL	956	EQUAL	585	1281	EQUAL	1
+sao2	sao2_257	14	87	8960	EQUAL (nonlinear outputs, 2026-10-22)	5780	EQUAL (nonlinear outputs, 2026-10-22)	-	-	NOT RUN	0
+5xp1	5xp1_194	17	91	1372	EQUAL	940	EQUAL	555	994	EQUAL	1
+Variousoperations	varops_32_351	224	93	203	EQUAL	203	EQUAL	201	422	EQUAL	46
+inc	inc_237	16	93	2275	EQUAL (nonlinear outputs, 2026-10-22)	1609	EQUAL (nonlinear outputs, 2026-10-22)	975	1905	EQUAL	0
+HiddenWeightedBit(over5variables)	hwb5_300	28	103	245	EQUAL	245	EQUAL	166	342	EQUAL	0
+alu3	alu3_200	18	105	3766	EQUAL	2422	EQUAL	1370	2528	EQUAL	3
+HammingCode(over15variables)	ham15_109	15	107	210	EQUAL	168	EQUAL	119	264	EQUAL	0
+HammingCode(over15variables)	ham15_298	45	111	140	EQUAL	140	EQUAL	83	257	EQUAL	1
+apla	apla_203	22	119	3094	EQUAL	2038	EQUAL	1232	1729	EQUAL	2
+C7552	C7552_205	21	120	658	EQUAL (nonlinear outputs, 2026-10-22)	502	EQUAL	301	535	EQUAL	0
+decod	decod_217	21	120	658	EQUAL (nonlinear outputs, 2026-10-22)	502	EQUAL	301	535	EQUAL	1
+root	root_255	13	134	3899	EQUAL	2507	EQUAL	1403	2185	EQUAL	6
+sym10	sym10_262	12	146	13496	EQUAL	8942	EQUAL	5242	7456	EQUAL	27
+max46	max46_240	10	167	8876	EQUAL	5996	EQUAL	3537	5277	EQUAL	18
+HiddenWeightedBit(over6variables)	hwb6_301	46	169	497	EQUAL	497	EQUAL	295	1249	EQUAL	6
+mlp4	mlp4_245	16	182	5285	EQUAL	3449	EQUAL	1966	4001	EQUAL	5
+Nestedcontrolstructure(larger)	nestedif2_16_420	39	185	8659	EQUAL	5539	EQUAL	-	-	NOT RUN (phaseopt exit 124)	644
+CPUALUover16bit	cpu_alu_16bit_424	2141	187		EQUAL		EQUAL			EQUAL	58
+Nestedcontrolstructure(larger)	nestedif2_16_396	37	188	15666	EQUAL	9552	EQUAL	5272	7397	EQUAL	24
+Nestedcontrolstructure(larger)	nestedif2_16_468	38	194	8694	EQUAL	5568	EQUAL	-	-	NOT RUN (phaseopt exit 124)	627
+LU	lu_327	203	195	7735	EQUAL	5527	EQUAL	3539	4430	EQUAL	9
+Hierarchicalcircuit	callif_16_342	34	210	1036	EQUAL	1036	EQUAL	652	1145	EQUAL	591
+alu2	alu2_199	16	212	8533	EQUAL	5437	EQUAL	3108	5685	EQUAL	11
+example2	example2_231	16	212	8533	EQUAL	5437	EQUAL	3108	5685	EQUAL	10
+frg1	frg1_234	31	216	33691	EQUAL	20089	EQUAL	-	-	NOT RUN (phaseopt exit 124)	874
+Nestedcontrolstructure(larger)	nestedif2_16_372	134	239	10444	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	6388	NOT_RUN(timeout)	-	-	NOT RUN	600
+HiddenWeightedBit(over7variables)	hwb7_302	73	260	882	EQUAL	882	EQUAL	470	883	EQUAL	1
+bw	bw_291	87	280	665	EQUAL	491	EQUAL	297	644	EQUAL	0
+dist	dist_223	13	284	9884	EQUAL	6362	EQUAL	3653	6283	EQUAL	17
+LU	lu_326	299	319	448	EQUAL	448	EQUAL	416	606	EQUAL	2
+in0	in0_235	26	329	22932	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	14394	NOT_RUN(timeout)	-	-	NOT RUN	137
+CPUALUover32bit	cpu_alu_32bit_353	6204	344		EQUAL		EQUAL	-	-	NOT RUN (phaseopt exit 2)	0
+in2	in2_236	29	350	23625	EQUAL	14277	EQUAL	7518	13240	EQUAL	184
+e64	e64-bdd_295	195	389	756	EQUAL	756	EQUAL	516	865	EQUAL	41
+Nestedcontrolstructure(larger)	nestedif2_32_397	69	399	60718	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	35992	REFUSED	-	-	NOT RUN	0
+Nestedcontrolstructure(larger)	nestedif2_32_469	70	422	32746	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	20008	REFUSED	-	-	NOT RUN	6
+Nestedcontrolstructure	nestedif_16_394	36	423	4823	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	4043	REFUSED	-	-	NOT RUN	125
+Nestedcontrolstructure	nestedif_16_418	38	425	1897	EQUAL	1897	EQUAL	-	-	NOT RUN (phaseopt exit 124)	600
+Nestedcontrolstructure	nestedif_16_466	37	426	1911	EQUAL	1911	EQUAL	1211	2113	EQUAL	525
+Nestedcontrolstructure	nestedif_16_370	133	428	798	EQUAL	798	EQUAL	528	998	EQUAL	35
+Hierarchicalcircuit	uncallif_32_343	66	434	2156	EQUAL	2156	EQUAL	-	-	NOT RUN (phaseopt exit 124)	601
+HiddenWeightedBit(over8variables)	hwb8_303	112	448	1281	EQUAL	1281	EQUAL	783	1353	EQUAL	0
+plus63mod4096	plus63mod4096_163	13	463	49266	EQUAL	31920	EQUAL	-	-	NOT RUN (phaseopt exit 124)	609
+HiddenWeightedBit(over7variables)	hwb7_59	7	484	2254	EQUAL(phaseverify)	1732	EQUAL(phaseverify)	1184	2086	EQUAL(phaseverify)	265
+Nestedcontrolstructure(larger)	nestedif2_32_373	262	484	49203	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	29019	NOT_RUN(timeout)	-	-	NOT RUN	600
+Nestedcontrolstructure(larger)	nestedif2_32_445	263	492	25599	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	15543	NOT_RUN(timeout)	-	-	NOT RUN	52
+plus63mod8192	plus63mod8192_164	14	521	70854	EQUAL	45624	NOT_RUN(timeout)	-	-	NOT RUN (phaseopt exit 124)	757
+HiddenWeightedBit(over9variables)	hwb9_304	170	629	2345	EQUAL	2345	EQUAL	1269	2289	EQUAL	2
+ex5p	ex5p_296	206	638	2016	EQUAL	2016	EQUAL	1292	2042	EQUAL	2
+Multiplestatements	mult_stmts_16_344	128	754	3822	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	3810	REFUSED	-	-	NOT RUN	1
+CPUregisterbench	cpu_register_16_332	167	768	20279	EQUAL	13079	EQUAL	7685	10692	EQUAL	81
+Variousoperations	varops_16_470	96	815	1575	EQUAL (nonlinear outputs, 2026-10-22)	1575	EQUAL (nonlinear outputs, 2026-10-22)	-	-	NOT RUN	8
+Nestedcontrolstructure	nestedif_32_395	68	875	10612	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	8836	REFUSED	-	-	NOT RUN	17
+Nestedcontrolstructure	nestedif_32_467	69	879	4130	EQUAL	4130	EQUAL	2608	4681	EQUAL	332
+Nestedcontrolstructure	nestedif_32_419	70	881	4095	EQUAL	4095	EQUAL	2591	4705	EQUAL	404
+SimpleALU	simple_alu_16_338	117	896	30863	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	21347	REFUSED	-	-	NOT RUN	15
+Nestedcontrolstructure	nestedif_32_371	261	908	1736	EQUAL	1736	EQUAL	1132	2148	EQUAL	306
+CPUcontrolunit	cpu_control_unit_330	391	920	83594	EQUAL	52466	EQUAL	-	-	NOT RUN (phaseopt exit 124)	619
+SimpleALU	simple_alu_16_410	118	932	6265	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	5617	REFUSED	-	-	NOT RUN	65
+SimpleALU	simple_alu_16_362	165	943	4088	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	4076	REFUSED	-	-	NOT RUN	94
+plus127mod8192	plus127mod8192_162	14	995	128135	EQUAL	82613	EQUAL	-	-	NOT RUN (phaseopt exit 124)	655
+CPUcontrolunit	cpu_control_unit_402	392	1020	11830	EQUAL	10042	EQUAL	5998	8415	EQUAL	23
+table3	table3_264	28	1043	70357	NOT_RUN(timeout)	44215	NOT_RUN(timeout)	-	-	NOT RUN	210
+UnstructuredReversibleFunction2	urf2_277	8	1048	6706	EQUAL(phaseverify)	5314	EQUAL(phaseverify)	3875	5767	EQUAL(phaseverify)	994
+f51m	f51m_233	22	1053	70812	EQUAL	43566	EQUAL	-	-	NOT RUN (phaseopt exit 124)	651
+CPUcontrolunit	cpu_control_unit_426	647	1117	5558	EQUAL	5246	EQUAL	3158	4837	EQUAL	10
+tial	tial_265	22	1140	107219	EQUAL	64787	EQUAL (nonlinear outputs, 2026-10-22)	-	-	NOT RUN (phaseopt exit 124)	847
+alu4	alu4_201	22	1164	105420	EQUAL	63654	EQUAL	-	-	NOT RUN (phaseopt exit 124)	784
+HiddenWeightedBit(over8variables)	hwb8_113	8	1337	6650	EQUAL(phaseverify)	5450	EQUAL(phaseverify)	3895	6642	EQUAL(phaseverify)	1013
+apex2	apex2_289	498	1644	6958	EQUAL	6958	EQUAL	4266	6611	EQUAL	28
+spla	spla_315	489	1649	7007	EQUAL	7007	EQUAL	3909	6604	EQUAL	12
+misex3c	misex3c_244	28	1708	212702	NOT_RUN(timeout)	128666	NOT_RUN(timeout)	-	-	NOT RUN	325
+Variousoperations	varops_32_471	192	1721	3367	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	3367	EQUAL (pathverify, 2026-10-22)	-	-	NOT RUN	90
+Averageof8	avg8_325	320	1734	3374	EQUAL	3374	EQUAL	-	-	NOT RUN (phaseopt exit 3)	428
+misex3	misex3_242	28	1740	205450	REFUSED	124510	REFUSED	-	-	NOT RUN	298
+Multiplestatements	mult_stmts_16_464	112	1817	8225	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	8225	EQUAL (pathverify, 2026-10-22)	-	-	NOT RUN	3
+UnstructuredReversibleFunction5	urf5_280	9	1831	13916	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	10364	NOT_RUN(timeout)	-	-	NOT RUN	600
+Bubblesortcircuit	bubblesort_16_340	318	1871	4879	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	4399	NOT_RUN(timeout)	-	-	NOT RUN	108
+CPUcontrolunit	cpu_control_unit_450	291	1897	19376	EQUAL	16976	EQUAL	9660	14366	EQUAL	45
+pdc	pdc_307	619	2056	7000	EQUAL	7000	EQUAL	4238	7017	EQUAL	20
+Bubblesortcircuit	bubblesort_16_388	217	2123	4970	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	4490	NOT_RUN(timeout)	-	-	NOT RUN	312
+SimpleALU	simple_alu_16_386	69	2123	17913	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	14697	REFUSED	-	-	NOT RUN	9
+Bubblesortcircuit	bubblesort_16_460	218	2126	3311	EQUAL	3311	EQUAL	-	-	NOT RUN (phaseopt exit 124)	602
+CPUALUover16bit	cpu_alu_16bit_328	404	2209	471002	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	279734	REFUSED	-	-	NOT RUN	1
+ALU	alu_16_334	117	2400	170527	REFUSED	108415	REFUSED	-	-	NOT RUN	265
+FlattenedALU	alu_flat_16_336	118	2400	116956	NOT_RUN(timeout)	76870	NOT_RUN(timeout)	-	-	NOT RUN	74
+ALU	alu_16_358	165	2428	94318	NOT_RUN(timeout)	62344	NOT_RUN(timeout)	-	-	NOT RUN	94
+FlattenedALU	alu_flat_16_408	119	2469	22596	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	19188	NOT_RUN(timeout)	-	-	NOT RUN	68
+UnstructuredReversibleFunction1	urf1_278	9	2523	18424	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	13732	NOT_RUN(timeout)	-	-	NOT RUN	155
+apex5	apex5_290	1025	2590		EQUAL		EQUAL			EQUAL	50
+Bubblesortcircuit	bubblesort_16_436	813	2599	1645	EQUAL	1645	EQUAL	-	-	NOT RUN (phaseopt exit 124)	600
+Bubblesortcircuit	bubblesort_16_364	812	2604	1645	EQUAL	1645	EQUAL	-	-	NOT RUN (phaseopt exit 124)	601
+FlattenedALU	alu_flat_16_360	182	2694	212814	NOT_RUN(timeout)	133044	NOT_RUN(timeout)	-	-	NOT RUN	601
+cps	cps_292	923	2703	9849	EQUAL	9849	EQUAL	6511	9638	EQUAL	46
+FlattenedALU	alu_flat_16_432	183	2714	46753	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	36877	NOT_RUN(timeout)	-	-	NOT RUN	600
+apex4	apex4_202	28	2775	124460	EQUAL	79100	EQUAL (nonlinear omega, 2026-10-22)	-	-	NOT RUN (phaseopt exit 124)	782
+CPUALUover16bit	cpu_alu_16bit_400	405	2838	72870	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	46428	NOT_RUN(timeout)	-	-	NOT RUN	601
+Multiplestatements	mult_stmts_32_345	256	3290	42560	EQUAL	36980	REFUSED	-	-	NOT RUN (phaseopt exit 124)	646
+ex1010	ex1010_230	20	3345	211267	EQUAL	132853	EQUAL	-	-	NOT RUN (phaseopt exit 124)	976
+Averageof16	avg16_324	576	3448	6776	EQUAL	6776	EQUAL	-	-	NOT RUN (phaseopt exit 3)	485
+SimpleALU	simple_alu_320	331	-	43155	EQUAL (pathverify, 2026-10-22)	-	-	-	-	NOT RUN	-
+frg2	frg2_297	1219	-	14707	UNSAT_EQUAL (SAT miter, DRAT-checked, 2026-10-22)	-	-	-	-	NOT RUN	-
+SimpleALU	simple_alu_32_411	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+SimpleALU	simple_alu_32_435	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+SimpleALU	simple_321	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+HiddenWeightedBit(over9variables)	hwb9_119.from_hwb09-n9-gc4014-qc12293	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+CPUALUover16bit	cpu_alu_16_376	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+FlattenedALU	alu_flat_16_384	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+FlattenedALU	alu_flat_16_456	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+Bubblesortcircuit	bubblesort_32_341	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+Bubblesortcircuit	bubblesort_32_365	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+Bubblesortcircuit	bubblesort_32_437	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+seq	seq_314	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+Bubblesortcircuit	bubblesort_32_389	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+UnstructuredReversibleFunction3	urf3_279	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+CPUALUover32bit	cpu_alu_32bit_329	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+Bubblesortcircuit	bubblesort_32_461	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+Multiplestatements	mult_stmts_32_393	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+SimpleALU	simple_alu_32_387	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+SimpleALU	simple_alu_32_459	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+CPUALUover32bit	cpu_alu_32bit_401	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+ALU	alu_32_431	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+ALU	alu_32_335	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+FlattenedALU	alu_flat_32_337	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+ALU	alu_32_359	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+FlattenedALU	alu_flat_32_409	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+FlattenedALU	alu_flat_32_361	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+FlattenedALU	alu_flat_32_433	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+ALU	alu_318	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+ALU	alu_319	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+FlattenedALU	alu_flat_32_385	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+ALU	alu_32_383	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-
+FlattenedALU	alu_flat_32_457	-	-	-	NOT RUN (out of time)	-	-	-	-	NOT RUN	-

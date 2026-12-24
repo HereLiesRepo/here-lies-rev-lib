@@ -1,0 +1,1486 @@
+{
+  "type": "reproducible_four_category_partition",
+  "source_commit": "c5d4552223a4db92a7359354a29c4eb4607c3ccd",
+  "membership_rule": "ALU/CPU: function names containing ALU, starting CPU, or equal to LU. Programs: Bubblesortcircuit, Hierarchicalcircuit, Multiplestatements, Nestedcontrolstructure, Nestedcontrolstructure(larger), Variousoperations, Averageof8, Averageof16. hwb/urf: names beginning HiddenWeightedBit or UnstructuredReversibleFunction. All remaining rows form the combined named-functions/symmetric/arithmetic category.",
+  "rows": [
+    {
+      "function": "5xp1",
+      "lines_constants_garbage": "17_10_7",
+      "revlib_reference": "5xp1_194.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 1406,
+      "ours_qc": 650
+    },
+    {
+      "function": "9symml",
+      "lines_constants_garbage": "10_1_9",
+      "revlib_reference": "9symml_195.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 14193,
+      "ours_qc": 176
+    },
+    {
+      "function": "Arbiter(with8clients)",
+      "lines_constants_garbage": "24_16_16",
+      "revlib_reference": "arb8_323.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 746,
+      "ours_qc": 276
+    },
+    {
+      "function": "C17",
+      "lines_constants_garbage": "7_2_5",
+      "revlib_reference": "C17_204.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 99,
+      "ours_qc": 74
+    },
+    {
+      "function": "C7552",
+      "lines_constants_garbage": "21_16_5",
+      "revlib_reference": "C7552_205.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 1728,
+      "ours_qc": 385
+    },
+    {
+      "function": "Check4modulo5",
+      "lines_constants_garbage": "7_3_6",
+      "revlib_reference": "4mod5-bdd_287.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 24,
+      "ours_qc": 9
+    },
+    {
+      "function": "Decod24",
+      "lines_constants_garbage": "6_4_2",
+      "revlib_reference": "decod24-bdd_294.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 27,
+      "ours_qc": 11
+    },
+    {
+      "function": "SampleFunction",
+      "lines_constants_garbage": "5_1_4",
+      "revlib_reference": "sf_274.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 51,
+      "ours_qc": 21
+    },
+    {
+      "function": "TernaryCounter",
+      "lines_constants_garbage": "16_5_5",
+      "revlib_reference": "cnt3-5_179.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 65,
+      "ours_qc": 60
+    },
+    {
+      "function": "add6",
+      "lines_constants_garbage": "19_7_12",
+      "revlib_reference": "add6_196.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 6455,
+      "ours_qc": 499
+    },
+    {
+      "function": "adr4",
+      "lines_constants_garbage": "13_5_8",
+      "revlib_reference": "adr4_197.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 727,
+      "ours_qc": 164
+    },
+    {
+      "function": "alu1",
+      "lines_constants_garbage": "20_8_12",
+      "revlib_reference": "alu1_198.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 228,
+      "ours_qc": 160
+    },
+    {
+      "function": "alu2",
+      "lines_constants_garbage": "16_6_10",
+      "revlib_reference": "alu2_199.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 5654,
+      "ours_qc": 3763
+    },
+    {
+      "function": "alu3",
+      "lines_constants_garbage": "18_8_10",
+      "revlib_reference": "alu3_200.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 2632,
+      "ours_qc": 1763
+    },
+    {
+      "function": "alu4",
+      "lines_constants_garbage": "22_8_14",
+      "revlib_reference": "alu4_201.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 55388,
+      "ours_qc": 40408
+    },
+    {
+      "function": "apex2",
+      "lines_constants_garbage": "498_459_495",
+      "revlib_reference": "apex2_289.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 5922,
+      "ours_qc": 5620
+    },
+    {
+      "function": "apex4",
+      "lines_constants_garbage": "28_19_9",
+      "revlib_reference": "apex4_202.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 237963,
+      "ours_qc": 56230
+    },
+    {
+      "function": "apex5",
+      "lines_constants_garbage": "1025_908_939",
+      "revlib_reference": "apex5_290.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 10349,
+      "ours_qc": 9302
+    },
+    {
+      "function": "apla",
+      "lines_constants_garbage": "22_12_10",
+      "revlib_reference": "apla_203.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 3438,
+      "ours_qc": 1476
+    },
+    {
+      "function": "bw",
+      "lines_constants_garbage": "87_82_59",
+      "revlib_reference": "bw_291.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 943,
+      "ours_qc": 578
+    },
+    {
+      "function": "clip",
+      "lines_constants_garbage": "14_5_9",
+      "revlib_reference": "clip_206.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 6731,
+      "ours_qc": 899
+    },
+    {
+      "function": "cm150a",
+      "lines_constants_garbage": "22_1_21",
+      "revlib_reference": "cm150a_210.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 1096,
+      "ours_qc": 449
+    },
+    {
+      "function": "cm151a",
+      "lines_constants_garbage": "28_9_19",
+      "revlib_reference": "cm151a_211.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 888,
+      "ours_qc": 796
+    },
+    {
+      "function": "cm152a",
+      "lines_constants_garbage": "12_1_11",
+      "revlib_reference": "cm152a_212.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 252,
+      "ours_qc": 93
+    },
+    {
+      "function": "cm163a",
+      "lines_constants_garbage": "29_13_16",
+      "revlib_reference": "cm163a_213.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 756,
+      "ours_qc": 322
+    },
+    {
+      "function": "cm42a",
+      "lines_constants_garbage": "14_10_4",
+      "revlib_reference": "cm42a_207.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 377,
+      "ours_qc": 188
+    },
+    {
+      "function": "cm82a",
+      "lines_constants_garbage": "8_3_5",
+      "revlib_reference": "cm82a_208.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 154,
+      "ours_qc": 33
+    },
+    {
+      "function": "cm85a",
+      "lines_constants_garbage": "14_3_11",
+      "revlib_reference": "cm85a_209.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 2252,
+      "ours_qc": 416
+    },
+    {
+      "function": "cmb",
+      "lines_constants_garbage": "20_4_16",
+      "revlib_reference": "cmb_214.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 910,
+      "ours_qc": 688
+    },
+    {
+      "function": "co14",
+      "lines_constants_garbage": "15_1_14",
+      "revlib_reference": "co14_215.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 3488,
+      "ours_qc": 1661
+    },
+    {
+      "function": "con1",
+      "lines_constants_garbage": "9_2_7",
+      "revlib_reference": "con1_216.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 206,
+      "ours_qc": 155
+    },
+    {
+      "function": "cordic",
+      "lines_constants_garbage": "25_2_23",
+      "revlib_reference": "cordic_218.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 349522,
+      "ours_qc": 1778
+    },
+    {
+      "function": "cps",
+      "lines_constants_garbage": "923_899_820",
+      "revlib_reference": "cps_292.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 8487,
+      "ours_qc": 8331
+    },
+    {
+      "function": "cu",
+      "lines_constants_garbage": "25_11_14",
+      "revlib_reference": "cu_219.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 1148,
+      "ours_qc": 402
+    },
+    {
+      "function": "dc1",
+      "lines_constants_garbage": "11_7_4",
+      "revlib_reference": "dc1_221.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 416,
+      "ours_qc": 165
+    },
+    {
+      "function": "dc2",
+      "lines_constants_garbage": "15_7_8",
+      "revlib_reference": "dc2_222.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 1886,
+      "ours_qc": 1175
+    },
+    {
+      "function": "decod",
+      "lines_constants_garbage": "21_16_5",
+      "revlib_reference": "decod_217.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 1728,
+      "ours_qc": 385
+    },
+    {
+      "function": "dist",
+      "lines_constants_garbage": "13_5_8",
+      "revlib_reference": "dist_223.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 7601,
+      "ours_qc": 4429
+    },
+    {
+      "function": "dk17",
+      "lines_constants_garbage": "21_11_10",
+      "revlib_reference": "dk17_224.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 1559,
+      "ours_qc": 898
+    },
+    {
+      "function": "dk27",
+      "lines_constants_garbage": "18_9_9",
+      "revlib_reference": "dk27_225.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 248,
+      "ours_qc": 199
+    },
+    {
+      "function": "e64",
+      "lines_constants_garbage": "195_130_130",
+      "revlib_reference": "e64-bdd_295.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 907,
+      "ours_qc": 821
+    },
+    {
+      "function": "ex1010",
+      "lines_constants_garbage": "20_10_10",
+      "revlib_reference": "ex1010_230.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 155534,
+      "ours_qc": 95738
+    },
+    {
+      "function": "ex1",
+      "lines_constants_garbage": "6_1_5",
+      "revlib_reference": "ex1_226.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 7,
+      "ours_qc": 5
+    },
+    {
+      "function": "ex2",
+      "lines_constants_garbage": "6_1_5",
+      "revlib_reference": "ex2_227.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 141,
+      "ours_qc": 83
+    },
+    {
+      "function": "ex3",
+      "lines_constants_garbage": "6_1_5",
+      "revlib_reference": "ex3_229.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 79,
+      "ours_qc": 61
+    },
+    {
+      "function": "ex5p",
+      "lines_constants_garbage": "206_198_143",
+      "revlib_reference": "ex5p_296.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 1843,
+      "ours_qc": 1790
+    },
+    {
+      "function": "example2",
+      "lines_constants_garbage": "16_6_10",
+      "revlib_reference": "example2_231.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 5654,
+      "ours_qc": 3763
+    },
+    {
+      "function": "f2",
+      "lines_constants_garbage": "8_4_4",
+      "revlib_reference": "f2_232.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 255,
+      "ours_qc": 138
+    },
+    {
+      "function": "f51m",
+      "lines_constants_garbage": "22_8_14",
+      "revlib_reference": "f51m_233.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 37400,
+      "ours_qc": 31932
+    },
+    {
+      "function": "frg1",
+      "lines_constants_garbage": "31_3_28",
+      "revlib_reference": "frg1_234.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 15265,
+      "ours_qc": 14821
+    },
+    {
+      "function": "frg2",
+      "lines_constants_garbage": "1219_1076_1084",
+      "revlib_reference": "frg2_297.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 12468,
+      "ours_qc": 12039
+    },
+    {
+      "function": "in0",
+      "lines_constants_garbage": "26_11_15",
+      "revlib_reference": "in0_235.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 20031,
+      "ours_qc": 10334
+    },
+    {
+      "function": "in2",
+      "lines_constants_garbage": "29_10_19",
+      "revlib_reference": "in2_236.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 23802,
+      "ours_qc": 10604
+    },
+    {
+      "function": "inc",
+      "lines_constants_garbage": "16_9_7",
+      "revlib_reference": "inc_237.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 2140,
+      "ours_qc": 1104
+    },
+    {
+      "function": "life",
+      "lines_constants_garbage": "10_1_9",
+      "revlib_reference": "life_238.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 6766,
+      "ours_qc": 1840
+    },
+    {
+      "function": "majority",
+      "lines_constants_garbage": "6_1_5",
+      "revlib_reference": "majority_239.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 136,
+      "ours_qc": 94
+    },
+    {
+      "function": "max46",
+      "lines_constants_garbage": "10_1_9",
+      "revlib_reference": "max46_240.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 5444,
+      "ours_qc": 4159
+    },
+    {
+      "function": "mini-alu",
+      "lines_constants_garbage": "10_6_8",
+      "revlib_reference": "mini_alu_305.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 60,
+      "ours_qc": 53
+    },
+    {
+      "function": "misex1",
+      "lines_constants_garbage": "15_7_8",
+      "revlib_reference": "misex1_241.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 982,
+      "ours_qc": 364
+    },
+    {
+      "function": "misex3c",
+      "lines_constants_garbage": "28_14_14",
+      "revlib_reference": "misex3c_244.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 115190,
+      "ours_qc": 94021
+    },
+    {
+      "function": "misex3",
+      "lines_constants_garbage": "28_14_14",
+      "revlib_reference": "misex3_242.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 119177,
+      "ours_qc": 90947
+    },
+    {
+      "function": "mlp4",
+      "lines_constants_garbage": "16_8_8",
+      "revlib_reference": "mlp4_245.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 3753,
+      "ours_qc": 2218
+    },
+    {
+      "function": "mod5adder",
+      "lines_constants_garbage": "32_26_26",
+      "revlib_reference": "mod5adder_306.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 292,
+      "ours_qc": 247
+    },
+    {
+      "function": "mux",
+      "lines_constants_garbage": "22_1_21",
+      "revlib_reference": "mux_246.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 1078,
+      "ours_qc": 447
+    },
+    {
+      "function": "parity",
+      "lines_constants_garbage": "17_1_16",
+      "revlib_reference": "parity_247.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 32,
+      "ours_qc": 16
+    },
+    {
+      "function": "pcler8",
+      "lines_constants_garbage": "21_5_16",
+      "revlib_reference": "pcler8_248.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 327,
+      "ours_qc": 303
+    },
+    {
+      "function": "pdc",
+      "lines_constants_garbage": "619_603_579",
+      "revlib_reference": "pdc_307.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 6500,
+      "ours_qc": 6045
+    },
+    {
+      "function": "pm1",
+      "lines_constants_garbage": "14_10_4",
+      "revlib_reference": "pm1_249.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 377,
+      "ours_qc": 188
+    },
+    {
+      "function": "radd",
+      "lines_constants_garbage": "13_5_8",
+      "revlib_reference": "radd_250.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 676,
+      "ours_qc": 161
+    },
+    {
+      "function": "rd53",
+      "lines_constants_garbage": "13_8_10",
+      "revlib_reference": "rd53_311.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 98,
+      "ours_qc": 45
+    },
+    {
+      "function": "rd73",
+      "lines_constants_garbage": "25_18_22",
+      "revlib_reference": "rd73_312.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 217,
+      "ours_qc": 45
+    },
+    {
+      "function": "rd84",
+      "lines_constants_garbage": "12_4_8",
+      "revlib_reference": "rd84_253.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 2749,
+      "ours_qc": 358
+    },
+    {
+      "function": "rd84",
+      "lines_constants_garbage": "34_26_30",
+      "revlib_reference": "rd84_313.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 304,
+      "ours_qc": 115
+    },
+    {
+      "function": "root",
+      "lines_constants_garbage": "13_5_8",
+      "revlib_reference": "root_255.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 3443,
+      "ours_qc": 1659
+    },
+    {
+      "function": "ryy6",
+      "lines_constants_garbage": "17_1_16",
+      "revlib_reference": "ryy6_256.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 4292,
+      "ours_qc": 4291
+    },
+    {
+      "function": "sao2",
+      "lines_constants_garbage": "14_4_10",
+      "revlib_reference": "sao2_257.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 7670,
+      "ours_qc": 4100
+    },
+    {
+      "function": "seq",
+      "lines_constants_garbage": "1617_1576_1582",
+      "revlib_reference": "seq_314.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 19362,
+      "ours_qc": 18453
+    },
+    {
+      "function": "spla",
+      "lines_constants_garbage": "489_473_443",
+      "revlib_reference": "spla_315.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 5925,
+      "ours_qc": 5590
+    },
+    {
+      "function": "sqn",
+      "lines_constants_garbage": "10_3_7",
+      "revlib_reference": "sqn_258.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 2122,
+      "ours_qc": 328
+    },
+    {
+      "function": "sqr6",
+      "lines_constants_garbage": "18_12_6",
+      "revlib_reference": "sqr6_259.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 1033,
+      "ours_qc": 657
+    },
+    {
+      "function": "sqrt8",
+      "lines_constants_garbage": "12_4_8",
+      "revlib_reference": "sqrt8_260.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 622,
+      "ours_qc": 507
+    },
+    {
+      "function": "squar5",
+      "lines_constants_garbage": "13_8_5",
+      "revlib_reference": "squar5_261.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 442,
+      "ours_qc": 248
+    },
+    {
+      "function": "sym10",
+      "lines_constants_garbage": "11_1_10",
+      "revlib_reference": "sym10_262.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 25866,
+      "ours_qc": 8077
+    },
+    {
+      "function": "sym6",
+      "lines_constants_garbage": "14_8_13",
+      "revlib_reference": "sym6_316.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 93,
+      "ours_qc": 76
+    },
+    {
+      "function": "sym6",
+      "lines_constants_garbage": "7_1_6",
+      "revlib_reference": "sym6_145.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 224,
+      "ours_qc": 90
+    },
+    {
+      "function": "sym9",
+      "lines_constants_garbage": "10_1_9",
+      "revlib_reference": "sym9_148.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 2077,
+      "ours_qc": 176
+    },
+    {
+      "function": "sym9",
+      "lines_constants_garbage": "12_3_11",
+      "revlib_reference": "sym9_147.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 94,
+      "ours_qc": 89
+    },
+    {
+      "function": "sym9",
+      "lines_constants_garbage": "27_18_26",
+      "revlib_reference": "sym9_317.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 206,
+      "ours_qc": 176
+    },
+    {
+      "function": "table3",
+      "lines_constants_garbage": "28_14_14",
+      "revlib_reference": "table3_264.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 80039,
+      "ours_qc": 31720
+    },
+    {
+      "function": "tial",
+      "lines_constants_garbage": "22_8_14",
+      "revlib_reference": "tial_265.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 56203,
+      "ours_qc": 41760
+    },
+    {
+      "function": "wim",
+      "lines_constants_garbage": "11_7_4",
+      "revlib_reference": "wim_266.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 217,
+      "ours_qc": 136
+    },
+    {
+      "function": "x2",
+      "lines_constants_garbage": "17_7_10",
+      "revlib_reference": "x2_267.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 625,
+      "ours_qc": 463
+    },
+    {
+      "function": "xor5",
+      "lines_constants_garbage": "6_1_5",
+      "revlib_reference": "xor5_254.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 7,
+      "ours_qc": 5
+    },
+    {
+      "function": "z4ml",
+      "lines_constants_garbage": "11_4_7",
+      "revlib_reference": "z4ml_269.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 642,
+      "ours_qc": 81
+    },
+    {
+      "function": "z4",
+      "lines_constants_garbage": "11_4_7",
+      "revlib_reference": "z4_268.real",
+      "family": "Named functions and symmetric/arithmetic benchmarks",
+      "best_published_qc": 642,
+      "ours_qc": 81
+    },
+    {
+      "function": "ALUbyGuptaetal.",
+      "lines_constants_garbage": "7_2_6",
+      "revlib_reference": "alu-bdd_288.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 29,
+      "ours_qc": 24
+    },
+    {
+      "function": "ALU",
+      "lines_constants_garbage": "117_83_69",
+      "revlib_reference": "alu_16_334.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 258872,
+      "ours_qc": 76849
+    },
+    {
+      "function": "ALU",
+      "lines_constants_garbage": "165_131_117",
+      "revlib_reference": "alu_16_358.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 146385,
+      "ours_qc": 44332
+    },
+    {
+      "function": "ALU",
+      "lines_constants_garbage": "325_259_229",
+      "revlib_reference": "alu_32_359.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 1230577,
+      "ours_qc": 861042
+    },
+    {
+      "function": "ALU",
+      "lines_constants_garbage": "326_260_230",
+      "revlib_reference": "alu_32_431.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 150928,
+      "ours_qc": 111306
+    },
+    {
+      "function": "ALU",
+      "lines_constants_garbage": "331_265_235",
+      "revlib_reference": "alu_318.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 1336477,
+      "ours_qc": 971693
+    },
+    {
+      "function": "CPUALUover16bit",
+      "lines_constants_garbage": "142_103_124",
+      "revlib_reference": "cpu_alu_16_376.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 1281717,
+      "ours_qc": 437933
+    },
+    {
+      "function": "CPUALUover16bit",
+      "lines_constants_garbage": "2141_2102_2123",
+      "revlib_reference": "cpu_alu_16bit_424.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 30208,
+      "ours_qc": 425
+    },
+    {
+      "function": "CPUALUover16bit",
+      "lines_constants_garbage": "404_365_386",
+      "revlib_reference": "cpu_alu_16bit_328.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 662531,
+      "ours_qc": 205861
+    },
+    {
+      "function": "CPUALUover16bit",
+      "lines_constants_garbage": "405_366_387",
+      "revlib_reference": "cpu_alu_16bit_400.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 63025,
+      "ours_qc": 32715
+    },
+    {
+      "function": "CPUALUover32bit",
+      "lines_constants_garbage": "6204_6133_6170",
+      "revlib_reference": "cpu_alu_32bit_353.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 112396,
+      "ours_qc": 671
+    },
+    {
+      "function": "CPUALUover32bit",
+      "lines_constants_garbage": "756_685_722",
+      "revlib_reference": "cpu_alu_32bit_329.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 2235491,
+      "ours_qc": 799629
+    },
+    {
+      "function": "CPUALUover32bit",
+      "lines_constants_garbage": "757_686_723",
+      "revlib_reference": "cpu_alu_32bit_401.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 178783,
+      "ours_qc": 107342
+    },
+    {
+      "function": "CPUcontrolunit",
+      "lines_constants_garbage": "291_128_77",
+      "revlib_reference": "cpu_control_unit_450.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 20756,
+      "ours_qc": 11759
+    },
+    {
+      "function": "CPUcontrolunit",
+      "lines_constants_garbage": "391_228_177",
+      "revlib_reference": "cpu_control_unit_330.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 40433,
+      "ours_qc": 37525
+    },
+    {
+      "function": "CPUcontrolunit",
+      "lines_constants_garbage": "392_229_178",
+      "revlib_reference": "cpu_control_unit_402.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 10513,
+      "ours_qc": 6936
+    },
+    {
+      "function": "CPUcontrolunit",
+      "lines_constants_garbage": "647_484_433",
+      "revlib_reference": "cpu_control_unit_426.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 7463,
+      "ours_qc": 4166
+    },
+    {
+      "function": "CPUprogramcounter",
+      "lines_constants_garbage": "93_69_82",
+      "revlib_reference": "cpu_pc_427.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 609,
+      "ours_qc": 71
+    },
+    {
+      "function": "FlattenedALU",
+      "lines_constants_garbage": "118_84_70",
+      "revlib_reference": "alu_flat_16_336.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 181662,
+      "ours_qc": 53819
+    },
+    {
+      "function": "FlattenedALU",
+      "lines_constants_garbage": "119_85_71",
+      "revlib_reference": "alu_flat_16_408.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 38657,
+      "ours_qc": 13539
+    },
+    {
+      "function": "FlattenedALU",
+      "lines_constants_garbage": "182_148_134",
+      "revlib_reference": "alu_flat_16_360.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 146496,
+      "ours_qc": 45014
+    },
+    {
+      "function": "FlattenedALU",
+      "lines_constants_garbage": "183_149_135",
+      "revlib_reference": "alu_flat_16_432.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 35263,
+      "ours_qc": 13347
+    },
+    {
+      "function": "FlattenedALU",
+      "lines_constants_garbage": "230_164_134",
+      "revlib_reference": "alu_flat_32_337.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 1380526,
+      "ours_qc": 971315
+    },
+    {
+      "function": "FlattenedALU",
+      "lines_constants_garbage": "231_165_135",
+      "revlib_reference": "alu_flat_32_409.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 158241,
+      "ours_qc": 116770
+    },
+    {
+      "function": "FlattenedALU",
+      "lines_constants_garbage": "358_292_262",
+      "revlib_reference": "alu_flat_32_361.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 1230784,
+      "ours_qc": 862419
+    },
+    {
+      "function": "FlattenedALU",
+      "lines_constants_garbage": "359_293_263",
+      "revlib_reference": "alu_flat_32_433.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 151135,
+      "ours_qc": 113150
+    },
+    {
+      "function": "FlattenedALU",
+      "lines_constants_garbage": "67_33_19",
+      "revlib_reference": "alu_flat_16_384.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 363012,
+      "ours_qc": 238084
+    },
+    {
+      "function": "FlattenedALU",
+      "lines_constants_garbage": "68_34_20",
+      "revlib_reference": "alu_flat_16_456.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 77002,
+      "ours_qc": 54039
+    },
+    {
+      "function": "LU",
+      "lines_constants_garbage": "203_137_107",
+      "revlib_reference": "lu_327.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 6562,
+      "ours_qc": 3603
+    },
+    {
+      "function": "LU",
+      "lines_constants_garbage": "299_233_203",
+      "revlib_reference": "lu_326.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 1223,
+      "ours_qc": 575
+    },
+    {
+      "function": "SimpleALU",
+      "lines_constants_garbage": "117_83_69",
+      "revlib_reference": "simple_alu_16_338.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 35463,
+      "ours_qc": 14660
+    },
+    {
+      "function": "SimpleALU",
+      "lines_constants_garbage": "118_84_70",
+      "revlib_reference": "simple_alu_16_410.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 8975,
+      "ours_qc": 4257
+    },
+    {
+      "function": "SimpleALU",
+      "lines_constants_garbage": "133_67_37",
+      "revlib_reference": "simple_alu_32_387.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 287346,
+      "ours_qc": 287307
+    },
+    {
+      "function": "SimpleALU",
+      "lines_constants_garbage": "134_68_38",
+      "revlib_reference": "simple_alu_32_459.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 60206,
+      "ours_qc": 60118
+    },
+    {
+      "function": "SimpleALU",
+      "lines_constants_garbage": "165_131_117",
+      "revlib_reference": "simple_alu_16_362.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 6275,
+      "ours_qc": 3271
+    },
+    {
+      "function": "SimpleALU",
+      "lines_constants_garbage": "230_164_134",
+      "revlib_reference": "simple_alu_32_411.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 30775,
+      "ours_qc": 27611
+    },
+    {
+      "function": "SimpleALU",
+      "lines_constants_garbage": "235_169_139",
+      "revlib_reference": "simple_321.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 152852,
+      "ours_qc": 148470
+    },
+    {
+      "function": "SimpleALU",
+      "lines_constants_garbage": "325_259_229",
+      "revlib_reference": "simple_alu_32_435.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 25531,
+      "ours_qc": 24519
+    },
+    {
+      "function": "SimpleALU",
+      "lines_constants_garbage": "331_265_235",
+      "revlib_reference": "simple_alu_320.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 27009,
+      "ours_qc": 24504
+    },
+    {
+      "function": "SimpleALU",
+      "lines_constants_garbage": "69_35_21",
+      "revlib_reference": "simple_alu_16_386.real",
+      "family": "ALU and CPU",
+      "best_published_qc": 69810,
+      "ours_qc": 11093
+    },
+    {
+      "function": "Averageof16",
+      "lines_constants_garbage": "576_64_32",
+      "revlib_reference": "avg16_324.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 7452,
+      "ours_qc": 7320
+    },
+    {
+      "function": "Averageof8",
+      "lines_constants_garbage": "320_64_32",
+      "revlib_reference": "avg8_325.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 3741,
+      "ours_qc": 3662
+    },
+    {
+      "function": "Bubblesortcircuit",
+      "lines_constants_garbage": "1596_1468_1204",
+      "revlib_reference": "bubblesort_32_365.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 42281,
+      "ours_qc": 30300
+    },
+    {
+      "function": "Bubblesortcircuit",
+      "lines_constants_garbage": "1597_1469_1205",
+      "revlib_reference": "bubblesort_32_437.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 24569,
+      "ours_qc": 21211
+    },
+    {
+      "function": "Bubblesortcircuit",
+      "lines_constants_garbage": "217_153_153",
+      "revlib_reference": "bubblesort_16_388.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 34374,
+      "ours_qc": 4643
+    },
+    {
+      "function": "Bubblesortcircuit",
+      "lines_constants_garbage": "218_154_154",
+      "revlib_reference": "bubblesort_16_460.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 13830,
+      "ours_qc": 4018
+    },
+    {
+      "function": "Bubblesortcircuit",
+      "lines_constants_garbage": "318_254_254",
+      "revlib_reference": "bubblesort_16_340.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 29327,
+      "ours_qc": 4339
+    },
+    {
+      "function": "Bubblesortcircuit",
+      "lines_constants_garbage": "425_297_33",
+      "revlib_reference": "bubblesort_32_389.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 68766,
+      "ours_qc": 67343
+    },
+    {
+      "function": "Bubblesortcircuit",
+      "lines_constants_garbage": "426_298_34",
+      "revlib_reference": "bubblesort_32_461.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 25950,
+      "ours_qc": 16207
+    },
+    {
+      "function": "Bubblesortcircuit",
+      "lines_constants_garbage": "622_494_230",
+      "revlib_reference": "bubblesort_32_341.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 58739,
+      "ours_qc": 21917
+    },
+    {
+      "function": "Bubblesortcircuit",
+      "lines_constants_garbage": "812_748_748",
+      "revlib_reference": "bubblesort_16_364.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 21149,
+      "ours_qc": 3544
+    },
+    {
+      "function": "Bubblesortcircuit",
+      "lines_constants_garbage": "813_749_749",
+      "revlib_reference": "bubblesort_16_436.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 12653,
+      "ours_qc": 3539
+    },
+    {
+      "function": "Hierarchicalcircuit",
+      "lines_constants_garbage": "34_1_2",
+      "revlib_reference": "callif_16_342.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 1522,
+      "ours_qc": 802
+    },
+    {
+      "function": "Hierarchicalcircuit",
+      "lines_constants_garbage": "66_1_1",
+      "revlib_reference": "uncallif_32_343.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 3154,
+      "ours_qc": 1666
+    },
+    {
+      "function": "Multiplestatements",
+      "lines_constants_garbage": "112_16_16",
+      "revlib_reference": "mult_stmts_16_464.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 11572,
+      "ours_qc": 6517
+    },
+    {
+      "function": "Multiplestatements",
+      "lines_constants_garbage": "128_32_32",
+      "revlib_reference": "mult_stmts_16_344.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 6122,
+      "ours_qc": 2930
+    },
+    {
+      "function": "Multiplestatements",
+      "lines_constants_garbage": "224_32_32",
+      "revlib_reference": "mult_stmts_32_393.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 49172,
+      "ours_qc": 49157
+    },
+    {
+      "function": "Nestedcontrolstructure(larger)",
+      "lines_constants_garbage": "134_100_102",
+      "revlib_reference": "nestedif2_16_372.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 6034,
+      "ours_qc": 4799
+    },
+    {
+      "function": "Nestedcontrolstructure(larger)",
+      "lines_constants_garbage": "262_196_196",
+      "revlib_reference": "nestedif2_32_373.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 26674,
+      "ours_qc": 21752
+    },
+    {
+      "function": "Nestedcontrolstructure(larger)",
+      "lines_constants_garbage": "263_197_197",
+      "revlib_reference": "nestedif2_32_445.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 14424,
+      "ours_qc": 11644
+    },
+    {
+      "function": "Nestedcontrolstructure(larger)",
+      "lines_constants_garbage": "37_3_5",
+      "revlib_reference": "nestedif2_16_396.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 8504,
+      "ours_qc": 6975
+    },
+    {
+      "function": "Nestedcontrolstructure(larger)",
+      "lines_constants_garbage": "38_4_6",
+      "revlib_reference": "nestedif2_16_468.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 5324,
+      "ours_qc": 3992
+    },
+    {
+      "function": "Nestedcontrolstructure(larger)",
+      "lines_constants_garbage": "39_5_7",
+      "revlib_reference": "nestedif2_16_420.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 5243,
+      "ours_qc": 3967
+    },
+    {
+      "function": "Nestedcontrolstructure(larger)",
+      "lines_constants_garbage": "69_3_3",
+      "revlib_reference": "nestedif2_32_397.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 31784,
+      "ours_qc": 26576
+    },
+    {
+      "function": "Nestedcontrolstructure(larger)",
+      "lines_constants_garbage": "70_4_4",
+      "revlib_reference": "nestedif2_32_469.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 17350,
+      "ours_qc": 14610
+    },
+    {
+      "function": "Nestedcontrolstructure",
+      "lines_constants_garbage": "133_99_101",
+      "revlib_reference": "nestedif_16_370.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 1475,
+      "ours_qc": 884
+    },
+    {
+      "function": "Nestedcontrolstructure",
+      "lines_constants_garbage": "261_195_195",
+      "revlib_reference": "nestedif_32_371.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 3011,
+      "ours_qc": 1900
+    },
+    {
+      "function": "Nestedcontrolstructure",
+      "lines_constants_garbage": "36_2_4",
+      "revlib_reference": "nestedif_16_394.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 6996,
+      "ours_qc": 2659
+    },
+    {
+      "function": "Nestedcontrolstructure",
+      "lines_constants_garbage": "37_3_5",
+      "revlib_reference": "nestedif_16_466.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 3108,
+      "ours_qc": 1518
+    },
+    {
+      "function": "Nestedcontrolstructure",
+      "lines_constants_garbage": "38_4_6",
+      "revlib_reference": "nestedif_16_418.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 3094,
+      "ours_qc": 1509
+    },
+    {
+      "function": "Nestedcontrolstructure",
+      "lines_constants_garbage": "68_2_2",
+      "revlib_reference": "nestedif_32_395.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 14484,
+      "ours_qc": 5755
+    },
+    {
+      "function": "Nestedcontrolstructure",
+      "lines_constants_garbage": "69_3_3",
+      "revlib_reference": "nestedif_32_467.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 6372,
+      "ours_qc": 3239
+    },
+    {
+      "function": "Nestedcontrolstructure",
+      "lines_constants_garbage": "70_4_4",
+      "revlib_reference": "nestedif_32_419.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 6358,
+      "ours_qc": 3221
+    },
+    {
+      "function": "Variousoperations",
+      "lines_constants_garbage": "112_64_96",
+      "revlib_reference": "varops_16_350.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 1361,
+      "ours_qc": 96
+    },
+    {
+      "function": "Variousoperations",
+      "lines_constants_garbage": "192_96_160",
+      "revlib_reference": "varops_32_471.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 4176,
+      "ours_qc": 3645
+    },
+    {
+      "function": "Variousoperations",
+      "lines_constants_garbage": "224_128_192",
+      "revlib_reference": "varops_32_351.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 2801,
+      "ours_qc": 209
+    },
+    {
+      "function": "Variousoperations",
+      "lines_constants_garbage": "96_48_80",
+      "revlib_reference": "varops_16_470.real",
+      "family": "Synthesized programs",
+      "best_published_qc": 2032,
+      "ours_qc": 1715
+    },
+    {
+      "function": "HiddenWeightedBit(over5variables)",
+      "lines_constants_garbage": "28_23_23",
+      "revlib_reference": "hwb5_300.real",
+      "family": "hwb and urf",
+      "best_published_qc": 276,
+      "ours_qc": 230
+    },
+    {
+      "function": "HiddenWeightedBit(over5variables)",
+      "lines_constants_garbage": "5_0_0",
+      "revlib_reference": "hwb5_53.real",
+      "family": "hwb and urf",
+      "best_published_qc": 77,
+      "ours_qc": 73
+    },
+    {
+      "function": "HiddenWeightedBit(over6variables)",
+      "lines_constants_garbage": "46_40_40",
+      "revlib_reference": "hwb6_301.real",
+      "family": "hwb and urf",
+      "best_published_qc": 507,
+      "ours_qc": 451
+    },
+    {
+      "function": "HiddenWeightedBit(over7variables)",
+      "lines_constants_garbage": "7_0_0",
+      "revlib_reference": "hwb7_59.real",
+      "family": "hwb and urf",
+      "best_published_qc": 1847,
+      "ours_qc": 1539
+    },
+    {
+      "function": "HiddenWeightedBit(over8variables)",
+      "lines_constants_garbage": "8_0_0",
+      "revlib_reference": "hwb8_113.real",
+      "family": "hwb and urf",
+      "best_published_qc": 5136,
+      "ours_qc": 4451
+    },
+    {
+      "function": "HiddenWeightedBit(over9variables)",
+      "lines_constants_garbage": "9_0_0",
+      "revlib_reference": "hwb9_119.real",
+      "family": "hwb and urf",
+      "best_published_qc": 12707,
+      "ours_qc": 12047
+    },
+    {
+      "function": "UnstructuredReversibleFunction1",
+      "lines_constants_garbage": "9_0_0",
+      "revlib_reference": "urf1_278.real",
+      "family": "hwb and urf",
+      "best_published_qc": 11646,
+      "ours_qc": 10979
+    },
+    {
+      "function": "UnstructuredReversibleFunction2",
+      "lines_constants_garbage": "8_0_0",
+      "revlib_reference": "urf2_277.real",
+      "family": "hwb and urf",
+      "best_published_qc": 4538,
+      "ours_qc": 4189
+    },
+    {
+      "function": "UnstructuredReversibleFunction3",
+      "lines_constants_garbage": "10_0_0",
+      "revlib_reference": "urf3_279.real",
+      "family": "hwb and urf",
+      "best_published_qc": 30065,
+      "ours_qc": 28671
+    },
+    {
+      "function": "UnstructuredReversibleFunction5",
+      "lines_constants_garbage": "9_0_0",
+      "revlib_reference": "urf5_280.real",
+      "family": "hwb and urf",
+      "best_published_qc": 8741,
+      "ours_qc": 8207
+    }
+  ],
+  "records_sha256": "b4a27d78bd326aa9262e8c02be927d8bfcfbc8c32a3ec8146988cfdba00c9a19",
+  "totals": {
+    "Named functions and symmetric/arithmetic benchmarks": {
+      "entries": 95,
+      "published_qc": 1489273,
+      "ours_qc": 648749
+    },
+    "ALU and CPU": {
+      "entries": 40,
+      "published_qc": 12241998,
+      "ours_qc": 6801763
+    },
+    "Synthesized programs": {
+      "entries": 37,
+      "published_qc": 584978,
+      "ours_qc": 369780
+    },
+    "hwb and urf": {
+      "entries": 10,
+      "published_qc": 75540,
+      "ours_qc": 70837
+    }
+  }
+}

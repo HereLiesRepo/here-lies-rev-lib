@@ -1,0 +1,37 @@
+{
+  "reference": "varops_32_351.real",
+  "reference_sha256": "2c7a308d75d3168652a48c86f11a8570d9993c268e761852966f0fe1f98002cb",
+  "candidate_sha256": "17c53434d460be88afe467de76c1c16cdb88bdda5278bfa7d53bdbaa82ff8efe",
+  "primary_source_url": "https://www.revlib.org/doc/func/varops_250.src",
+  "primary_source_sha256": "1b72157c1db13e132fc8b3f4653a9298b86c3320b88677b9a3ae4327d0f1bc16",
+  "new_explicit_binding": {
+    "word_width": 32,
+    "input_source_x": "xx.0..31",
+    "input_source_y": "yy.0..31",
+    "input_source_a": "a.0..31",
+    "output_source_x": "xx.0..31",
+    "bit_order": "index0 least significant"
+  },
+  "proven_binding_scope": "The source arithmetic expression equals the original reference x outputs on every96free-input assignment with originalconstants. This establishes this new explicit mapping, not historical naming intent.",
+  "reference_source_proof": "UNSAT_DRAT_VERIFIED",
+  "reference_proof_receipt": "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/varops32-source-sat/reference.receipt.json",
+  "arithmetic_controls": "Widths1,2,3 source-CNF versus full scalar truth tables UNSAT_DRAT_VERIFIED; width3 one-entry mutated truth table SAT.",
+  "encoder_boundary": "Shared public parser and mv_* Tseitin primitives; separately written source-expression encoding. No independent circuit-encoder claim.",
+  "source_input_values": {
+    "x": 0,
+    "y": 0,
+    "a": 0
+  },
+  "source_expected_x": 4294967294,
+  "reference_x": 4294967294,
+  "candidate_x": 0,
+  "full_wire_input": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "candidate_witness_evidence": [
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-classification.json",
+    "/workspace/scratch/revlib-paper-repair-20261023/proof-search/independent-closure/canonical-confirmation.json"
+  ],
+  "verdict": "CANDIDATE_DISPROVED_UNDER_EXACTLY_VALIDATED_NEW_SOURCE_BINDING",
+  "independent_source_review": "/workspace/scratch/revlib-paper-repair-20261023/control/varops32-independent-source-review.json",
+  "resource_receipt": "native normal1thread1024MiB,nice15,142squeue,8.6swall,66MBpeak,no walltimeout",
+  "updated_utc": "2026-10-23T19:40:57.525604+00:00"
+}

@@ -1,0 +1,11 @@
+# Approximate QFT that Clifford+T writes exactly (Witchcraft(TM)): controlled rotations below pi/2 dropped.
+# APPROXIMATE rows: never mixed with exact rows. T-counts proven (pathverify, and phaseverify exhaustively) against
+# the AQFT itself; the distance to the true QFT is measured in double precision (a measurement, not a proof).
+# No published table row was found to compare against. Finding: past 3 qubits this AQFT is useless (distance near
+# 2, the maximum for unitaries); a useful approximate QFT needs synthesised small rotations, which is NOT RUN here.
+N	T_aqft	T_richard	proof_pathverify	proof_phaseverify	||QFT-AQFT||
+3	6	6	EQUAL	EQUAL	0.765367
+4	9	9	EQUAL	EQUAL	1.662939
+5	12	12	EQUAL	EQUAL	1.999579
+6	15	15	EQUAL	EQUAL	1.999469
+8	21	21	EQUAL	EQUAL	1.999655
